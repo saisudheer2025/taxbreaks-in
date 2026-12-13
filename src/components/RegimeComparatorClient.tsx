@@ -43,7 +43,7 @@ function NumberField({
   onChange: (n: number) => void;
 }) {
   return (
-    <label htmlFor={id} className="flex flex-col justify-between h-full">
+    <label htmlFor={id} className="flex flex-col justify-between">
       <span>
         <span className="block text-xs font-medium text-[#1c1917]">{label}</span>
         {hint && <span className="block text-[11px] text-[#57534e] mt-0.5">{hint}</span>}
@@ -166,11 +166,16 @@ export function RegimeComparatorClient() {
   const breakeven = useMemo(() => findOldRegimeBreakeven(profile), [profile]);
 
   useEffect(() => {
-    const clean = window.location.hash.replace(/^#/, "");
-    const targetRoute = HASH_TOOL_ROUTES[clean];
-    if (targetRoute) {
-      router.replace(targetRoute);
-    }
+    const checkHashRedirect = () => {
+      const clean = window.location.hash.replace(/^#/, "");
+      const targetRoute = HASH_TOOL_ROUTES[clean];
+      if (targetRoute) {
+        router.replace(targetRoute);
+      }
+    };
+    checkHashRedirect();
+    window.addEventListener("hashchange", checkHashRedirect);
+    return () => window.removeEventListener("hashchange", checkHashRedirect);
   }, [router]);
 
   const [clientRef, setClientRef] = useState("");

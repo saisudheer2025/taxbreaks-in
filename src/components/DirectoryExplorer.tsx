@@ -786,7 +786,7 @@ export function DirectoryExplorer({
                     }`}
                   >
                     {p.name}{" "}
-                    <span className="opacity-70 tabular-nums">({p.count})</span>
+                    <span className="ml-1 tabular-nums">({p.count})</span>
                   </button>
                 );
               })}
