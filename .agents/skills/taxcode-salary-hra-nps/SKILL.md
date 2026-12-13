@@ -4,7 +4,7 @@ description: Calculate Indian Salary Standard Deduction (Sec 19), House Rent All
 license: MIT
 ---
 
-# TaxCode India — Salary, Rule 279 HRA & Employer NPS (`Sec 124`)
+# TaxBreaks.in — Salary, Rule 279 HRA & Employer NPS (`Sec 124`)
 
 Use this skill for payroll structuring, mid-year job changes, metro HRA claims, and employer NPS optimization.
 

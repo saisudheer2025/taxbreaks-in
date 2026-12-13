@@ -4,7 +4,7 @@ description: Calculate Finance Act 2026 high-earner Indian income tax surcharge 
 license: MIT
 ---
 
-# TaxCode India — High-Earner Surcharge & Marginal Relief (`FA 2026`)
+# TaxBreaks.in — High-Earner Surcharge & Marginal Relief (`FA 2026`)
 
 Use this skill for incomes crossing **₹50 lakh, ₹1 crore, ₹2 crore, or ₹5 crore**, especially where salary/business income mixes with capital gains or dividends.
 

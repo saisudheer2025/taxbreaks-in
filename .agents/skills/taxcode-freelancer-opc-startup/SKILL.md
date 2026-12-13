@@ -4,7 +4,7 @@ description: End-to-end tax transition guide for laid-off employees or founders 
 license: MIT
 ---
 
-# TaxCode India — Job Loss to Freelancer, OPC, Pvt Ltd, LLP or DPIIT Startup
+# TaxBreaks.in — Job Loss to Freelancer, OPC, Pvt Ltd, LLP or DPIIT Startup
 
 Use this skill when a former salaried employee or first-time founder is starting independent consulting, registering an **MSME**, choosing between **Sole Proprietorship vs LLP vs One Person Company (OPC) vs Private Limited**, or qualifying as a **DPIIT Eligible Start-up** in Tax Year 2026–27.
 

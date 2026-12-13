@@ -4,7 +4,7 @@ description: Compute quarterly Indian Advance Tax instalments (Sec 403-408), Res
 license: MIT
 ---
 
-# TaxCode India — Advance Tax (`Sec 403–408`) & Interest / Fees (`Sec 423–428`)
+# TaxBreaks.in — Advance Tax (`Sec 403–408`) & Interest / Fees (`Sec 423–428`)
 
 Use this skill for quarterly tax planning, post-layoff consulting cashflow, capital-gain advance tax catch-ups, and verifying `234A/B/C/F` (`s.423/424/425/428`) calculations.
 

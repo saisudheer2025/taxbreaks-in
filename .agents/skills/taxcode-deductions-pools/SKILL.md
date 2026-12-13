@@ -4,7 +4,7 @@ description: Audit Indian Chapter VIII (Old Regime) deduction pools without doub
 license: MIT
 ---
 
-# TaxCode India — Deductions Pools & Anti-Double-Counting Guide
+# TaxBreaks.in — Deductions Pools & Anti-Double-Counting Guide
 
 Use this skill whenever reviewing Old Regime deductions so shared statutory pools (`cap_groups`) are maximized cleanly without exceeding legal ceilings.
 

@@ -3,7 +3,7 @@ name: taxcode-pre-filing-review
 description: Second-eye quality assurance and notice-prevention audit checklist for Indian Income Tax Returns before portal submission, preventing 143(1) demands, 139(9) defective notices, shared-cap double counting, and wrong regime/ITR elections.
 ---
 
-# TaxCode India — Second-Eye Pre-Filing QA & Notice Defense
+# TaxBreaks.in — Second-Eye Pre-Filing QA & Notice Defense
 
 Use this skill to audit a draft ITR JSON, computation sheet, or tax-saving plan before submission—catching mismatches, missed statutory caps, and notice triggers early.
 
@@ -11,7 +11,7 @@ Use this skill to audit a draft ITR JSON, computation sheet, or tax-saving plan 
 
 1. **Trace Every Line to Evidence:** Any deduction, exemption, or TDS credit without a matching Form 16/130, AIS Form 168, Form 26AS, or payment receipt entry must be flagged `[UNVERIFIED — PROOF REQUIRED]`.
 2. **Audit Both Regimes Against Actual Eligibility:** Never recommend Old Regime purely from headline `₹1.5L + ₹50k` deductions without checking total-income thresholds (`₹12.75L` salaried effective New Regime zero-tax bar vs break-even table) and `s.202(4)` business opt-out restrictions.
-3. **Cross-Reference Dual Acts:** Always report both **Income-tax Act, 2025** sections (for Tax Year 2026–27) and **1961 Act** equivalents (for AY 2026–27 & prior years) using TaxCode India's `/comparator` data or `/breaks.json`.
+3. **Cross-Reference Dual Acts:** Always report both **Income-tax Act, 2025** sections (for Tax Year 2026–27) and **1961 Act** equivalents (for AY 2026–27 & prior years) using TaxBreaks.in's `/crosswalk` data or `/breaks.json`.
 
 ## 2. Ten-Point Pre-Filing Audit Checklist
 
@@ -36,7 +36,7 @@ Verify zero disqualifiers for chosen ITR:
 - Verify **HRA** rent receipts and landlord PAN compliance (where annual rent exceeds ₹1,00,000) — remember HRA is **Old Regime only**.
 
 ### Check 4: Shared-Cap Double Counting Sweep
-Check TaxCode India `cap_groups` against claimed deductions:
+Check TaxBreaks.in `cap_groups` against claimed deductions:
 - **Pool `s.123` (`80C + 80CCC + 80CCD(1)`):** Combined ceiling is **₹1,50,000** (including EPF employee share, PPF, ELSS, LIC, Home Loan Principal, Tuition Fees, Sukanya Samriddhi, 5-yr FD). Watch whether `s.124(1)` employee NPS was mistakenly added inside ₹1.5L *and* again under `s.124(3)` (`80CCD(1B)`) ₹50,000!
 - **Employer NPS (`s.124(1)-(2)` / `80CCD(2)`):** Verify `14%` (Central/State Govt in both regimes; all employers in **New Regime**) vs `10%` (private/other employers in **Old Regime**). Base = **Basic + DA** only (do not use Gross Salary).
 - **Health Insurance (`s.126` / `80D`):** Verify `₹25,000` (₹50,000 senior) per pool (Self/Family + Parents) AND confirm the **₹5,000 Preventive Health Check-up** sub-limit sits *inside* the overall ceiling, not on top. Cash premiums are disallowed (except cash for preventive check-up).

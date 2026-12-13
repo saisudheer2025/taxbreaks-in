@@ -4,7 +4,7 @@ description: Calculate Indian House Property income, Section 22(2) self-occupied
 license: MIT
 ---
 
-# TaxCode India — House Property (`Sec 21–22`) & Non-HRA Rent (`Sec 134`)
+# TaxBreaks.in — House Property (`Sec 21–22`) & Non-HRA Rent (`Sec 134`)
 
 Use this skill for home-loan interest, let-out vs self-occupied property planning, or claiming `Section 134` (`80GG`) rent relief when paid without HRA.
 

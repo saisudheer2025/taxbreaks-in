@@ -3,7 +3,7 @@ name: taxcode-business-and-nri-tax
 description: Indian business entity, MSME, presumptive, LLP, startup, corporate, and NRI / cross-border tax compliance workflows for Tax Year 2026–27 under the Income-tax Act, 2025, Finance Act, 2026, and Income-tax Rules, 2026.
 ---
 
-# TaxCode India — Business Entities (MSME, LLP, Company, Startup) & NRI Tax Copilot
+# TaxBreaks.in — Business Entities (MSME, LLP, Company, Startup) & NRI Tax Copilot
 
 Use this skill when advising or modeling compliance for **Freelancers & Proprietors, Micro/Small Enterprises (MSMEs), Partnership Firms / LLPs, Domestic Companies, Startups, or Non-Resident / RNOR / Returning Indian taxpayers**.
 

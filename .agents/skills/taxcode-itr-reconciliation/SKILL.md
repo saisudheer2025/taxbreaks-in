@@ -3,7 +3,7 @@ name: taxcode-itr-reconciliation
 description: Step-by-step Indian Income Tax Return reconciliation and preparation workflow (Form 16 / Form 130, AIS Form 168, Form 26AS, broker Tax P&L, PII firewall, and deterministic Old vs New Regime check) grounded in the Income-tax Act, 2025, Finance Act, 2026, and Income-tax Rules, 2026.
 ---
 
-# TaxCode India — ITR & Statement Reconciliation Copilot
+# TaxBreaks.in — ITR & Statement Reconciliation Copilot
 
 Use this skill when helping an Indian taxpayer reconcile salary statements, bank interest, dividends, capital gains, and TDS credits before filing an ITR (`ITR-1`, `ITR-2`, `ITR-3`, or `ITR-4`), or when checking regime choice.
 
@@ -17,7 +17,7 @@ Use this skill when helping an Indian taxpayer reconcile salary statements, bank
    - Before reading uploaded or pasted AIS/26AS/Form 16 tables, instruct the user to redact identity fields and replace employer/deductor names with pseudonyms (`EMPLOYER-01`, `BANK-01`, `BROKER-01`).
    - Run a mental or regex check (`[A-Z]{5}[0-9]{4}[A-Z]` PAN / `[A-Z]{4}[0-9]{5}[A-Z]` TAN) and refuse to repeat raw identifiers in summaries or saved notes.
 3. **Zero LLM Arithmetic:**
-   - Never estimate or compute final rupee tax liabilities purely in prose. Run TaxCode India's local deterministic CLI (`npx tsx scripts/tax-cli.ts compare-regimes --json '...'` / `--file input.json`) or use `/compare` backed by `packages/tax-engine`.
+   - Never estimate or compute final rupee tax liabilities purely in prose. Run TaxBreaks.in's local deterministic CLI (`npx tsx scripts/tax-cli.ts compare-regimes --json '...'` / `--file input.json`) or use `/compare` backed by `packages/tax-engine`.
 4. **Proofs-in-Hand Rule ("Two-Pass Comparison"):**
    - Separate **Pass A (Verified / Proof-in-Hand Claims)** from **Pass B (Plausible Claims Pending Receipts)**. Present the regime recommendation strictly on Pass A, and show the delta from Pass B as an incentive to collect missing receipts before filing. Never include unsubstantiated deductions in a filing worksheet.
 
@@ -46,7 +46,7 @@ Build a reconciliation ledger matching every rupee across:
   - Taxpayers with business/profession income who opt out into Old Regime (`Rule 136` / `Form 10-IEA`) get only **one withdrawal back to New Regime** (`Section 202(4)`).
 
 ### Step 4: Dual-Regime Computation & Challan Schedule
-- Run deterministic calculations via TaxCode India (`/compare` or `/breaks.json` thresholds):
+- Run deterministic calculations via TaxBreaks.in (`/compare` or `/breaks.json` thresholds):
   - **New Regime (`Section 202`):** Slabs `0–4L Nil, 4–8L 5%, 8–12L 10%, 12–16L 15%, 16–20L 20%, 20–24L 25%, >24L 30%`; Standard deduction `₹75,000` (`s.19(1)`); Rebate `s.156(2)/(3)` up to `₹60,000` for resident total income ≤ `₹12,00,000` (with marginal relief just above `₹12L`; special-rate incomes excluded from rebate relief); Employer NPS `s.124(1)-(2)` up to `14%` of Basic+DA for all employers; Agniveer CG contribution `s.125(2)`.
   - **Old Regime (`FA 2026 First Schedule`):** Slabs `2.5L / 3L (60+) / 5L (80+)`; Standard deduction `₹50,000`; Rebate `s.156(1)` `₹12,500` up to `₹5L`; `s.123` (`80C`) `₹1.5L`, `s.124(3)` (`80CCD(1B)`) `₹50k`, `s.126` (`80D`), `s.153` (`80TTA/TTB`), `s.22` (`24(b)`), HRA, LTA.
 - Reconcile balance payable (`Advance Tax s.403–408` + `Self-Assessment s.266`), `s.423/424/425` (`234A/B/C`) interest, and `s.516` (`288A/288B`) ₹10 rounding.

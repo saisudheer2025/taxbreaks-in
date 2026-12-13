@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "taxcode-india",
-  "displayName": "TaxCode India",
+  "displayName": "TaxBreaks.in",
   "version": "2.0.0",
   "description": "Indian Tax Year 2026-27 (Income-tax Act, 2025, Finance Act, 2026 & Rules 2026) skills pack + deterministic TypeScript engine CLI covering individuals, layoffs, MSMEs, OPCs, LLPs, startups, and NRIs.",
   "skills": "./.agents/skills",

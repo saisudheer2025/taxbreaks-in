@@ -4,13 +4,15 @@ description: Calculate Indian Capital Gains for equity STCG (Sec 196 20%), liste
 license: MIT
 ---
 
-# TaxCode India — Capital Gains (`Sec 196–198`) & Rollovers (`Sec 82, 85, 86`)
+# TaxBreaks.in — Capital Gains (`Sec 196–198`) & Rollovers (`Sec 82, 85, 86`)
 
 Use this skill for listed shares, equity mutual funds, real estate, sovereign gold bonds (SGBs), debt funds, crypto/VDAs, and capital-gain rollover planning.
 
 ## 1. CLI Calculation
 
 - Equity CG Check: `npx tsx scripts/tax-cli.ts capital-gains --json '{"stcgEquity111AInr":250000,"ltcgEquity112AInr":325000,"unexhaustedBasicExemptionInr":100000}'`
+- Capital Loss Set-Off & 8-Yr Carry-Forward Check: `npx tsx scripts/tax-cli.ts capital-loss --json '{"stcgInr":100000,"ltcgInr":200000,"stclCurrentAndBroughtForwardInr":150000,"ltclCurrentAndBroughtForwardInr":180000,"filedOnOrBeforeDueDate263":true}'`
+- Rules (`Sec 109–112` / `70, 74, 80`): STCL offsets STCG first and any balance offsets LTCG; LTCL offsets LTCG **only** (never STCG). Unabsorbed losses carry forward up to **8 years** strictly if ITR is filed on or before the `Sec 263(1)` due date.
 
 ## 2. Verified Statutory Rules (`IT Act 2025 + FA 2026`)
 

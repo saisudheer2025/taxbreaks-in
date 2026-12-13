@@ -1,11 +1,11 @@
 ---
 name: taxcode-statutory-sync-and-build
-description: Runbook and engineering standards for maintaining and expanding TaxCode India for tax practitioners, business owners, and individual taxpayers, keeping statutory breaks, forms, and official notifications verified against primary Indian government sources.
+description: Runbook and engineering standards for maintaining and expanding TaxBreaks.in for tax practitioners, business owners, and individual taxpayers, keeping statutory breaks, forms, and official notifications verified against primary Indian government sources.
 ---
 
-# TaxCode India — Statutory Sync & Rules-as-Code Standard
+# TaxBreaks.in — Statutory Sync & Rules-as-Code Standard
 
-Use this skill whenever extending `TaxCode India` (`tax-atlas-india`) with new tax breaks, `@tax-engine/core` rules, taxonomy pages, or automated Government of India feed synchronization.
+Use this skill whenever extending `TaxBreaks.in` (`taxbreaks-in`) with new tax breaks, `@tax-engine/core` rules, taxonomy pages, or automated Government of India feed synchronization.
 
 ## 1. Authoritative Primary Sources (Strict Citation Hierarchy)
 
@@ -24,13 +24,15 @@ Never let an automated sync directly overwrite statutory slabs or break threshol
 1. **Fetch & Diff (`npm run sync:feeds` / `.github/workflows/sync-cbdt-feeds.yml`):**
    - Poll `incometax.gov.in/iec/foportal/latest-news` and PIB Finance feeds.
    - Normalize title, publication date, reference ID, official PDF/notice URL, and SHA-256 fingerprint into `content/updates/official-feed.json`.
+   - For primary PDFs in `content/updates/source-watchlist.json` (especially `egazette.gov.in`, which rejects `HEAD` and custom bot agents), fetch via standard browser `User-Agent` streaming `GET` hashing response headers + first chunk so Snapshot IDs are never `null`.
    - Match keywords and Dual-Act section tokens (`Section 123`, `80C`, `Section 124`, `80CCD`, `Section 156`, `87A`, `Section 403`, `Rule 164`) to populate `impacted_slugs[]`.
 2. **Primary Citation & Link Integrity (`npm run verify:links`):**
    - Run `scripts/verify-links.ts` to verify that every unique `source_url` and `sources[].url` returns `HTTP 200` (avoiding generic homepage root links).
-3. **Engine & Schema Gate (`npm test` + `npm run typecheck` + `npm run lint` + `npm run build`):**
+3. **Engine, Schema, SEO & Skill Sync Gate (`npm test` + `npm run typecheck` + `npm run lint` + `npm run build`):**
    - Pair every rule in `packages/tax-engine/src/` with a verbatim statute citation comment and golden test case in `packages/tax-engine/test/golden-cbdt.test.ts`.
-   - Enforce Zod validation across all 12 YAML files in `content/breaks/` (`412` breaks across `14` topics and `10` entity types), `content/cap-groups.yaml`, `content/calendar-2026-27.yaml`, and `content/myths/india-tax-myths.yaml`.
-   - Rebuild static machine-readable outputs via `scripts/build-index.ts`: `public/breaks.json`, `public/updates.json`, `public/breaks.md`, `public/llms.txt`, `public/skills.json`, `public/skills/*.md`, and `public/tax-calendar-2026-27.ics`.
+   - Enforce Zod validation across all 12 YAML files in `content/breaks/` (`412` breaks across `14` topics and `10` entity types; every `featured_rank` core break must include a verified numeric `worked_example`), `content/cap-groups.yaml`, `content/calendar-2026-27.yaml`, and `content/myths/india-tax-myths.yaml`.
+   - Rebuild static machine-readable outputs via `scripts/build-index.ts`: `public/breaks.json`, `public/updates.json`, `public/breaks.md`, `public/llms.txt`, `public/llms-full.txt`, `public/skills.json`, `public/skills/*.md`, `public/skills/*.zip`, and `public/tax-calendar-2026-27.ics`.
+   - Keep per-page canonical URLs (never put `alternates: { canonical: "/" }` in `src/app/layout.tsx`), Schema.org JSON-LD, AI crawler `robots.ts`, and `.agents/skills/*/SKILL.md` synced whenever routes or CLI commands change.
 
 ## 3. Dual-Audience Authoring Rules
 

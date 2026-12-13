@@ -4,7 +4,7 @@ description: Compare Old Tax Regime vs Section 202 New Tax Regime for Indian res
 license: MIT
 ---
 
-# TaxCode India — Old vs New Regime & Break-Even Calculator
+# TaxBreaks.in — Old vs New Regime & Break-Even Calculator
 
 Use this skill to determine whether a resident taxpayer pays less tax under the **Section 202 New Regime** or **Old Regime**, including the exact deduction break-even threshold.
 

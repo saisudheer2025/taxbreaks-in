@@ -1,9 +1,9 @@
 ---
 name: taxcode-regime-and-deductions-audit
-description: Structured Tax Year 2026–27 interview and break-even audit across all 14 TaxCode India topics (Old vs New Regime, HRA, Employer/Personal NPS, Section 123/126/153 pools, Capital Gains rollovers, and Surcharge Marginal Relief).
+description: Structured Tax Year 2026–27 interview and break-even audit across all 14 TaxBreaks.in topics (Old vs New Regime, HRA, Employer/Personal NPS, Section 123/126/153 pools, Capital Gains rollovers, and Surcharge Marginal Relief).
 ---
 
-# TaxCode India — Tax Year 2026–27 Regime & Deductions Audit
+# TaxBreaks.in — Tax Year 2026–27 Regime & Deductions Audit
 
 Use this skill when a user asks *"Which tax regime saves me more in FY 2026–27?"*, *"What deductions am I missing?"*, or *"How can I legally reduce my Indian tax?"*.
 
@@ -21,7 +21,7 @@ Explain upfront what survives inside the **New Regime (`Section 202` of Income-t
 Ask targeted, plain-English questions across all income heads—never expect taxpayers to know section numbers:
 
 1. **Salary & Perquisites:**
-   - Do you receive **HRA** and pay rent in one of the **8 Rule 279 metros (`Mumbai, Delhi, Kolkata, Chennai, Hyderabad, Pune, Ahmedabad, Bengaluru` — 50% cap)** or any other city (`40%`)? (Old Regime only — compute deterministically via `npx tsx scripts/tax-cli.ts hra` or TaxCode India `/compare`).
+   - Do you receive **HRA** and pay rent in one of the **8 Rule 279 metros (`Mumbai, Delhi, Kolkata, Chennai, Hyderabad, Pune, Ahmedabad, Bengaluru` — 50% cap)** or any other city (`40%`)? (Old Regime only — compute deterministically via `npx tsx scripts/tax-cli.ts hra` or TaxBreaks.in `/compare`).
    - Did you incur **domestic family travel** (`LTA` once per block twice in 4 years) or pay state **Professional Tax (`₹2,400–2,500`)**? (Old Regime only).
    - Can your employer route **Employer NPS (`s.124(1)-(2)`)** via salary restructuring? Saves tax in **BOTH** New and Old regimes!
 2. **House Property:**
@@ -41,8 +41,8 @@ Ask targeted, plain-English questions across all income heads—never expect tax
 5. **High-Earner Surcharge Cliffs (`₹50L`, `₹1Cr`, `₹2Cr`, `₹5Cr`):**
    - Above **₹2 crore** and **₹5 crore**: New Regime caps surcharge at **25%** (vs **37%** in Old Regime above ₹5Cr).
    - `Section 196 / 197 / 198` capital gains & dividends enjoy a **15% surcharge ceiling** (`Finance Act 2026`).
-   - Within ~₹2–3L above a surcharge threshold, verify **Marginal Relief** in TaxCode India `/compare` before assuming effective rate jump.
+   - Within ~₹2–3L above a surcharge threshold, verify **Marginal Relief** in TaxBreaks.in `/compare` before assuming effective rate jump.
 
 ## 3. Data Grounding Rule
 
-Fetch exact section metadata, caps, Gazette PDF citations, and plain-English rules from TaxCode India endpoints (`/breaks.json`, `/breaks/<slug>.md`, `/updates.json`, `/compare`) rather than guessing static snapshots.
+Fetch exact section metadata, caps, Gazette PDF citations, and plain-English rules from TaxBreaks.in endpoints (`/breaks.json`, `/breaks/<slug>.md`, `/updates.json`, `/compare`) rather than guessing static snapshots.

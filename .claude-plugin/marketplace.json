@@ -1,7 +1,7 @@
 {
   "name": "taxcode-india",
   "owner": {
-    "name": "TaxCode India"
+    "name": "TaxBreaks.in"
   },
   "metadata": {
     "description": "Open, source-linked Indian Tax Year 2026-27 skills library and deterministic TypeScript tax engine.",

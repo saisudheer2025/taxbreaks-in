@@ -4,7 +4,7 @@ description: Tax guide and deterministic calculator workflow for Indian employee
 license: MIT
 ---
 
-# TaxCode India — Layoff, Severance, Gratuity, Leave Encashment & EPF Copilot
+# TaxBreaks.in — Layoff, Severance, Gratuity, Leave Encashment & EPF Copilot
 
 Use this skill whenever an employee in India is laid off, retrenched, taking a voluntary exit/VRS, switching mid-year, or deciding what to do with their full-and-final (FnF) settlement and EPF balance.
 

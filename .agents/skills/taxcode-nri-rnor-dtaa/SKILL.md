@@ -4,7 +4,7 @@ description: Determine Indian residential status under Section 6 (ROR / RNOR / N
 license: MIT
 ---
 
-# TaxCode India — Residency (`Sec 6`), NRI Taxation, DTAA & Foreign Tax Credit
+# TaxBreaks.in — Residency (`Sec 6`), NRI Taxation, DTAA & Foreign Tax Credit
 
 Use this skill for departing tech employees, returning NRIs (`RNOR` 2-to-3 year window), dual-country workers, or residents holding foreign stocks/RSUs (`Schedule FA / FSI`).
 
