@@ -112,8 +112,52 @@ export default async function BreakDetailPage({
 
   const siteUrl = getSiteUrl();
 
+  const breakJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Tax breaks", item: `${siteUrl}/` },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: item.topics[0],
+            item: `${siteUrl}/topics/${slugifyLabel(item.topics[0])}`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: item.title,
+            item: `${siteUrl}/breaks/${item.slug}`,
+          },
+        ],
+      },
+      {
+        "@type": "Article",
+        headline: `${item.title} (${item.act_2025_section})`,
+        description: item.summary,
+        dateModified: item.last_verified ?? "2026-12-12",
+        inLanguage: "en-IN",
+        mainEntityOfPage: `${siteUrl}/breaks/${item.slug}`,
+        citation: item.official_source_url,
+        publisher: {
+          "@type": "Organization",
+          name: "TaxBreaks.in",
+          url: siteUrl,
+        },
+      },
+    ],
+  };
+
   return (
     <div className="max-w-5xl mx-auto px-4 py-8 sm:py-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breakJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <PrintLetterhead subtitle={`${item.title} (${item.act_2025_section})`} />
 
       <nav aria-label="Breadcrumb" className="no-print text-xs text-[#57534e] mb-4 flex flex-wrap items-center gap-1.5">

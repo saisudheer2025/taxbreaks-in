@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Calculator, CalendarClock, GitCompareArrows } from "lucide-react";
 import {
@@ -9,9 +10,9 @@ import {
 } from "@/lib/content";
 import { formatIndiaDate } from "@/lib/format";
 import { isReminderEmailConfigured } from "@/lib/env-status";
-import { getTodayIstIso } from "@/lib/site-url";
+import { getSiteUrl, getTodayIstIso } from "@/lib/site-url";
 import { DirectoryExplorer } from "@/components/DirectoryExplorer";
-import { FaqSection } from "@/components/FaqSection";
+import { FAQS, FaqSection } from "@/components/FaqSection";
 import { HeroReminderToggle } from "@/components/HeroReminderToggle";
 import { HeroSealIllustration } from "@/components/HeroSealIllustration";
 import { MythBusterSection } from "@/components/MythBusterSection";
@@ -19,18 +20,61 @@ import { PrintLetterhead } from "@/components/PrintLetterhead";
 
 export const revalidate = 3600;
 
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
+
 export default function HomePage() {
   const breaks = loadAllBreaks();
   const capGroups = loadCapGroups();
   const myths = loadTaxMyths();
   const deadlines = loadCalendarDeadlines();
 
+  const siteUrl = getSiteUrl();
   const todayIso = getTodayIstIso();
   const nextDeadline =
     deadlines.find((d) => d.date >= todayIso) ?? deadlines[deadlines.length - 1];
 
+  const homeJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        name: "TaxBreaks.in",
+        url: siteUrl,
+        description:
+          "Source-linked Indian income tax breaks directory and Old vs. New regime estimator for Tax Year 2026–27 (Income-tax Act, 2025 mapped to 1961 Act).",
+        inLanguage: "en-IN",
+        potentialAction: {
+          "@type": "SearchAction",
+          target: `${siteUrl}/?q={search_term_string}`,
+          "query-input": "required name=search_term_string",
+        },
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: FAQS.map((item) => ({
+          "@type": "Question",
+          name: item.q,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.a,
+          },
+        })),
+      },
+    ],
+  };
+
   return (
     <div className="max-w-6xl mx-auto px-4 py-8 sm:py-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(homeJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <PrintLetterhead subtitle="India Income Tax Breaks Directory (FY 2026–27)" />
 
       {/* Editorial Hero */}

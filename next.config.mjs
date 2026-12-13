@@ -62,6 +62,7 @@ const nextConfig = {
       { source: "/skills.json", headers: staticAssetCacheHeaders },
       { source: "/breaks.md", headers: staticAssetCacheHeaders },
       { source: "/llms.txt", headers: staticAssetCacheHeaders },
+      { source: "/llms-full.txt", headers: staticAssetCacheHeaders },
       { source: "/tax-calendar-2026-27.ics", headers: staticAssetCacheHeaders },
     ];
   },

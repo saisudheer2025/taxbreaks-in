@@ -1,4 +1,4 @@
-const FAQS = [
+export const FAQS = [
   {
     q: "What counts as a tax break here?",
     a: "Every statutory deduction, exemption, rebate, lower special tax rate (like 20% STCG u/s 196 or 22% domestic company tax u/s 200), presumptive income allowance (44AD / 44ADA / 44AE), and timing deferral enacted under the Income-tax Act, 2025 and Finance Act, 2026.",

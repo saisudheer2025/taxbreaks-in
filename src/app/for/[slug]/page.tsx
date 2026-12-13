@@ -26,6 +26,7 @@ export async function generateMetadata({
   return {
     title: `Tax Breaks for ${entry.name} (FY 2026–27)`,
     description: `${entry.count} Indian income tax deductions, exemptions, and reliefs relevant to ${entry.name}.`,
+    alternates: { canonical: `/for/${entry.slug}` },
   };
 }
 

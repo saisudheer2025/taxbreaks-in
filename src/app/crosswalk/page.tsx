@@ -6,6 +6,7 @@ export const metadata = {
   title: "Income-tax Act 1961 ↔ 2025 Section Crosswalk",
   description:
     "Bidirectional statutory section mapper between the Income-tax Act, 1961 and Income-tax Act, 2025 with ITR schedules, compliance forms, and official Gazette links.",
+  alternates: { canonical: "/crosswalk" },
 };
 
 export default function CrosswalkPage() {

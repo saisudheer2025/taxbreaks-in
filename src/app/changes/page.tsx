@@ -6,6 +6,7 @@ export const metadata = {
   title: "What Changed in FY 2026–27 (Income-tax Act, 2025, Finance Act & Rules 2026)",
   description:
     "Side-by-side comparison of major statutory tax changes taking effect in Indian Tax Year 2026–27 across individuals, MSMEs, LLPs, and companies—with primary Gazette & Rules links.",
+  alternates: { canonical: "/changes" },
 };
 
 const EGAZETTE_2025 = "https://egazette.gov.in/WriteReadData/2025/265620.pdf";

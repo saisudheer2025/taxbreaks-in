@@ -12,6 +12,7 @@ export const metadata = {
   title: "Saved Tax Breaks & Shared-Cap Check",
   description:
     "Review your locally saved Indian tax breaks, detect overlapping 80C/80D shared statutory caps, export .ics calendar reminders, or sync across devices.",
+  alternates: { canonical: "/saved" },
 };
 
 export default function SavedPage() {

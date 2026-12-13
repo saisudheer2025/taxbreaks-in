@@ -4,6 +4,7 @@ export const metadata = {
   title: "Editorial Standards & Verification Charter",
   description:
     "How TaxBreaks.in verifies every statutory provision against primary Gazette texts and governs independent practitioner standards.",
+  alternates: { canonical: "/how-we-list" },
 };
 
 export default function HowWeListPage() {

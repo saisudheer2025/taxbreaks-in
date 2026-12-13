@@ -9,6 +9,7 @@ export const metadata = {
   title: "Official CBDT Circulars, Notifications & Statutory Updates",
   description:
     "Chronological statutory feed synchronized from Government of India sources (CBDT, PIB Finance, e-Gazette, India Code) mapped to impacted tax breaks.",
+  alternates: { canonical: "/updates" },
 };
 
 interface WatchlistEntry {

@@ -10,6 +10,7 @@ export const metadata = {
   title: "TaxBreaks.in Skills Library — Claude .zip, ChatGPT, Gemini & CLI",
   description:
     "Download verified Indian Income Tax Year 2026-27 skills for every calculation, layoff transition, and OPC/Startup rule as Claude .zip bundles, ChatGPT/Gemini prompts, and local TypeScript CLI skills.",
+  alternates: { canonical: "/skills" },
 };
 
 export default function SkillsPage() {

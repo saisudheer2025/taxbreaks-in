@@ -16,9 +16,6 @@ export const metadata: Metadata = {
   },
   description:
     "Open, source-linked directory of Indian income tax breaks for Tax Year 2026–27 (Income-tax Act, 2025 mapped to 1961 Act sections), with a private Old vs. New regime estimator, shared-cap overlap checks, and AI-ready guides.",
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     type: "website",
     locale: "en_IN",

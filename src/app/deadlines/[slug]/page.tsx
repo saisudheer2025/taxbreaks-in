@@ -20,6 +20,7 @@ export async function generateMetadata({
   return {
     title: def.title,
     description: def.description,
+    alternates: { canonical: `/deadlines/${def.slug}` },
   };
 }
 

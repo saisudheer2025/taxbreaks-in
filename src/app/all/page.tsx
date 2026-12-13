@@ -5,6 +5,7 @@ import { RegimeBadge } from "@/components/RegimeBadge";
 export const metadata = {
   title: "All Tax Breaks A to Z",
   description: "Alphabetical directory of Indian income tax breaks for FY 2026–27.",
+  alternates: { canonical: "/all" },
 };
 
 export default function AllBreaksIndexPage() {

@@ -20,6 +20,7 @@ export async function generateMetadata({
   return {
     title: `${entry.name} Tax Breaks & Incentives (FY 2026–27)`,
     description: `All ${entry.count} Indian income tax deductions, exemptions, and rates applicable to ${entry.name} entities for Tax Year 2026–27.`,
+    alternates: { canonical: `/entities/${entry.slug}` },
   };
 }
 

@@ -11,6 +11,7 @@ export const metadata = {
   title: "India Tax Calendar (FY 2026–27)",
   description:
     "Chronological advance tax, investment cutoff, and ITR filing dates for Indian Tax Year 2026–27 with downloadable .ics calendar.",
+  alternates: { canonical: "/calendar" },
 };
 
 export default function CalendarPage() {

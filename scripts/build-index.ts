@@ -93,6 +93,7 @@ function main() {
     "- Downloadable AI Agent Skills directory (JSON): /skills.json",
     "- Skills Library Portal (Claude .zip, ChatGPT/Gemini, CLI): /skills",
     "- Full catalog (Markdown): /breaks.md",
+    "- Complete LLM full-context text bundle: /llms-full.txt",
     "- Individual break dossier (Markdown): /breaks/<slug>.md",
     "- Statutory deadlines (.ics): /tax-calendar-2026-27.ics",
     "",
@@ -102,8 +103,8 @@ function main() {
     ),
     "",
     "## Interactive Tools",
-    "- Old vs New Regime + Break-Even + HRA + 44ADA + 80GG + NRI Residency + Advance Tax: /compare",
-    "- Bidirectional 1961 <-> 2025 Act Section Crosswalk: /comparator",
+    "- Old vs New Regime + Break-Even + HRA + 44ADA + 80GG + NRI Residency + Capital Loss + Advance Tax: /compare",
+    "- Bidirectional 1961 <-> 2025 Act Section Crosswalk: /crosswalk",
     "- Bring-Your-Own-Data LLM Prompt Studio: /agent",
     "- What Changed in FY 2026-27 (IT Act 2025, Finance Act 2026 & Rules 2026): /changes",
     "- Saved List & Shared-Cap Conflict Detector: /saved",
@@ -118,6 +119,13 @@ function main() {
     "",
   ].join("\n");
   fs.writeFileSync(path.join(publicDir, "llms.txt"), llmsTxt, "utf-8");
+
+  // 4b. public/llms-full.txt (complete index header + full Markdown catalog for LLM ingestion)
+  fs.writeFileSync(
+    path.join(publicDir, "llms-full.txt"),
+    `${llmsTxt}\n---\n\n${allMd}\n`,
+    "utf-8"
+  );
 
   // 5. public/tax-calendar-2026-27.ics
   const ics = generateIcsCalendar(deadlines);

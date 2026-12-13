@@ -20,6 +20,7 @@ export async function generateMetadata({
   return {
     title: `${entry.name} Tax Breaks (FY 2026–27)`,
     description: `All ${entry.count} Indian income tax breaks under ${entry.name} mapped across the Income-tax Act, 2025 and 1961 Act.`,
+    alternates: { canonical: `/topics/${entry.slug}` },
   };
 }
 

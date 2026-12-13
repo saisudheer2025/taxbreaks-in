@@ -12,6 +12,7 @@ export const metadata = {
   title: "AI Tax Prompt Studio & Machine-Readable Data",
   description:
     "Customizable bring-your-own-data prompts for Claude, ChatGPT, and Gemini alongside structured JSON and Markdown endpoints for Indian Tax Year 2026–27.",
+  alternates: { canonical: "/agent" },
 };
 
 export default function AgentPage() {

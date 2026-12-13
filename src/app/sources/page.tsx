@@ -5,6 +5,7 @@ export const metadata = {
   title: "Sources, Scope & Plain-English Tax Glossary",
   description:
     "Primary Government of India sources, entity scope, regime label definitions, and plain-English Indian tax glossary for Tax Year 2026–27.",
+  alternates: { canonical: "/sources" },
 };
 
 const OFFICIAL_SOURCES = [
