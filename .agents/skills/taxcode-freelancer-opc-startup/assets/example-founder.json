@@ -1,0 +1,11 @@
+{
+  "entityKind": "company",
+  "isResident": true,
+  "totalIncomeOver50L": false,
+  "hasCapitalGainsOrMultipleHomes": false,
+  "hasForeignAssetsOrIncome": false,
+  "hasPresumptive44ADOr44ADA": false,
+  "hasRegularBusinessOrFno": false,
+  "requiresTaxAuditOrTransferPricing": "none",
+  "optingForOldRegime": false
+}

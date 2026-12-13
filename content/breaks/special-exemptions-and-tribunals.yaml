@@ -1,0 +1,1178 @@
+- id: agricultural-income-from-qualifying-indian-land
+  slug: agricultural-income-from-qualifying-indian-land
+  title: Agricultural income from qualifying Indian land
+  summary: Agricultural income meeting the statutory definition is excluded from total
+    income.
+  plain_english: Agricultural income meeting the statutory definition is excluded
+    from total income. Applies under Schedule II, item 1; Section 2(5) (earlier Sec.
+    10(1) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Agriculture
+  act_2025_section: Schedule II, item 1; Section 2(5)
+  act_1961_section: Section 10(1)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=498
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 498
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=498
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 2
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=2
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible agricultural income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Land, use, process and source matter. Agricultural income may still affect the
+    rate on other income in covered cases.
+  how_to_claim:
+  - Keep land, crop, production and sale records and apply partial integration if
+    required.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: rural-agricultural-land-outside-capital-asset-rules
+  slug: rural-agricultural-land-outside-capital-asset-rules
+  title: Rural agricultural land outside capital asset rules
+  summary: Indian agricultural land outside statutory urban limits may fall outside
+    the definition of a capital asset.
+  plain_english: Indian agricultural land outside statutory urban limits may fall
+    outside the definition of a capital asset. Applies under Section 2(22)(iii) (earlier
+    Sec. 2(14)(iii) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Agriculture
+  act_2025_section: Section 2(22)(iii)
+  act_1961_section: Section 2(14)(iii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=5
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 5
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=5
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 6
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=6
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Qualifying land outside capital gains
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The land must qualify as agricultural. Urban limits include qualifying municipal
+    or cantonment areas with a population of at least 10,000 and aerial distances
+    of up to 2, 6 or 8 kilometres from their boundaries, depending on population.
+  how_to_claim:
+  - Verify the statutory location and land-use evidence before computing the sale.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: approved-public-interest-awards-and-rewards
+  slug: approved-public-interest-awards-and-rewards
+  title: Approved public-interest awards and rewards
+  summary: A government or approved public-interest award can be excluded from income.
+  plain_english: A government or approved public-interest award can be excluded from
+    income. Applies under Schedule II, item 10 (earlier Sec. 10(17A) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Schedule II, item 10
+  act_1961_section: Section 10(17A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 501
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible award
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The award must be instituted or approved as described in the statute. Private
+    awards do not automatically qualify.
+  how_to_claim:
+  - Keep the award terms and responsible authority’s approval.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: government-compensation-for-a-disaster
+  slug: government-compensation-for-a-disaster
+  title: Government compensation for a disaster
+  summary: Covered disaster compensation paid by government or a local authority can
+    be excluded.
+  plain_english: Covered disaster compensation paid by government or a local authority
+    can be excluded. Applies under Schedule III, item 3 (earlier Sec. 10(10BC) of
+    1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 3
+  act_1961_section: Section 10(10BC)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=504
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 504
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=504
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible compensation
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The individual or legal heir cannot claim this relief for a loss or damage amount
+    already allowed as a deduction.
+  how_to_claim:
+  - Keep the authority’s compensation order and check prior expense claims.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: disability-pension-after-invaliding-out-of-the-armed-forces
+  slug: disability-pension-after-invaliding-out-of-the-armed-forces
+  title: Disability pension after invaliding out of the armed forces
+  summary: Specified disability pension can be exempt for armed forces or paramilitary
+    personnel invalided out of service.
+  plain_english: Specified disability pension can be exempt for armed forces or paramilitary
+    personnel invalided out of service. Applies under Schedule III, item 38A.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Armed forces
+  act_2025_section: Schedule III, item 38A
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=66
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 66
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=66
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible disability pension
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Disability must be attributable to or aggravated by service. The rule distinguishes
+    invaliding from ordinary retirement.
+  how_to_claim:
+  - Keep the pension sanction, disability assessment and release order.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: interest-on-a-motor-accident-claims-award
+  slug: interest-on-a-motor-accident-claims-award
+  title: Interest on a motor accident claims award
+  summary: Covered interest on compensation awarded under the Motor Vehicles Act is
+    exempt.
+  plain_english: Covered interest on compensation awarded under the Motor Vehicles
+    Act is exempt. Applies under Schedule III, item 38B.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 38B
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=66
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 66
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=66
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible interest
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The recipient must be the injured or otherwise eligible individual or their legal
+    heir and the award must meet the provision.
+  how_to_claim:
+  - Separate the interest from the compensation and retain the tribunal award.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: gratuity-paid-to-family-after-an-employees-death
+  slug: gratuity-paid-to-family-after-an-employees-death
+  title: Gratuity paid to family after an employee’s death
+  summary: Qualifying gratuity received by the widow, children or dependants of a
+    deceased employee is excluded.
+  plain_english: Qualifying gratuity received by the widow, children or dependants
+    of a deceased employee is excluded. Applies under Schedule III, item 38 (earlier
+    Sec. 10(10) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 38
+  act_1961_section: Section 10(10)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=513
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 513
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=513
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 41
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=41
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible gratuity
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The exempt amount is computed with reference to the listed salary gratuity rules.
+  how_to_claim:
+  - Keep the employer’s settlement calculation and recipient evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: specified-scheduled-tribe-income
+  slug: specified-scheduled-tribe-income
+  title: Specified Scheduled Tribe income
+  summary: Statutory relief can apply to specified income of eligible Scheduled Tribe
+    members.
+  plain_english: Statutory relief can apply to specified income of eligible Scheduled
+    Tribe members. Applies under Schedule III, item 19 (earlier Sec. 10(26) of 1961
+    Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 19
+  act_1961_section: Section 10(26)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=508
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 508
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=508
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible regional income and securities receipts
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Both membership and residence in listed areas or states matter. The law covers
+    qualifying locally sourced income and certain dividends or securities interest.
+  how_to_claim:
+  - Keep recognition and residence records and establish the source of each receipt.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: specified-sikkimese-income
+  slug: specified-sikkimese-income
+  title: Specified Sikkimese income
+  summary: A person who fits the statutory definition of Sikkimese can exclude listed
+    income.
+  plain_english: A person who fits the statutory definition of Sikkimese can exclude
+    listed income. Applies under Schedule III, item 20 (earlier Sec. 10(26AAA) of
+    1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 20
+  act_1961_section: Section 10(26AAA)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=508
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 508
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=508
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The exemption covers qualifying Sikkim-source income and certain dividends or
+    securities interest. Check the specific definition and exclusions.
+  how_to_claim:
+  - Keep statutory status records and source evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: approved-replanting-subsidy-for-growers
+  slug: approved-replanting-subsidy-for-growers
+  title: Approved replanting subsidy for growers
+  summary: A prescribed subsidy for replacing or replanting qualifying plantation
+    crops can be excluded.
+  plain_english: A prescribed subsidy for replacing or replanting qualifying plantation
+    crops can be excluded. Applies under Schedule III, item 21 (earlier Sec. 10(30),
+    10(31) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Agriculture
+  act_2025_section: Schedule III, item 21
+  act_1961_section: Section 10(30), 10(31)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=509
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 509
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=509
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible subsidy
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The crop, approved scheme and certifications must qualify. An ordinary business
+    grant may follow different rules.
+  how_to_claim:
+  - Keep the approved scheme and subsidy statement.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: reverse-mortgage-payments-to-an-individual
+  slug: reverse-mortgage-payments-to-an-individual
+  title: Reverse mortgage payments to an individual
+  summary: A qualifying reverse-mortgage loan amount is excluded whether paid in a
+    lump sum or in instalments.
+  plain_english: A qualifying reverse-mortgage loan amount is excluded whether paid
+    in a lump sum or in instalments. Applies under Schedule III, item 35 (earlier
+    Sec. 10(43) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Homeowner
+  - Retired or 60+
+  act_2025_section: Schedule III, item 35
+  act_1961_section: Section 10(43)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=512
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 512
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=512
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible loan receipts
+  deadline_code: jun_15
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The transaction must be a qualifying reverse mortgage cross-referenced by Section
+    70.
+  how_to_claim:
+  - Keep your loan agreement, scheme details and payment schedule.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: reverse-mortgage-without-immediate-capital-gains
+  slug: reverse-mortgage-without-immediate-capital-gains
+  title: Reverse mortgage without immediate capital gains
+  summary: A qualifying reverse-mortgage transaction is excluded from immediate transfer
+    treatment.
+  plain_english: A qualifying reverse-mortgage transaction is excluded from immediate
+    transfer treatment. Applies under Section 70(1)(zh) (earlier Sec. 47(xvi) of 1961
+    Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Homeowner
+  act_2025_section: Section 70(1)(zh)
+  act_1961_section: Section 47(xvi)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 113
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The underlying mortgage must fall under the notified scheme. Later sale or enforcement
+    must be assessed separately.
+  how_to_claim:
+  - Keep scheme identification and property and loan records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: transfer-qualifying-artworks-or-collections-to-a-public-institution
+  slug: transfer-qualifying-artworks-or-collections-to-a-public-institution
+  title: Transfer qualifying artworks or collections to a public institution
+  summary: A qualifying transfer of listed cultural assets to a specified public recipient
+    falls outside the transfer charge.
+  plain_english: A qualifying transfer of listed cultural assets to a specified public
+    recipient falls outside the transfer charge. Applies under Section 70(1)(zc) (earlier
+    Sec. 47(ix) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Section 70(1)(zc)
+  act_1961_section: Section 47(ix)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=112
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 112
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=112
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The asset and recipient must match the statute or notification.
+  how_to_claim:
+  - Document the asset, recipient status and transfer terms.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: house-property-or-other-source-income-of-registered-trade-unions
+  slug: house-property-or-other-source-income-of-registered-trade-unions
+  title: House-property or other-source income of registered trade unions
+  summary: A qualifying registered union or association of registered unions may exclude
+    certain income.
+  plain_english: A qualifying registered union or association of registered unions
+    may exclude certain income. Applies under Schedule III, item 31 (earlier Sec.
+    10(24) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 31
+  act_1961_section: Section 10(24)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=511
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 511
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=511
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The organisation’s registration, principal role and statutory income heads must
+    match the provision.
+  how_to_claim:
+  - Separate eligible receipts and retain the union registration.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: specified-income-from-a-notified-international-sporting-event
+  slug: specified-income-from-a-notified-international-sporting-event
+  title: Specified income from a notified international sporting event
+  summary: A person notified for an eligible international event in India can exclude
+    specified event income.
+  plain_english: A person notified for an eligible international event in India can
+    exclude specified event income. Applies under Schedule III, item 33 (earlier Sec.
+    10(39) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 33
+  act_1961_section: Section 10(39)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=511
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 511
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=511
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 512
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=512
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Notified income and extent
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The sport, approval, participation from more than two countries and government
+    notifications must all qualify.
+  how_to_claim:
+  - Match the event and person with the official notification and keep separate event
+    accounts.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: approved-research-associations-eligible-income
+  slug: approved-research-associations-eligible-income
+  title: Approved research association’s eligible income
+  summary: Certain approved research associations may exclude covered income with
+    prescribed application and investment conditions.
+  plain_english: Certain approved research associations may exclude covered income
+    with prescribed application and investment conditions. Applies under Schedule
+    III, item 23 (earlier Sec. 10(21) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 23
+  act_1961_section: Section 10(21)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=509
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 509
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=509
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible research association income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The organisation’s approval, specified purpose, accounts and investment treatment
+    control.
+  how_to_claim:
+  - Keep the approval and document application, deposits and eligible activities.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: promotion-of-a-notified-profession
+  slug: promotion-of-a-notified-profession
+  title: Promotion of a notified profession
+  summary: An approved body promoting a specified profession may exclude eligible
+    non-business income.
+  plain_english: An approved body promoting a specified profession may exclude eligible
+    non-business income. Applies under Schedule III, item 24 (earlier Sec. 10(23A)
+    of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 24
+  act_1961_section: Section 10(23A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=509
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 509
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=509
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible non-business income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Approval and compliance with the statutory purpose, income and investment conditions
+    apply.
+  how_to_claim:
+  - Retain approval and separate any business activity in the accounts.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: income-of-an-approved-association-supporting-armed-forces-personnel
+  slug: income-of-an-approved-association-supporting-armed-forces-personnel
+  title: Income from approved khadi and village industries
+  summary: An approved charitable trust or registered society can exempt income from
+    producing, selling or marketing khadi or village industry products.
+  plain_english: An approved charitable trust or registered society can exempt income
+    from producing, selling or marketing khadi or village industry products. Applies
+    under Schedule III, item 25 (earlier Sec. 10(23AA), 10(23AAA) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Trust / RNPO
+  topics:
+  - Other exemptions
+  personas:
+  - Nonprofit
+  act_2025_section: Schedule III, item 25
+  act_1961_section: Section 10(23AA), 10(23AAA)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=510
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 510
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=510
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Qualifying operating income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The institution must exist solely for the development of khadi or village industries
+    and apply or accumulate its income for that purpose. Khadi and Village Industries
+    Commission approval can run for up to three tax years at a time.
+  how_to_claim:
+  - Keep the approval and records showing how the income is applied or accumulated.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-7
+- id: non-business-income-at-a-qualifying-investment-fund
+  slug: non-business-income-at-a-qualifying-investment-fund
+  title: Non-business income at a qualifying investment fund
+  summary: A qualifying investment fund excludes eligible non-business income at fund
+    level under the pass-through structure.
+  plain_english: A qualifying investment fund excludes eligible non-business income
+    at fund level under the pass-through structure. Applies under Schedule V, item
+    1 (earlier Sec. 10(23FBA) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Schedule V, item 1
+  act_1961_section: Section 10(23FBA)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=520
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 520
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=520
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible non-business income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The fund must meet the statutory definition. Investor-level and business income
+    can be taxed differently.
+  how_to_claim:
+  - Separate income by type and issue accurate investor statements.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: fund-business-income-already-taxed-at-fund-level
+  slug: fund-business-income-already-taxed-at-fund-level
+  title: Fund business income already taxed at fund level
+  summary: The specified investor share of an investment fund’s business income is
+    excluded at unit-holder level.
+  plain_english: The specified investor share of an investment fund’s business income
+    is excluded at unit-holder level. Applies under Schedule V, item 2 (earlier Sec.
+    10(23FBB) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Investor
+  act_2025_section: Schedule V, item 2
+  act_1961_section: Section 10(23FBB)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=520
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 520
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=520
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible unit-holder share
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - This applies to the statutory share of business income under Section 224. Other
+    fund distributions follow their own classification.
+  how_to_claim:
+  - Use the fund’s classification and investor tax reporting.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: eligible-interest-dividends-and-direct-reit-rents-at-trust-level
+  slug: eligible-interest-dividends-and-direct-reit-rents-at-trust-level
+  title: Eligible interest, dividends and direct REIT rents at trust level
+  summary: A qualifying business trust can exclude specified SPV receipts and a qualifying
+    REIT can exclude direct property rent.
+  plain_english: A qualifying business trust can exclude specified SPV receipts and
+    a qualifying REIT can exclude direct property rent. Applies under Schedule V,
+    items 3–4 (earlier Sec. 10(23FC), 10(23FCA) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Trust / RNPO
+  topics:
+  - Other exemptions
+  personas:
+  - Nonprofit
+  act_2025_section: Schedule V, items 3–4
+  act_1961_section: Section 10(23FC), 10(23FCA)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=520
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 520
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=520
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Specified incoming income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Treatment differs at trust and unit-holder levels. The trust, SPV and exact income
+    stream must qualify.
+  how_to_claim:
+  - Classify trust-level receipts separately and check the corresponding investor
+    tax report.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-7
+- id: qualifying-business-trust-distributions-to-unit-holders
+  slug: qualifying-business-trust-distributions-to-unit-holders
+  title: Qualifying business trust distributions to unit holders
+  summary: Certain components of a REIT or InvIT distribution can be exempt in the
+    holder’s hands.
+  plain_english: Certain components of a REIT or InvIT distribution can be exempt
+    in the holder’s hands. Applies under Schedule V, item 5, as amended (earlier Sec.
+    10(23FD) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  - Trust / RNPO
+  topics:
+  - Other exemptions
+  personas:
+  - Investor
+  act_2025_section: Schedule V, item 5, as amended
+  act_1961_section: Section 10(23FD)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=520
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 520
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=520
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 521
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=521
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Taxation and Other Laws (Amendment) Act, 2026 · Gazette of India, p. 1
+    url: https://egazette.gov.in/WriteReadData/2026/275521.pdf#page=1
+    authority: Gazette of India
+    doc_type: Circular / Notification
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible component of distribution
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Qualifying SPV dividends are eligible regardless of the SPV’s tax election under
+    the August amendment effective from 1 April 2026. The exemption excludes the distribution
+    of SPV interest and rent from property directly owned by a REIT.
+  how_to_claim:
+  - Reconcile the trust’s component statement with the taxable and exempt amounts.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-7
+- id: qualifying-indian-infrastructure-investment-by-specified-sovereign-or-pension-funds
+  slug: qualifying-indian-infrastructure-investment-by-specified-sovereign-or-pension-funds
+  title: Qualifying Indian infrastructure investment by specified sovereign or pension
+    funds
+  summary: Certain specified foreign government or pension investors can exclude listed
+    income from eligible Indian investment.
+  plain_english: Certain specified foreign government or pension investors can exclude
+    listed income from eligible Indian investment. Applies under Schedule V, item
+    7 (earlier Sec. 10(23FE) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - Trust / RNPO
+  topics:
+  - Other exemptions
+  personas:
+  - Investor
+  act_2025_section: Schedule V, item 7
+  act_1961_section: Section 10(23FE)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=521
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 521
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=521
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible infrastructure investment income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The investor, investment dates and eligible infrastructure vehicle must qualify
+    and the investment is generally held for at least three years.
+  how_to_claim:
+  - Verify investor notification and keep investment and holding records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-6
+  - ITR-7
+- id: royalties-on-eligible-books
+  slug: royalties-on-eligible-books
+  title: Royalties on eligible books
+  summary: Resident authors may deduct eligible income from qualifying literary, artistic
+    or scientific books.
+  plain_english: Resident authors may deduct eligible income from qualifying literary,
+    artistic or scientific books. Applies under Section 151 (earlier Sec. 80QQB of
+    1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Other exemptions
+  personas:
+  - Self-employed
+  act_2025_section: Section 151
+  act_1961_section: Section 80QQB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=182
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 182
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=182
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 300000
+  max_tax_savings_top_slab_inr: 93600
+  amount_label: Up to ₹3,00,000
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Eligible royalties, exclusions for listed publication types, certification and
+    foreign receipt conditions apply.
+  how_to_claim:
+  - Keep the royalty certificate and document any foreign proceeds and remittance.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-3
+- id: royalties-on-an-eligible-registered-patent
+  slug: royalties-on-an-eligible-registered-patent
+  title: Royalties on an eligible registered patent
+  summary: A resident patentee can deduct eligible royalty from a covered registered
+    patent.
+  plain_english: A resident patentee can deduct eligible royalty from a covered registered
+    patent. Applies under Section 152 (earlier Sec. 80RRB of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Other exemptions
+  personas:
+  - Self-employed
+  act_2025_section: Section 152
+  act_1961_section: Section 80RRB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=183
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 183
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=183
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 184
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=184
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 300000
+  max_tax_savings_top_slab_inr: 93600
+  amount_label: Up to ₹3,00,000
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The patent, registration date, royalty classification, certification and remittance
+    rules must be met.
+  how_to_claim:
+  - Retain the patent registration and royalty certificate and claim the permitted
+    amount.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-3
+- id: profit-from-eligible-biodegradable-waste-processing
+  slug: profit-from-eligible-biodegradable-waste-processing
+  title: Profit from eligible biodegradable waste processing
+  summary: Qualifying waste-processing businesses can deduct covered profits for the
+    statutory period.
+  plain_english: Qualifying waste-processing businesses can deduct covered profits
+    for the statutory period. Applies under Section 145 (earlier Sec. 80JJA of 1961
+    Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Other exemptions
+  personas:
+  - Salaried
+  act_2025_section: Section 145
+  act_1961_section: Section 80JJA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=178
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 178
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=178
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Five consecutive tax years
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The business must treat or process biodegradable waste for specified outputs such
+    as power, biogas or organic manure.
+  how_to_claim:
+  - Document commissioning, eligible outputs and profits by activity.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-2

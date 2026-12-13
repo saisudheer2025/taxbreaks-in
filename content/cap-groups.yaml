@@ -1,0 +1,50 @@
+- id: IN_80C_150K
+  label: Section 123 / 80C Shared Basket
+  shared_limit_inr: 150000
+  act_2025_ref: Section 123 + Schedule XV
+  act_1961_ref: Section 80C
+  regime_scope: old
+  explanation: PPF, ELSS, EPF employee share, LIC, Sukanya Samriddhi, children's tuition
+    fees, and home loan principal share a single ₹1,50,000 combined annual deduction
+    limit.
+- id: IN_80D_SELF
+  label: Section 126 / 80D (Self & Family)
+  shared_limit_inr: 25000
+  act_2025_ref: Section 126
+  act_1961_ref: Section 80D
+  regime_scope: old
+  explanation: Self, spouse, and dependent children health insurance + ₹5,000 preventive
+    checkup share a ₹25,000 limit (₹50,000 if senior citizen).
+- id: IN_80D_PARENTS
+  label: Section 126 / 80D (Parents)
+  shared_limit_inr: 50000
+  act_2025_ref: Section 126
+  act_1961_ref: Section 80D
+  regime_scope: old
+  explanation: Parents' health insurance is capped at ₹25,000 (or ₹50,000 if parents
+    are 60+), inclusive of preventive health checkups.
+- id: IN_NPS_80CCD1B_50K
+  label: Additional NPS Tier-I Deduction
+  shared_limit_inr: 50000
+  act_2025_ref: Section 124(3)–(4)
+  act_1961_ref: Section 80CCD(1B)
+  regime_scope: old
+  explanation: Exclusive ₹50,000 NPS Tier-I deduction (including NPS Vatsalya minor
+    accounts) over and above the ₹1,50,000 Section 123 / 80C limit.
+- id: IN_24B_HOME_200K
+  label: Home Loan Interest (Self-Occupied)
+  shared_limit_inr: 200000
+  act_2025_ref: Section 22(1)–(2)
+  act_1961_ref: Section 24(b)
+  regime_scope: old
+  explanation: Total self-occupied home loan interest (combining current-year s.22(1)(b)
+    and 1/5th pre-construction s.22(1)(c) under Finance Act 2026 s.22(2)) is capped
+    at ₹2,00,000 per year across up to 2 self-occupied homes.
+- id: IN_LTCG_112A_125K
+  label: Annual Equity LTCG Exemption
+  shared_limit_inr: 125000
+  act_2025_ref: Section 198
+  act_1961_ref: Section 112A
+  regime_scope: either
+  explanation: All listed equity shares and equity mutual fund long-term gains share
+    one ₹1,25,000 annual tax-free exemption.

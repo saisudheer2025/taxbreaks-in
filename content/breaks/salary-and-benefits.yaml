@@ -1,0 +1,2123 @@
+- id: standard-deduction-salaried
+  slug: standard-deduction-salaried
+  title: Standard deduction for salaried & pensioners
+  summary: 'Automatic flat deduction from gross salary or family pension: ₹75,000 under the New Regime and ₹50,000 under the Old Regime, no bills required.'
+  status: active
+  regime: either
+  kind: deduction
+  done_by: employer
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Retired or 60+
+  act_2025_section: Section 19(1)
+  act_1961_section: Section 16(ia)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=41
+  cap_group_id: null
+  max_claim_amount_inr: 75000
+  max_tax_savings_top_slab_inr: 23400
+  amount_label: ₹75,000 (New) / ₹50,000 (Old)
+  deadline_code: anytime
+  who_qualifies:
+  - Resident and non-resident salaried employees drawing taxable salary.
+  - Pensioners receiving regular pension taxed under the head Salaries.
+  how_to_claim:
+  - Your employer automatically subtracts ₹75,000 (New) or ₹50,000 (Old) in Form 16.
+  - Verify the deduction appears in Schedule Salary when filing your ITR.
+  watch_out_for:
+  - Not available against freelance/business receipts (44AD/44ADA) or family pension (separate ₹25,000 New Regime limit).
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  - ITR-3
+  compliance_forms:
+  - Form 130 (Rule 215; legacy Form 16)
+  worked_example: Gross salary ₹12,75,000 under New Regime → subtract ₹75,000 standard deduction → ₹12,00,000 taxable → Section 156 rebate wipes out ₹60,000 slab tax → ₹0 payable.
+  sources:
+  - title: Income-tax Act, 2025 · Section 19(1)
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=41
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income Tax Department · 2025 Act Transition FAQs
+    url: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq
+    authority: CBDT / ITD
+    doc_type: e-Filing Guide
+  plain_english: Every salaried employee and pensioner automatically gets ₹75,000 knocked off taxable salary in the New Regime (₹50,000 in Old)—zero bills or proofs needed.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 42
+  calculator_anchor: /compare#salary-inputs
+  entity_types:
+  - Individual
+- id: section-156-rebate
+  slug: section-156-rebate
+  title: Resident individual tax rebate (Sec 156 / 87A)
+  summary: Reduces normal-rate income tax to ₹0 for resident individuals up to ₹12,00,000 taxable income in the New Regime (₹5,00,000 in Old Regime).
+  status: active
+  regime: either
+  kind: rebate
+  done_by: you
+  topics:
+  - Salary & benefits
+  - Filing & deadlines
+  personas:
+  - Salaried
+  - Self-employed
+  - Retired or 60+
+  act_2025_section: Section 156
+  act_1961_section: Section 87A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=186
+  cap_group_id: null
+  max_claim_amount_inr: 60000
+  max_tax_savings_top_slab_inr: 62400
+  amount_label: Up to ₹60,000 rebate (New) / ₹12,500 (Old)
+  deadline_code: jul_31
+  who_qualifies:
+  - Resident individuals only (excludes NRIs and HUFs).
+  - 'New Regime: normal taxable income up to ₹12,00,000 (effectively ₹12,75,000 gross salary with ₹75,000 standard deduction), with marginal relief just above ₹12,00,000.'
+  - 'Old Regime: total taxable income up to ₹5,00,000.'
+  how_to_claim:
+  - Applied automatically by the ITR portal after slab tax computation and before 4% cess.
+  watch_out_for:
+  - Does not wipe out special-rate taxes under New Regime—listed equity STCG (20% u/s 196), equity LTCG above ₹1.25L (12.5% u/s 198), and crypto/VDA (30% u/s 194) remain payable.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  - ITR-3
+  - ITR-4
+  compliance_forms:
+  - 'Rule 136 in-return Old Regime option (legacy AY 2026-27: Form 10-IEA)'
+  worked_example: New Regime normal taxable income ₹12,10,000 → slab tax ₹61,500 exceeds ₹12L by ₹10,000 → marginal relief reduces tax to ₹10,000 + 4% cess = ₹10,400.
+  sources:
+  - title: Income-tax Act, 2025 · Section 156
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=186
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf
+    authority: Gazette of India
+    doc_type: Finance Act
+  - title: Income Tax Department · 2025 Act Transition FAQs
+    url: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq
+    authority: CBDT / ITD
+    doc_type: e-Filing Guide
+  plain_english: If your total taxable income is ₹12,00,000 or less under the New Regime, your slab tax drops to zero (effectively ₹12.75L salary with ₹75k standard deduction); excludes special-rate capital gains.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 43
+  calculator_anchor: /compare#salary-inputs
+  entity_types:
+  - Individual
+- id: house-rent-allowance-hra
+  slug: house-rent-allowance-hra
+  title: House Rent Allowance (HRA) exemption
+  summary: 'Exempts the lowest of HRA received, rent paid minus 10% of Basic+DA, or 50% (8 Rule 279 metros: Mumbai, Delhi, Kolkata, Chennai, Hyderabad, Pune, Ahmedabad, Bengaluru) / 40% elsewhere.'
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  topics:
+  - Salary & benefits
+  - Home & rent
+  personas:
+  - Salaried
+  - Renter
+  act_2025_section: Section 11 & Schedule III, item 11
+  act_1961_section: Section 10(13A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=506
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Formula-based (up to 50% in 8 metros)
+  deadline_code: mar_31
+  who_qualifies:
+  - Salaried employees receiving HRA as a salary component and paying actual rent for residential accommodation.
+  - Under Income-tax Rules, 2026 Rule 279, the 50% cap applies to Mumbai, Kolkata, Delhi, Chennai, Hyderabad, Pune, Ahmedabad, and Bengaluru (40% for all other cities).
+  - Only available under the Old Tax Regime.
+  how_to_claim:
+  - Submit rent receipts and rental agreement to your employer before payroll proof cutoff (usually Jan–Feb).
+  - Provide landlord PAN if annual rent exceeds ₹1,00,000.
+  watch_out_for:
+  - Paying rent to a spouse is generally disallowed; paying parents requires genuine bank transfers and reporting in their ITR.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  - ITR-3
+  compliance_forms:
+  - Rule 205 (Form 12BB)
+  - 'Rule 136 in-return option (legacy AY 2026-27: Form 10-IEA)'
+  worked_example: Basic+DA ₹10,00,000, HRA received ₹4,50,000, Metro rent ₹4,80,000 → min(₹4,50,000, ₹4,80,000 − ₹1,00,000 = ₹3,80,000, 50% of ₹10L = ₹5,00,000) → ₹3,80,000 exempt (Old Regime).
+  sources:
+  - title: Income-tax Act, 2025 · Schedule III, item 11
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=506
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · Rule 279
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=244
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: CBDT · Rule 205, evidence for payroll claims
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=155
+    authority: CBDT / ITD
+    doc_type: Rules
+  plain_english: Under the Old Regime, salaried renters receiving HRA can exempt rent minus 10% of Basic+DA, capped at 50% in 8 notified Rule 279 metros (Mumbai, Delhi, Kolkata, Chennai, Hyderabad, Pune, Ahmedabad, Bengaluru) or 40% elsewhere.
+  when_to_act: Calculate for the period of rented occupation and report the exemption on your return.
+  last_verified: '2026-12-12'
+  featured_rank: 44
+  calculator_anchor: /compare#hra-calc
+  entity_types:
+  - Individual
+- id: employer-nps-80ccd2
+  slug: employer-nps-80ccd2
+  title: Employer NPS contribution (corporate/govt)
+  summary: 'Deduction on employer contributions to your Tier-I NPS account: up to 14% of Basic+DA in the New Regime (10% in Old Regime).'
+  status: active
+  regime: either
+  kind: deduction
+  done_by: employer
+  topics:
+  - Salary & benefits
+  - Retirement & pensions
+  personas:
+  - Salaried
+  - Retired or 60+
+  act_2025_section: Section 124(1)–(2)
+  act_1961_section: Section 80CCD(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=160
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to 14% of Basic+DA (New) / 10% (Old)
+  deadline_code: mar_31
+  who_qualifies:
+  - Salaried employees whose employer offers Corporate NPS as part of CTC restructuring.
+  - One of the very few major deductions available in the New Tax Regime.
+  how_to_claim:
+  - Opt into Corporate NPS via your HR/payroll portal and link your PRAN.
+  - Confirm Form 16 Part B reports the 80CCD(2) / Sec 128 deduction.
+  watch_out_for:
+  - Combined employer contributions to EPF + NPS + Superannuation above ₹7,50,000/year become taxable as a perquisite.
+  sources:
+  - title: Income-tax Act, 2025 · Section 124(1)–(2)
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=160
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Your employer's contribution to your Tier-I NPS account (up to 14% of Basic+DA under the New Regime, or 10% in Old) comes off your taxable salary even in the New Regime.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 45
+  calculator_anchor: /compare#salary-inputs
+  entity_types:
+  - Individual
+  - HUF
+  worked_example: Directing ₹1,40,000 (14% of ₹10,00,000 Basic+DA) into corporate Tier-I NPS cuts New-Regime taxable income by the full ₹1,40,000 u/s 124(1)–(2) (saving ₹43,680 at 30% + cess vs 10% cap for private employers in Old Regime).
+- id: gratuity-exemption
+  slug: gratuity-exemption
+  title: Retirement or separation gratuity exemption
+  summary: Exempts statutory gratuity received on retirement, resignation (after 5 years), or death up to ₹20,00,000 for private-sector employees.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  topics:
+  - Salary & benefits
+  - Retirement & pensions
+  personas:
+  - Salaried
+  - Changing jobs
+  - Retired or 60+
+  act_2025_section: Section 19(1), table items 3–6
+  act_1961_section: Section 10(10)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=41
+  cap_group_id: null
+  max_claim_amount_inr: 2000000
+  max_tax_savings_top_slab_inr: 624000
+  amount_label: Up to ₹20,00,000 lifetime (private) / Full (govt)
+  deadline_code: anytime
+  who_qualifies:
+  - Government employees (100% exempt) and private-sector employees covered under or outside the Payment of Gratuity Act.
+  how_to_claim:
+  - Verify Form 16 and employer full-and-final settlement statement classify the exempt portion properly.
+  watch_out_for:
+  - The ₹20,00,000 exemption cap is a cumulative lifetime limit across all employers.
+  sources:
+  - title: Income-tax Act, 2025 · Section 19(1), table items 3–6
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=41
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: CBDT Notification 16/2019 · Notified gratuity tax limit
+    url: https://egazette.gov.in/WriteReadData/2019/199504.pdf#page=2
+    authority: Gazette of India
+    doc_type: Circular / Notification
+  - title: Ministry of Labour and Employment · Statutory gratuity limit
+    url: https://www.labour.gov.in/static/uploads/2026/11/da640b1558a315e81e22ce5ac12f463f.pdf#page=17
+    authority: Ministry of Labour
+    doc_type: Circular / Notification
+  plain_english: Retirement gratuity is fully exempt for government staff and exempt up to ₹20,00,000 lifetime under the statutory formula for most private-sector employees—available in both regimes.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 46
+  calculator_anchor: /compare#gratuity-calc
+  entity_types:
+  - Individual
+  worked_example: A private employee (PG Act covered) with 18 years service and ₹1,20,000 last Basic+DA receives ₹18,00,000 gratuity; 15/26 × ₹1,20,000 × 18 = ₹12,46,154 is exempt u/s 19(1) (within ₹20L lifetime cap) and ₹5,53,846 is taxable.
+- id: leave-encashment-retirement
+  slug: leave-encashment-retirement
+  title: Leave encashment on retirement or resignation
+  summary: Exempts unutilised earned leave encashed upon retirement or resignation up to ₹25,00,000 for non-government employees.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  topics:
+  - Salary & benefits
+  - Retirement & pensions
+  personas:
+  - Salaried
+  - Changing jobs
+  - Retired or 60+
+  act_2025_section: Section 19(1), table items 13–14
+  act_1961_section: Section 10(10AA)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=43
+  cap_group_id: null
+  max_claim_amount_inr: 2500000
+  max_tax_savings_top_slab_inr: 780000
+  amount_label: Up to ₹25,00,000 lifetime (non-govt)
+  deadline_code: anytime
+  who_qualifies:
+  - Employees encashing accumulated leave at retirement, resignation, or superannuation (not while still in active service).
+  how_to_claim:
+  - Calculate the least of actual encashment, 10 months' average salary, leave credit value (max 30 days/year), or ₹25,00,000.
+  watch_out_for:
+  - Leave encashed during active employment (without leaving the job) is fully taxable as salary.
+  sources:
+  - title: Income-tax Act, 2025 · Section 19(1), table items 13–14
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=43
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Ministry of Finance · Leave encashment limit
+    url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1927265&lang=2&reg=48
+    authority: CBDT / ITD
+    doc_type: e-Filing Guide
+  plain_english: Unused earned leave cashed out at retirement is exempt up to ₹25,00,000 lifetime for private-sector employees across both regimes.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 47
+  entity_types:
+  - Individual
+  worked_example: A retiring non-govt employee with ₹1,00,000 average monthly salary (10 mos) and 8 months earned leave receiving ₹14,00,000 gets ₹8,00,000 exempt u/s 19(1) Sl. 14 (within ₹25L lifetime cap) and ₹6,00,000 taxable.
+- id: leave-travel
+  slug: leave-travel
+  title: Leave travel allowance (LTA)
+  summary: A qualifying employer travel allowance can cover eligible domestic fares tax-free.
+  plain_english: A qualifying employer travel allowance can cover eligible domestic fares tax-free. Applies under Schedule III, item 8 (earlier Sec. 10(5) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 8
+  act_1961_section: Section 10(5)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=505
+  sources:
+  - title: Income-tax Act, 2025 · Schedule III, item 8
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=505
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · Rule 278
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=243
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible fare (Domestic travel exemption)
+  deadline_code: anytime
+  when_to_act: Claim for an eligible journey in the applicable calendar block.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Typically covers up to two eligible journeys in a four-calendar-year block, with specified fare limits and family conditions. The current calendar block is 2026–2029. Hotel stays and meals are outside the fare exemption.
+  how_to_claim:
+  - Keep tickets, proof of travel and employer allowance details. Check the relevant block and prescribed fare limit.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: professional-tax
+  slug: professional-tax
+  title: Professional tax paid on salary
+  summary: Professional tax actually paid under an applicable law can reduce taxable salary.
+  plain_english: Professional tax actually paid under an applicable law can reduce taxable salary. Applies under Section 19(1), table item 1 (earlier Sec. 16(iii) of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Section 19(1), table item 1
+  act_1961_section: Section 16(iii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=41
+  sources:
+  - title: Income-tax Act, 2025 · Section 19(1), table item 1
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=41
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Actual amount paid (Eligible tax on employment)
+  deadline_code: jul_31
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The payment must be a tax on employment under Article 276(2) of the Constitution. The new regime excludes this deduction.
+  how_to_claim:
+  - Check payslips or your salary certificate for eligible professional tax paid during the tax year.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: salary-arrears
+  slug: salary-arrears
+  title: Relief for salary or pension arrears
+  summary: Receiving several years of pay at once can push part of it into a higher tax band. Relief may reduce that effect.
+  plain_english: Receiving several years of pay at once can push part of it into a higher tax band. Relief may reduce that effect. Applies under Section 157 (earlier Sec. 89 of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Section 157
+  act_1961_section: Section 89
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=186
+  sources:
+  - title: Income-tax Act, 2025 · Section 157
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=186
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: CBDT · Rule 73 and Form 39
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=53
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Formula-based (Relief on qualifying arrears)
+  deadline_code: jul_31
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Qualifying receipts include arrears or advance salary and arrears of family pension. Relief depends on comparing the tax effect in the year of receipt and the years to which it relates.
+  how_to_claim:
+  - Gather year-by-year arrears details and file Form 39 before claiming the relief for this tax year.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: travel-allowance-on-official-tour-or-transfer
+  slug: travel-allowance-on-official-tour-or-transfer
+  title: Travel allowance on official tour or transfer
+  summary: Employer-paid travel allowance can be exempt to the extent spent on duty travel or a qualifying transfer.
+  plain_english: Employer-paid travel allowance can be exempt to the extent spent on duty travel or a qualifying transfer. Applies under Rule 280(1)(a), 280(3) (earlier Sec. 10(14)(i) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Changing jobs
+  act_2025_section: Rule 280(1)(a), 280(3)
+  act_1961_section: Section 10(14)(i)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 245
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Actual eligible expense
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The allowance must specifically cover qualifying official travel. Leave travel has different rules.
+  how_to_claim:
+  - Keep travel orders, tickets and proof of actual costs.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: packing-and-transport-on-a-job-transfer
+  slug: packing-and-transport-on-a-job-transfer
+  title: Packing and transport on a job transfer
+  summary: A transfer allowance for packing and moving personal effects may be exempt.
+  plain_english: A transfer allowance for packing and moving personal effects may be exempt. Applies under Rule 280(1)(b), 280(3) (earlier Sec. 10(14)(i) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Changing jobs
+  act_2025_section: Rule 280(1)(b), 280(3)
+  act_1961_section: Section 10(14)(i)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 245
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Actual eligible expense
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The expenses must be connected to the employee’s qualifying official transfer.
+  how_to_claim:
+  - Keep the transfer order and itemised mover invoice.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: daily-allowance-on-tour
+  slug: daily-allowance-on-tour
+  title: Daily allowance on tour
+  summary: An allowance for ordinary daily costs while away on official duty may be exempt.
+  plain_english: An allowance for ordinary daily costs while away on official duty may be exempt. Applies under Rule 280(1)(c), 280(3) (earlier Sec. 10(14)(i) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 280(1)(c), 280(3)
+  act_1961_section: Section 10(14)(i)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 245
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Actual eligible expense
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The travel must be an eligible tour or transfer journey away from the normal place of duty.
+  how_to_claim:
+  - Record tour dates and substantiated expenses.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: conveyance-allowance-for-official-duty
+  slug: conveyance-allowance-for-official-duty
+  title: Conveyance allowance for official duty
+  summary: An allowance for travel while carrying out work may qualify for exemption.
+  plain_english: An allowance for travel while carrying out work may qualify for exemption. Applies under Rule 280(1)(d), 280(3) (earlier Sec. 10(14)(i) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 280(1)(d), 280(3)
+  act_1961_section: Section 10(14)(i)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 245
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Actual eligible expense
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The travel must be in performance of duties and the employer must not provide free conveyance. Ordinary commuting follows other rules.
+  how_to_claim:
+  - Keep a business travel log and supporting bills.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: allowance-for-hiring-a-work-helper
+  slug: allowance-for-hiring-a-work-helper
+  title: Allowance for hiring a work helper
+  summary: An employee’s qualifying work-helper allowance can be exempt up to the cost incurred.
+  plain_english: An employee’s qualifying work-helper allowance can be exempt up to the cost incurred. Applies under Rule 280(1)(e) (earlier Sec. 10(14)(i) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 280(1)(e)
+  act_1961_section: Section 10(14)(i)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 245
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Actual eligible expense
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The helper must be engaged for performing the duties of the relevant office or job. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Keep the engagement details, payments and allowance amount.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: academic-research-and-training-allowance
+  slug: academic-research-and-training-allowance
+  title: Academic, research and training allowance
+  summary: An eligible allowance for employee research and training costs can be exempt.
+  plain_english: An eligible allowance for employee research and training costs can be exempt. Applies under Rule 280(1)(f) (earlier Sec. 10(14)(i) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 280(1)(f)
+  act_1961_section: Section 10(14)(i)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 245
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Actual eligible expense
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The allowance must support qualifying pursuits in an educational or research institution. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Retain the employer’s allowance purpose and expense records.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: work-uniform-allowance
+  slug: work-uniform-allowance
+  title: Work uniform allowance
+  summary: A qualifying allowance to buy or maintain a work uniform may be exempt.
+  plain_english: A qualifying allowance to buy or maintain a work uniform may be exempt. Applies under Rule 280(1)(g) (earlier Sec. 10(14)(i) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 280(1)(g)
+  act_1961_section: Section 10(14)(i)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 245
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Actual eligible expense
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The uniform must be worn in carrying out employment duties. Personal clothing follows different rules. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Keep the uniform requirement and dated receipts.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: childrens-education-allowance-from-work
+  slug: childrens-education-allowance-from-work
+  title: Children’s education allowance from work
+  summary: Eligible employer education allowance can be excluded for up to two children.
+  plain_english: Eligible employer education allowance can be excluded for up to two children. Applies under Rule 280(2), item 7 (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Parent or guardian
+  act_2025_section: Rule 280(2), item 7
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=250
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 250
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=250
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 72000
+  max_tax_savings_top_slab_inr: 22464
+  amount_label: ₹3,000/month per child (up to 2 children)
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The employee must actually receive the qualifying allowance. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Verify the allowance and the number of eligible months and children in payroll.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: childrens-hostel-allowance-from-work
+  slug: childrens-hostel-allowance-from-work
+  title: Children’s hostel allowance from work
+  summary: A prescribed hostel allowance may be excluded for up to two children.
+  plain_english: A prescribed hostel allowance may be excluded for up to two children. Applies under Rule 280(2), item 8 (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Parent or guardian
+  act_2025_section: Rule 280(2), item 8
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=250
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 250
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=250
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 216000
+  max_tax_savings_top_slab_inr: 67392
+  amount_label: ₹9,000/month per child (up to 2 children)
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The employer must grant it for eligible hostel expenditure. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Keep the allowance statement and hostel records.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: commuting-allowance-for-employees-with-specified-disabilities
+  slug: commuting-allowance-for-employees-with-specified-disabilities
+  title: Commuting allowance for employees with specified disabilities
+  summary: A qualifying employee can exclude prescribed transport allowance between home and work.
+  plain_english: A qualifying employee can exclude prescribed transport allowance between home and work. Applies under Rule 280(2), item 10; Rule 280(3) (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Disability or caregiving
+  act_2025_section: Rule 280(2), item 10; Rule 280(3)
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=250
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 250
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=250
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹8,000 or ₹15,000 a month, plus eligible DA
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Applies to employees with specified disabilities. The limit depends on the posting location and the rule’s DA provision.
+  how_to_claim:
+  - Check your posting and the prescribed category with payroll.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: tough-location-allowance-i
+  slug: tough-location-allowance-i
+  title: Tough location allowance I
+  summary: Eligible allowances for postings in the first group of difficult locations can be exempt.
+  plain_english: Eligible allowances for postings in the first group of difficult locations can be exempt. Applies under Rule 280(2), item 1 (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 280(2), item 1
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 245
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=245
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to ₹7,000 a month
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The post must be within the detailed location list. Incompatible field-area allowances cannot be combined for the same claim. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Compare the exact place of posting and allowances against the table.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: tough-location-allowance-ii
+  slug: tough-location-allowance-ii
+  title: Tough location allowance II
+  summary: A separate allowance exemption applies to the second group of prescribed difficult locations.
+  plain_english: A separate allowance exemption applies to the second group of prescribed difficult locations. Applies under Rule 280(2), item 2 (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 280(2), item 2
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=246
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 246
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=246
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to ₹4,500 a month
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The rule names particular districts and localities and restricts double claims with specified field-area allowances. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Use the payroll allowance and appointment or posting record.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: tough-location-allowance-iii
+  slug: tough-location-allowance-iii
+  title: Tough location allowance III
+  summary: Employees at listed locations may exclude the category III tough location allowance.
+  plain_english: Employees at listed locations may exclude the category III tough location allowance. Applies under Rule 280(2), item 3 (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 280(2), item 3
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=247
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 247
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=247
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to ₹1,500 a month
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The exact posting must fall in item 3, which is distinct from the other tough-location bands. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Identify your locality in the official table and check overlaps.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: personal-expense-allowance-for-transport-employees
+  slug: personal-expense-allowance-for-transport-employees
+  title: Personal expense allowance for transport employees
+  summary: Eligible crew can exclude part of an allowance for personal expense while working on a transport run.
+  plain_english: Eligible crew can exclude part of an allowance for personal expense while working on a transport run. Applies under Rule 280(2), item 6 (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 280(2), item 6
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=250
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 250
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=250
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 300000
+  max_tax_savings_top_slab_inr: 93600
+  amount_label: 70%, capped at ₹25,000 a month
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The duties must be performed in the course of running the transport and no qualifying daily allowance may be received. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Keep run records and reconcile the allowance with any daily allowance.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: counter-insurgency-allowance
+  slug: counter-insurgency-allowance
+  title: Counter-insurgency allowance
+  summary: A prescribed allowance for counter-insurgency duties can be exempt.
+  plain_english: A prescribed allowance for counter-insurgency duties can be exempt. Applies under Rule 280(2), item 9 (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Armed forces
+  act_2025_section: Rule 280(2), item 9
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=250
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 250
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=250
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 264000
+  max_tax_savings_top_slab_inr: 82368
+  amount_label: Up to ₹22,000 a month
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Applies to qualifying armed forces duties. Check the rule’s non-overlap condition with other allowances. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Keep the posting and payroll order indicating the allowance type.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: high-altitude-armed-forces-allowance
+  slug: high-altitude-armed-forces-allowance
+  title: High-altitude armed forces allowance
+  summary: A qualifying high-altitude allowance can be exempt up to the band for the posting.
+  plain_english: A qualifying high-altitude allowance can be exempt up to the band for the posting. Applies under Rule 280(2), item 11 (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Armed forces
+  act_2025_section: Rule 280(2), item 11
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 228
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=228
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹4,500, ₹7,000 or ₹30,000 a month
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The table sets ₹4,500 for 9,000–15,000 feet and specified lower-altitude climates, ₹7,000 above 15,000 feet, and ₹30,000 for listed Union territories and states. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Check the exact altitude or listed location and reconcile payroll.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: highly-active-field-area-allowance
+  slug: highly-active-field-area-allowance
+  title: Highly active field area allowance
+  summary: Qualifying armed forces members can exclude a prescribed field allowance.
+  plain_english: Qualifying armed forces members can exclude a prescribed field allowance. Applies under Rule 280(2), item 13 (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Armed forces
+  act_2025_section: Rule 280(2), item 13
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 228
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=228
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 264000
+  max_tax_savings_top_slab_inr: 82368
+  amount_label: Up to ₹22,000 a month
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The posting and allowance must meet item 13 of the notified table. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Use official posting dates and the corresponding allowance certificate.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: island-duty-allowance
+  slug: island-duty-allowance
+  title: Island duty allowance
+  summary: A qualifying allowance for duty in the specified island areas may be exempt.
+  plain_english: A qualifying allowance for duty in the specified island areas may be exempt. Applies under Rule 280(2), item 14 (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Armed forces
+  act_2025_section: Rule 280(2), item 14
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 228
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=228
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 10%, 16% or 20% of basic pay
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The exemption is for eligible armed forces personnel. The percentage depends on the posting area listed in the rule. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Verify the exact location and the allowance paid.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: siachen-allowance
+  slug: siachen-allowance
+  title: Siachen allowance
+  summary: Eligible armed forces service in the Siachen area can qualify for an allowance exemption.
+  plain_english: Eligible armed forces service in the Siachen area can qualify for an allowance exemption. Applies under Rule 280(2), item 15 (earlier Sec. 10(14)(ii) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Armed forces
+  act_2025_section: Rule 280(2), item 15
+  act_1961_section: Section 10(14)(ii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 228
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=228
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 510000
+  max_tax_savings_top_slab_inr: 159120
+  amount_label: Up to ₹42,500 a month
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The soldier’s posting and allowance must meet the Siachen provision. Confirm the applicable regime. Rule 280(3) refers to the Section 202(4) election to leave the default regime.
+  how_to_claim:
+  - Obtain the official station and eligible months from payroll.
+  watch_out_for:
+  - Available strictly when opting into the Old Tax Regime under Rule 280(3) read with Section 202(4); disallowed under default Section 202 slabs.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: company-car-used-exclusively-for-work
+  slug: company-car-used-exclusively-for-work
+  title: Company car used exclusively for work
+  summary: Documented official use can eliminate the company-car perquisite.
+  plain_english: Documented official use can eliminate the company-car perquisite. Applies under Rule 15(3), table item 1 (earlier Sec. Rule 3(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(3), table item 1
+  act_1961_section: Rule 3(2)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=10
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 10
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=10
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 11
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=11
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Nil taxable value
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The use must be wholly official and the employer needs the prescribed log and certification.
+  how_to_claim:
+  - Retain dates, mileage, destinations and purpose for each journey.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: company-car-with-mixed-business-and-private-use
+  slug: company-car-with-mixed-business-and-private-use
+  title: Company car with mixed business and private use
+  summary: A mixed-use company car uses the prescribed valuation bands.
+  plain_english: A mixed-use company car uses the prescribed valuation bands. Applies under Rule 15(3), mixed-use car table (earlier Sec. Rule 3(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(3), mixed-use car table
+  act_1961_section: Rule 3(2)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=10
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 10
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=10
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 11
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=11
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Prescribed monthly value
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The band depends on engine size, who pays running costs and whether a chauffeur is provided.
+  how_to_claim:
+  - Give payroll the vehicle details and reconcile the reimbursement arrangement.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: employer-provided-housing-valuation
+  slug: employer-provided-housing-valuation
+  title: Employer-provided housing valuation
+  summary: The taxable value of company accommodation can be below its full market rent.
+  plain_english: The taxable value of company accommodation can be below its full market rent. Applies under Rule 15(1)–(2) (earlier Sec. Rule 3(1) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(1)–(2)
+  act_1961_section: Rule 3(1)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=9
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 9
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=9
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Prescribed percentage or rent
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Valuation depends on employer type, ownership or lease, city and furnishings. The same accommodation has a continuation cap under the rule.
+  how_to_claim:
+  - Confirm the applicable accommodation category and rent recovered from you.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: short-hotel-stay-on-an-employment-transfer
+  slug: short-hotel-stay-on-an-employment-transfer
+  title: Short hotel stay on an employment transfer
+  summary: A temporary hotel stay on transfer can be excluded from housing perquisite valuation.
+  plain_english: A temporary hotel stay on transfer can be excluded from housing perquisite valuation. Applies under Rule 15(1), hotel accommodation conditions (earlier Sec. Rule 3(1) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Changing jobs
+  act_2025_section: Rule 15(1), hotel accommodation conditions
+  act_1961_section: Rule 3(1)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=9
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 9
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=9
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Nil for up to 15 days in aggregate
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The accommodation must meet the rule’s transfer conditions and the aggregate short-stay limit.
+  how_to_claim:
+  - Keep the transfer order and employer hotel invoice with dates.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: employer-run-school-benefit
+  slug: employer-run-school-benefit
+  title: Employer-run school benefit
+  summary: Qualifying employer-provided education can have no taxable perquisite up to the prescribed threshold.
+  plain_english: Qualifying employer-provided education can have no taxable perquisite up to the prescribed threshold. Applies under Rule 15(4), table item 3 (earlier Sec. Rule 3(5) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Parent or guardian
+  act_2025_section: Rule 15(4), table item 3
+  act_1961_section: Rule 3(5)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=12
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 12
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=12
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹3,000 monthly threshold per child
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The employer-maintained or employment-linked facility and comparable cost conditions apply. Direct payment of school fees can be valued differently.
+  how_to_claim:
+  - Record the facility, eligible child and net value after employee payments.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: meals-and-meal-vouchers-at-work
+  slug: meals-and-meal-vouchers-at-work
+  title: Meals and meal vouchers at work
+  summary: Qualifying work meals or restricted meal vouchers can have no taxable perquisite within the limit.
+  plain_english: Qualifying work meals or restricted meal vouchers can have no taxable perquisite within the limit. Applies under Rule 15(5), table item 3 (earlier Sec. Rule 3(7)(iii) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(5), table item 3
+  act_1961_section: Rule 3(7)(iii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=14
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 14
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=14
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to ₹200 per eligible meal
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The food must be provided in work hours at a qualifying place or via vouchers usable only at eating joints. Tea, snacks and certain remote-area meals have separate exclusions.
+  how_to_claim:
+  - Check the voucher restrictions or employer meal policy.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: tea-snacks-and-qualifying-remote-site-meals
+  slug: tea-snacks-and-qualifying-remote-site-meals
+  title: Tea, snacks and qualifying remote-site meals
+  summary: Tea and snacks during working hours and qualifying remote-site meals are excluded from the food perquisite.
+  plain_english: Tea and snacks during working hours and qualifying remote-site meals are excluded from the food perquisite. Applies under Rule 15(5), table item 3(b)–(c) (earlier Sec. Rule 3(7)(iii) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(5), table item 3(b)–(c)
+  act_1961_section: Rule 3(7)(iii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=14
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 14
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=14
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Nil for eligible provision
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - A remote meal must be at a qualifying remote area or offshore installation during working hours.
+  how_to_claim:
+  - Keep the worksite and employer provisioning records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: small-non-cash-gifts-from-your-employer
+  slug: small-non-cash-gifts-from-your-employer
+  title: Small non-cash gifts from your employer
+  summary: Qualifying employer gifts, vouchers or tokens can have a nil perquisite value under the annual threshold.
+  plain_english: Qualifying employer gifts, vouchers or tokens can have a nil perquisite value under the annual threshold. Applies under Rule 15(5), table item 4 (earlier Sec. Rule 3(7)(iv) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(5), table item 4
+  act_1961_section: Rule 3(7)(iv)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=14
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 14
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=14
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Below ₹15,000 in aggregate
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The amount must be below the limit, and the perquisite rule covers the specified form of gift. Cash remuneration follows salary rules.
+  how_to_claim:
+  - Add qualifying gifts received during the year before applying the threshold.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: official-employer-credit-card-expenses
+  slug: official-employer-credit-card-expenses
+  title: Official employer credit card expenses
+  summary: Qualifying official expense on an employer-supported card can avoid a perquisite charge.
+  plain_english: Qualifying official expense on an employer-supported card can avoid a perquisite charge. Applies under Rule 15(5), table item 5 (earlier Sec. Rule 3(7)(v) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(5), table item 5
+  act_1961_section: Rule 3(7)(v)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=14
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 14
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=14
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Nil for documented official use
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The expense must be wholly and exclusively official and supported by employer records and certification.
+  how_to_claim:
+  - Submit dated bills and approved business purposes for each expense.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: employer-club-membership-and-common-facilities
+  slug: employer-club-membership-and-common-facilities
+  title: Employer club membership and common facilities
+  summary: An initial corporate membership fee and some qualifying business-use costs may be excluded from employee perquisite value.
+  plain_english: An initial corporate membership fee and some qualifying business-use costs may be excluded from employee perquisite value. Applies under Rule 15(5), table item 6 (earlier Sec. Rule 3(7)(vi) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(5), table item 6
+  act_1961_section: Rule 3(7)(vi)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=14
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 14
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=14
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Excludes qualifying costs
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The rules distinguish the employer’s initial fee, business expenses and facilities made available uniformly.
+  how_to_claim:
+  - Keep the corporate membership and business certification records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: use-of-employer-computers-and-devices
+  slug: use-of-employer-computers-and-devices
+  title: Use of employer computers and devices
+  summary: Use of employer-owned or hired laptops, computers, tablets and mobile phones is excluded from the general movable-asset use rule.
+  plain_english: Use of employer-owned or hired laptops, computers, tablets and mobile phones is excluded from the general movable-asset use rule. Applies under Rule 15(5), table item 7 (earlier Sec. Rule 3(7)(vii) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(5), table item 7
+  act_1961_section: Rule 3(7)(vii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=15
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 15
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=15
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Nil under this valuation rule
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - It applies to use, not transfer of ownership, which has its own tax valuation.
+  how_to_claim:
+  - Check device ownership and retain the employer equipment records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: buying-used-equipment-from-your-employer
+  slug: buying-used-equipment-from-your-employer
+  title: Buying used equipment from your employer
+  summary: The value of an employer asset transferred to you is reduced by prescribed wear and tear and what you pay.
+  plain_english: The value of an employer asset transferred to you is reduced by prescribed wear and tear and what you pay. Applies under Rule 15(5), table item 8 (earlier Sec. Rule 3(7)(viii) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(5), table item 8
+  act_1961_section: Rule 3(7)(viii)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=15
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 15
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=15
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Reduced perquisite value
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The depreciation method and rate differ for computers, cars and other assets.
+  how_to_claim:
+  - Obtain the employer’s purchase date, cost and your bill of sale.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: employer-paid-telephone-and-mobile-expenses
+  slug: employer-paid-telephone-and-mobile-expenses
+  title: Employer-paid telephone and mobile expenses
+  summary: The general benefits rule excludes employer telephone and mobile phone expenses.
+  plain_english: The general benefits rule excludes employer telephone and mobile phone expenses. Applies under Rule 15(5), table item 9 (earlier Sec. Rule 3(7)(ix) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(5), table item 9
+  act_1961_section: Rule 3(7)(ix)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=15
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 15
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=15
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Excluded from general valuation
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Distinguish actual telephone expenses from a general cash allowance.
+  how_to_claim:
+  - Keep bills covered by the employer phone policy.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: employer-pays-tax-on-non-cash-perquisites
+  slug: employer-pays-tax-on-non-cash-perquisites
+  title: Employer pays tax on non-cash perquisites
+  summary: The employer can opt to bear tax on specified non-monetary perquisites without making that tax payment an additional taxable benefit.
+  plain_english: The employer can opt to bear tax on specified non-monetary perquisites without making that tax payment an additional taxable benefit. Applies under Schedule III, item 10 (earlier Sec. 10(10CC) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 10
+  act_1961_section: Section 10(10CC)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=506
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 506
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=506
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible tax paid
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - It must be tax actually paid by the employer under the eligible arrangement on a non-cash perquisite.
+  how_to_claim:
+  - Check the employer tax certificate and do not claim the same amount as a personal payment.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: indian-government-allowances-for-service-abroad
+  slug: indian-government-allowances-for-service-abroad
+  title: Indian government allowances for service abroad
+  summary: Certain government overseas service allowances can be excluded.
+  plain_english: Certain government overseas service allowances can be excluded. Applies under Schedule III, item 9 (earlier Sec. 10(7) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 9
+  act_1961_section: Section 10(7)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=505
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 505
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=505
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible allowance or perquisite
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The taxpayer must be an Indian citizen and the allowance or benefit must be paid by the Government for service outside India.
+  how_to_claim:
+  - Keep your overseas assignment order and salary breakdown.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: retrenchment-compensation
+  slug: retrenchment-compensation
+  title: Retrenchment compensation
+  summary: Qualifying compensation received on retrenchment may be deducted from salary.
+  plain_english: Qualifying compensation received on retrenchment may be deducted from salary. Applies under Section 19(1), table items 10–11 (earlier Sec. 10(10B) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  - Changing jobs
+  act_2025_section: Section 19(1), table items 10–11
+  act_1961_section: Section 10(10B)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=43
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 43
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=43
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 44
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=44
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Formula and notified cap
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Qualifying 'workmen' under the Industrial Disputes Act, 1947 receiving compensation u/s 25F(b) or upon closure/transfer of the undertaking (up to ₹5,00,000 notified cap, or 100% under an approved Central Govt scheme).
+  - Non-workman/managerial layoff severance is generally taxable u/s 18(1)(a) as profits in lieu of salary (evaluate Sec 157 / Form 39 spread relief).
+  how_to_claim:
+  - Keep the employer layoff/retrenchment calculation sheet and ID Act / scheme order; verify Form 130 / Form 16 Part B reporting before filing.
+  watch_out_for:
+  - Verify whether notice-pay recovery or discretionary ex-gratia clauses apply in your termination letter and match against Form 16 / AIS Form 168 before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: employer-provided-transport-between-home-and-work
+  slug: employer-provided-transport-between-home-and-work
+  title: Employer-provided transport between home and work
+  summary: Qualifying employer expenditure on a vehicle for the employee’s journey between home and work is excluded from the perquisite charge.
+  plain_english: Qualifying employer expenditure on a vehicle for the employee’s journey between home and work is excluded from the perquisite charge. Applies under Section 17(2)(e) (earlier Sec. 17(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Section 17(2)(e)
+  act_1961_section: Section 17(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 39
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible transport cost
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The employer must incur the expense for the eligible journey. A general cash transport allowance has separate rules.
+  how_to_claim:
+  - Keep the employer transport agreement and distinguish it from any cash allowance.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: employer-retirement-contributions-within-the-aggregate-perquisite-threshold
+  slug: employer-retirement-contributions-within-the-aggregate-perquisite-threshold
+  title: Employer retirement contributions within the aggregate perquisite threshold
+  summary: Eligible employer contributions to recognised PF, NPS and approved superannuation funds are tested together for this excess-contribution perquisite.
+  plain_english: Eligible employer contributions to recognised PF, NPS and approved superannuation funds are tested together for this excess-contribution perquisite. Applies under Section 17(1)(h)–(i); Rule 16 (earlier Sec. 17(2)(vii), 17(2)(viia) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Salary & benefits
+  personas:
+  - Salaried
+  act_2025_section: Section 17(1)(h)–(i); Rule 16
+  act_1961_section: Section 17(2)(vii), 17(2)(viia)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=38
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 38
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=38
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 16
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=16
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹7.5 lakh aggregate threshold
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Contributions above the aggregate threshold and related annual accretions can be taxable under separate rules. Other fund-level limits still matter.
+  how_to_claim:
+  - Add the employer contributions across funds and payrolls and track any taxable excess and accrual.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2

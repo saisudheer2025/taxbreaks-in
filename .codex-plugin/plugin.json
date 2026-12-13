@@ -1,0 +1,8 @@
+{
+  "name": "taxcode-india",
+  "displayName": "TaxCode India",
+  "version": "2.0.0",
+  "description": "Indian Tax Year 2026-27 (Income-tax Act, 2025 & Rules 2026) modular skills pack backed by deterministic local TypeScript tax math.",
+  "skills": "./.agents/skills",
+  "license": "MIT"
+}

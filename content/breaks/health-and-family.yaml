@@ -1,0 +1,1207 @@
+- id: health-insurance-self-80d
+  slug: health-insurance-self-80d
+  title: Health insurance & preventive checkup (Self & family)
+  summary: Deduct up to ₹25,000 (₹50,000 if senior citizen) for medical insurance premiums and up to ₹5,000 preventive health checkups in the Old Regime.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  topics:
+  - Health & disability
+  personas:
+  - Salaried
+  - Self-employed
+  - Retired or 60+
+  act_2025_section: Section 126
+  act_1961_section: Section 80D
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=161
+  cap_group_id: IN_80D_SELF
+  max_claim_amount_inr: 25000
+  max_tax_savings_top_slab_inr: 7800
+  amount_label: Up to ₹25,000 (₹50,000 if 60+)
+  deadline_code: mar_31
+  who_qualifies:
+  - Individuals and HUFs in the Old Tax Regime paying health insurance for self, spouse, and dependent children.
+  how_to_claim:
+  - Pay premiums via non-cash mode (UPI, card, net banking) before March 31 and retain the insurer's Section 80D tax certificate.
+  watch_out_for:
+  - Cash payments are only permitted for the ₹5,000 preventive checkup sub-limit, never for insurance premiums.
+  sources:
+  - title: Income-tax Act, 2025 · Section 126
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=161
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Under the Old Regime, deduct up to ₹25,000/year for family health insurance (₹50,000 for seniors 60+), including up to ₹5,000 spent on preventive checkups.
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  featured_rank: 25
+  entity_types:
+  - Individual
+  - HUF
+  worked_example: A 35-year-old Old-Regime taxpayer pays ₹22,000 family health premium plus ₹5,000 preventive checkup; capped at ₹25,000 u/s 126, saving ₹7,800 at 30% + cess.
+- id: health-insurance-parents-80d
+  slug: health-insurance-parents-80d
+  title: Parents' health insurance & senior medical expenses
+  summary: Separate additional Old Regime deduction of ₹25,000 for parents (<60) or ₹50,000 for senior parents (60+), including uninsured senior medical bills.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  topics:
+  - Health & disability
+  - Family & education
+  personas:
+  - Salaried
+  - Self-employed
+  - Parent or guardian
+  - Retired or 60+
+  act_2025_section: Section 126
+  act_1961_section: Section 80D
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=161
+  cap_group_id: IN_80D_PARENTS
+  max_claim_amount_inr: 50000
+  max_tax_savings_top_slab_inr: 15600
+  amount_label: Up to ₹25,000 (or ₹50,000 if parents 60+)
+  deadline_code: mar_31
+  who_qualifies:
+  - Taxpayers paying health insurance or uninsured senior-citizen medical bills for parents via banking channels (Old Regime).
+  how_to_claim:
+  - Keep insurance receipts or pharmacy/hospital invoices paid directly from your bank account and report in Schedule 80D.
+  watch_out_for:
+  - Uninsured medical expenses (up to ₹50,000) only qualify if the senior parent has NO active health insurance policy.
+  sources:
+  - title: Income-tax Act, 2025 · Section 126 (p. 161)
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=161
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Claim a separate ₹25,000 deduction for parents' health cover under the Old Regime—rising to ₹50,000 if parents are 60+ (even uninsured medical bills qualify).
+  when_to_act: Complete qualifying payments, deposits, or vendor settlements on or before 31 March 2027 for Tax Year 2026–27.
+  last_verified: '2026-12-12'
+  featured_rank: 26
+  entity_types:
+  - Individual
+  - HUF
+  worked_example: Paying ₹46,000 health insurance premium via bank transfer for 66-year-old parents is 100% deductible under the ₹50,000 senior-parent limit u/s 126 (Old Regime), saving ₹14,352 at 30% + cess.
+- id: children-tuition-fees-80c
+  slug: children-tuition-fees-80c
+  title: Children's school & college tuition fees
+  summary: Deduct full-time tuition fees paid in India for up to 2 children within the ₹1,50,000 Section 123 (80C) Old Regime basket.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  topics:
+  - Family & education
+  personas:
+  - Parent or guardian
+  - Salaried
+  - Self-employed
+  act_2025_section: Section 123 + Schedule XV
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Up to ₹1,50,000 (max 2 children, shared 80C)
+  deadline_code: mar_31
+  who_qualifies:
+  - Parents paying full-time tuition fees to an Indian school, college, or university for up to 2 children (Old Regime).
+  how_to_claim:
+  - Collect fee receipts separating tuition fees from bus/hostel/development charges and submit to payroll or claim in ITR.
+  watch_out_for:
+  - Private coaching classes, foreign universities, and development/capitation fees do not qualify.
+  sources:
+  - title: Income-tax Act, 2025 · Section 123 & Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Shared Section 123 limit
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Full-time school, college, or university tuition fees for up to two children in India count toward the Old Regime ₹1.5L 80C basket.
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  featured_rank: 27
+  entity_types:
+  - Individual
+  - HUF
+  worked_example: Paying ₹72,000 school tuition for each of 2 children (₹1,44,000 total) unlocks ₹1,44,000 u/s 123 (Old Regime) if not already exhausted by EPF or PPF inside the ₹1,50,000 shared basket.
+- id: education-loan-interest-80e
+  slug: education-loan-interest-80e
+  title: Higher education loan interest (no rupee ceiling)
+  summary: Deduct 100% of interest paid on an eligible higher education loan for up to 8 consecutive years in the Old Regime, with no upper rupee limit.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: bank_or_broker
+  topics:
+  - Family & education
+  personas:
+  - Student or graduate
+  - Parent or guardian
+  - Salaried
+  act_2025_section: Section 129
+  act_1961_section: Section 80E
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=165
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% of interest for 8 years (no cap)
+  deadline_code: mar_31
+  who_qualifies:
+  - Individuals repaying interest on loans from Indian banks/notified institutions for higher studies (self, spouse, or children) under Old Regime.
+  how_to_claim:
+  - Obtain the annual interest certificate from your lender separating interest from principal and enter under 80E.
+  watch_out_for:
+  - Principal repayment is not covered; loans from relatives or foreign banks do not qualify.
+  sources:
+  - title: Income-tax Act, 2025 · Section 129
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=165
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Deduct 100% of interest paid on an approved higher-education loan for up to 8 years in the Old Regime—with no upper rupee ceiling.
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  featured_rank: 28
+  entity_types:
+  - Individual
+  worked_example: Paying ₹2,80,000 higher-education loan interest in FY 2026–27 has no upper rupee ceiling u/s 129 (Old Regime, up to 8 years), saving ₹87,360 in the 30% + cess slab.
+- id: disability-deduction-80u-80dd
+  slug: disability-deduction-80u-80dd
+  title: Fixed deduction for disability or dependent care (80U / 80DD)
+  summary: Flat ₹75,000 deduction (₹1,25,000 for severe disability >= 80%) for self (80U) or care of a disabled dependent (80DD) in the Old Regime.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  topics:
+  - Health & disability
+  - Family & education
+  personas:
+  - Disability or caregiving
+  - Salaried
+  - Parent or guardian
+  act_2025_section: Section 127 & Section 154
+  act_1961_section: Section 80U / 80DD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=185
+  cap_group_id: null
+  max_claim_amount_inr: 125000
+  max_tax_savings_top_slab_inr: 39000
+  amount_label: ₹75,000 (40%+) or ₹1,25,000 (80%+ severe)
+  deadline_code: jul_31
+  who_qualifies:
+  - Resident individuals certified >= 40% disabled (80U) or incurring care/insurance expenses for a disabled dependent (80DD) under Old Regime.
+  how_to_claim:
+  - File Form 10-IA with a medical authority certificate on the e-filing portal before submitting ITR.
+  watch_out_for:
+  - The dependent cannot separately claim Section 80U if the caregiver claims Section 80DD for the same person.
+  sources:
+  - title: Income-tax Act, 2025 · Section 154
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=185
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Fixed flat Old Regime deduction of ₹75,000 (40%+ disability) or ₹1,25,000 (80%+ severe disability) for yourself (Sec 154/80U) or a dependent you support (Sec 127/80DD)—no expense bills required.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 29
+  entity_types:
+  - Individual
+  - HUF
+  worked_example: A resident Old-Regime taxpayer with a Form 10-IA certificate showing 50% disability claims a flat ₹75,000 u/s 154 (or ₹1,25,000 for 80%+ severe disability), saving ₹23,400–₹39,000 at 30% + cess without medical bills.
+- id: preventive-checkups
+  slug: preventive-checkups
+  title: Preventive health check-ups
+  summary: Preventive check-up bills can use part of your health deduction.
+  plain_english: Preventive check-up bills can use part of your health deduction. Applies under Section 126 (earlier Sec. 80D of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Salaried
+  act_2025_section: Section 126
+  act_1961_section: Section 80D
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+  sources:
+  - title: Income-tax Act, 2025 · Section 126
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80D_SELF
+  max_claim_amount_inr: 5000
+  max_tax_savings_top_slab_inr: 1560
+  amount_label: Up to ₹5,000 (Inside the insurance limit)
+  deadline_code: mar_31
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The ₹5,000 is an aggregate sub-limit inside the Section 126 caps. Cash is allowed for qualifying check-ups under this rule.
+  how_to_claim:
+  - Keep the itemised bills and count this amount once within your health-insurance deduction.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: uninsured-senior-medical
+  slug: uninsured-senior-medical
+  title: Medical costs for uninsured seniors
+  summary: Qualifying medical bills for an uninsured senior citizen can be eligible for a health deduction.
+  plain_english: Qualifying medical bills for an uninsured senior citizen can be eligible for a health deduction. Applies under Section 126 (earlier Sec. 80D of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Retired or 60+
+  - Disability or caregiving
+  act_2025_section: Section 126
+  act_1961_section: Section 80D
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+  sources:
+  - title: Income-tax Act, 2025 · Section 126
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80D_SELF
+  max_claim_amount_inr: 50000
+  max_tax_savings_top_slab_inr: 15600
+  amount_label: Up to ₹50,000 (Within the relevant health limit)
+  deadline_code: mar_31
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The senior citizen must be resident in India and have no amount paid to keep health insurance in force for them. The expenditure shares the applicable family or parents bucket with other eligible amounts.
+  how_to_claim:
+  - Keep medical bills and proof of qualifying non-cash payment.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: disability-dependent
+  slug: disability-dependent
+  title: Support for a dependant with a disability
+  summary: Eligible care, rehabilitation or scheme payments for a dependant can qualify.
+  plain_english: Eligible care, rehabilitation or scheme payments for a dependant can qualify. Applies under Section 127 (earlier Sec. 80DD of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Parent or guardian
+  - Disability or caregiving
+  act_2025_section: Section 127
+  act_1961_section: Section 80DD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+  sources:
+  - title: Income-tax Act, 2025 · Section 127
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 125000
+  max_tax_savings_top_slab_inr: 39000
+  amount_label: Up to ₹1,25,000 (Higher limit for severe disability)
+  deadline_code: mar_31
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - A resident individual or HUF with qualifying expenditure or scheme payments may deduct up to ₹75,000 or up to ₹1,25,000 for severe disability. The dependant must meet relationship and dependency conditions and cannot claim the linked self-disability deduction for the same tax year.
+  how_to_claim:
+  - Obtain the prescribed disability certificate and retain evidence of treatment or qualifying scheme payments.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: specified-disease-treatment
+  slug: specified-disease-treatment
+  title: Treatment for specified diseases
+  summary: Qualifying spending on treatment for a prescribed disease can reduce taxable income.
+  plain_english: Qualifying spending on treatment for a prescribed disease can reduce taxable income. Applies under Section 128 (earlier Sec. 80DDB of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Retired or 60+
+  act_2025_section: Section 128
+  act_1961_section: Section 80DDB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=164
+  sources:
+  - title: Income-tax Act, 2025 · Section 128
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=164
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 100000
+  max_tax_savings_top_slab_inr: 31200
+  amount_label: Up to ₹1,00,000 (₹40,000 general limit)
+  deadline_code: mar_31
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Resident individuals and HUFs may claim for eligible patients. The cap is ₹40,000 in general and ₹1 lakh where the patient is a qualifying senior citizen. Reduce the claim by applicable reimbursements.
+  how_to_claim:
+  - Get the prescribed specialist’s prescription, retain treatment bills and reconcile insurer or employer reimbursements.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: electric-vehicle-interest
+  slug: electric-vehicle-interest
+  title: Interest on an older electric vehicle loan
+  summary: You may still be able to claim interest on a qualifying electric vehicle loan from the earlier scheme.
+  plain_english: You may still be able to claim interest on a qualifying electric vehicle loan from the earlier scheme. Applies under Section 132 (earlier Sec. 80EEB of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Family & education
+  personas:
+  - Salaried
+  act_2025_section: Section 132
+  act_1961_section: Section 80EEB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=166
+  sources:
+  - title: Income-tax Act, 2025 · Section 132
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=166
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Up to ₹1,50,000 (Eligible loan interest)
+  deadline_code: jul_31
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - For individuals with an eligible financial institution loan sanctioned between 1 April 2019 and 31 March 2023. Interest claimed under this provision cannot be deducted again elsewhere.
+  how_to_claim:
+  - Check the sanction date and lender eligibility. Keep the annual interest statement.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: scholarships-for-education
+  slug: scholarships-for-education
+  title: Scholarships for education
+  summary: A genuine scholarship granted to meet education costs is exempt.
+  plain_english: A genuine scholarship granted to meet education costs is exempt. Applies under Schedule II, item 9 (earlier Sec. 10(16) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Family & education
+  personas:
+  - Student or graduate
+  act_2025_section: Schedule II, item 9
+  act_1961_section: Section 10(16)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 501
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible scholarship
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The payment must be a scholarship for the cost of education. Ordinary remuneration for services follows its own rules.
+  how_to_claim:
+  - Keep the award letter and evidence of its purpose.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: sukanya-samriddhi-withdrawals
+  slug: sukanya-samriddhi-withdrawals
+  title: Sukanya Samriddhi withdrawals
+  summary: Payments from a qualifying Sukanya Samriddhi account are excluded from income.
+  plain_english: Payments from a qualifying Sukanya Samriddhi account are excluded from income. Applies under Schedule II, item 5 (earlier Sec. 10(11A) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Family & education
+  personas:
+  - Parent or guardian
+  act_2025_section: Schedule II, item 5
+  act_1961_section: Section 10(11A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 500
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible payment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The account must be opened under the statutory scheme. The treatment of contributions under the old regime is separate.
+  how_to_claim:
+  - Retain account records and the withdrawal or maturity statement.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: minor-child-income-exemption
+  slug: minor-child-income-exemption
+  title: Minor child income exemption
+  summary: A parent whose return includes income clubbed from a minor child may exclude a small amount per child.
+  plain_english: A parent whose return includes income clubbed from a minor child may exclude a small amount per child. Applies under Schedule III, item 17 (earlier Sec. 10(32) of 1961 Act).
+  status: active
+  regime: old
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Family & education
+  personas:
+  - Parent or guardian
+  act_2025_section: Schedule III, item 17
+  act_1961_section: Section 10(32)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=507
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 507
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=507
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 1500
+  max_tax_savings_top_slab_inr: 468
+  amount_label: Up to ₹1,500 per child
+  deadline_code: jul_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The child’s income must be includible in the parent’s total under Section 99(1)(c). The new regime excludes this exemption.
+  how_to_claim:
+  - Identify the correct parent and apply the cap separately to each eligible child.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: minors-earnings-from-skill-or-work
+  slug: minors-earnings-from-skill-or-work
+  title: Minor’s earnings from skill or work
+  summary: A minor’s qualifying work or talent income is handled separately from income normally clubbed with a parent.
+  plain_english: A minor’s qualifying work or talent income is handled separately from income normally clubbed with a parent. Applies under Section 99(1)(c) (earlier Sec. 64(1A) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Family & education
+  personas:
+  - Parent or guardian
+  act_2025_section: Section 99(1)(c)
+  act_1961_section: Section 64(1A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 143
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 144
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=144
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No clubbing for eligible income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The income must result from manual work or application of skill, talent or specialised knowledge and experience.
+  how_to_claim:
+  - Identify the source and document the minor’s actual work and receipt.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: separate-income-of-a-minor-with-a-specified-disability
+  slug: separate-income-of-a-minor-with-a-specified-disability
+  title: Separate income of a minor with a specified disability
+  summary: The usual minor-income clubbing rule does not apply to a qualifying minor with a specified disability.
+  plain_english: The usual minor-income clubbing rule does not apply to a qualifying minor with a specified disability. Applies under Section 99(1)(c) (earlier Sec. 64(1A) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Family & education
+  personas:
+  - Parent or guardian
+  - Disability or caregiving
+  act_2025_section: Section 99(1)(c)
+  act_1961_section: Section 64(1A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 143
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 144
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=144
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No clubbing if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The disability must meet the statutory definition cross-referenced by Section 99.
+  how_to_claim:
+  - Keep proof of disability and document the child’s income separately.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: spouse-paid-for-professional-qualifications
+  slug: spouse-paid-for-professional-qualifications
+  title: Spouse paid for professional qualifications
+  summary: Genuine pay attributable to a spouse’s technical or professional qualifications may stay in their own return.
+  plain_english: Genuine pay attributable to a spouse’s technical or professional qualifications may stay in their own return. Applies under Section 99(1)(a)(i) (earlier Sec. 64(1)(ii) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Family & education
+  personas:
+  - Salaried
+  act_2025_section: Section 99(1)(a)(i)
+  act_1961_section: Section 64(1)(ii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 143
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 144
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=144
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 43
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=43
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No clubbing if conditions met
+  deadline_code: jul_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Applies where the spouse has relevant qualifications and their pay is solely attributable to applying relevant knowledge and experience.
+  how_to_claim:
+  - Keep the role, qualifications and compensation evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: spouse-transfers-under-an-agreement-to-live-apart
+  slug: spouse-transfers-under-an-agreement-to-live-apart
+  title: Spouse transfers under an agreement to live apart
+  summary: Income on a genuine transfer under a qualifying separation agreement can escape the ordinary spouse-transfer clubbing rule.
+  plain_english: Income on a genuine transfer under a qualifying separation agreement can escape the ordinary spouse-transfer clubbing rule. Applies under Section 99(1)(a)(ii), (2) (earlier Sec. 64(1)(iv) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Family & education
+  personas:
+  - Salaried
+  act_2025_section: Section 99(1)(a)(ii), (2)
+  act_1961_section: Section 64(1)(iv)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 143
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 144
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=144
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 43
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=43
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Clubbing exception
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The transfer must satisfy the statutory exception. Separate rules can still apply to ownership and property tax.
+  how_to_claim:
+  - Retain the agreement, transfer documents and income records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: stamp-duty-and-registration-on-a-qualifying-home
+  slug: stamp-duty-and-registration-on-a-qualifying-home
+  title: Stamp duty and registration on a qualifying home
+  summary: Eligible acquisition charges can use the main savings deduction.
+  plain_english: Eligible acquisition charges can use the main savings deduction. Applies under Schedule XV, para 1(r) and para 3 (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Family & education
+  personas:
+  - Homeowner
+  act_2025_section: Schedule XV, para 1(r) and para 3
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 562
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The charges must be on purchase or construction of a qualifying residential property. Admission fees, later renovations and other listed expenses are excluded.
+  how_to_claim:
+  - Keep the registered instrument and receipts and claim in the year of eligible payment.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: treatment-at-an-employer-maintained-hospital
+  slug: treatment-at-an-employer-maintained-hospital
+  title: Treatment at an employer-maintained hospital
+  summary: Qualifying treatment at a hospital the employer maintains can be excluded from salary perquisites.
+  plain_english: Qualifying treatment at a hospital the employer maintains can be excluded from salary perquisites. Applies under Section 17(2)(a) (earlier Sec. 17(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Salaried
+  act_2025_section: Section 17(2)(a)
+  act_1961_section: Section 17(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 39
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible care
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Treatment must be provided to the employee or eligible family. Cash payments outside the specified provisions follow their own treatment.
+  how_to_claim:
+  - Keep employer records of where and for whom treatment was provided.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: employer-paid-treatment-for-prescribed-diseases
+  slug: employer-paid-treatment-for-prescribed-diseases
+  title: Employer-paid treatment for prescribed diseases
+  summary: Qualifying reimbursements for treatment at an eligible hospital can avoid salary perquisite tax.
+  plain_english: Qualifying reimbursements for treatment at an eligible hospital can avoid salary perquisite tax. Applies under Section 17(2)(b) (earlier Sec. 17(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Salaried
+  act_2025_section: Section 17(2)(b)
+  act_1961_section: Section 17(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 39
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 17
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=17
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible medical cost
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - A relevant government or approved hospital and prescribed disease conditions can apply. The employee must retain the required evidence.
+  how_to_claim:
+  - Obtain the medical certificate, itemised receipt and hospital approval details.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: health-insurance-paid-by-your-employer
+  slug: health-insurance-paid-by-your-employer
+  title: Health insurance paid by your employer
+  summary: Eligible employer-paid health insurance premiums can be excluded from taxable perquisites.
+  plain_english: Eligible employer-paid health insurance premiums can be excluded from taxable perquisites. Applies under Section 17(2)(c) (earlier Sec. 17(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Salaried
+  act_2025_section: Section 17(2)(c)
+  act_1961_section: Section 17(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 39
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible premium
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The employer pays the premium for the employee under a Central Government or IRDAI-approved scheme.
+  how_to_claim:
+  - Check the policy and employer payslip records. Claim a separate deduction only for an amount you paid.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: employer-supported-medical-care-outside-india
+  slug: employer-supported-medical-care-outside-india
+  title: Employer-supported medical care outside India
+  summary: Overseas treatment, stay and certain travel expenses can qualify for perquisite relief.
+  plain_english: Overseas treatment, stay and certain travel expenses can qualify for perquisite relief. Applies under Section 17(2)(f), (3) (earlier Sec. 17(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Salaried
+  act_2025_section: Section 17(2)(f), (3)
+  act_1961_section: Section 17(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 39
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 40
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=40
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 18
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=18
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Prescribed eligible expense
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Treatment and stay are subject to RBI limits. Travel for the employee or eligible family member receiving treatment and one attendant qualifies only if the employee’s gross total income before the travel expense is included does not exceed ₹8 lakh.
+  how_to_claim:
+  - Keep payment evidence, approval limits and medical documentation before payroll reports the benefit.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: no-perquisite-on-small-employer-loans
+  slug: no-perquisite-on-small-employer-loans
+  title: No perquisite on small employer loans
+  summary: Small employer loans can have a nil taxable value.
+  plain_english: Small employer loans can have a nil taxable value. Applies under Rule 15(5), table item 1 (earlier Sec. Rule 3(7)(i) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Salaried
+  act_2025_section: Rule 15(5), table item 1
+  act_1961_section: Rule 3(7)(i)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=13
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 13
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=13
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Loans up to ₹2,00,000
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The prescribed small-loan ceiling is ₹2 lakh. A separate relief applies to qualifying loans for prescribed medical treatment.
+  how_to_claim:
+  - Ask payroll to reconcile all relevant balances against the rule.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: concessional-employer-loan-for-medical-treatment
+  slug: concessional-employer-loan-for-medical-treatment
+  title: Concessional employer loan for medical treatment
+  summary: An employer loan for prescribed medical treatment can avoid perquisite valuation.
+  plain_english: An employer loan for prescribed medical treatment can avoid perquisite valuation. Applies under Rules 15(5) and 18 (earlier Sec. Rule 3(7)(i) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Salaried
+  act_2025_section: Rules 15(5) and 18
+  act_1961_section: Rule 3(7)(i)
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=13
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 13
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=13
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 17
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=17
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Nil value if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The medical condition must be listed in Rule 18. Reimbursed amounts need separate consideration under the rule.
+  how_to_claim:
+  - Keep proof of treatment, approval and any insurer reimbursement.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: specified-disease-treatment-for-an-eligible-dependant
+  slug: specified-disease-treatment-for-an-eligible-dependant
+  title: Specified disease treatment for an eligible dependant
+  summary: Qualifying treatment paid for a dependant can be claimed by the person who incurred the expense.
+  plain_english: Qualifying treatment paid for a dependant can be claimed by the person who incurred the expense. Applies under Section 128; prescribed disease rules (earlier Sec. 80DDB of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Disability or caregiving
+  act_2025_section: Section 128; prescribed disease rules
+  act_1961_section: Section 80DDB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=164
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 164
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=164
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 49
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=49
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: 40000
+  max_tax_savings_top_slab_inr: 12480
+  amount_label: ₹40,000 or ₹1,00,000 cap
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - A resident individual or HUF must pay for prescribed treatment of a qualifying dependant or member. The cap is ₹40,000 or ₹1 lakh if the patient is a resident senior citizen, limited to actual spending and reduced by relevant insurer or employer reimbursements.
+  how_to_claim:
+  - Gather the specialist’s prescription and proof of payment and dependency.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: insurance-for-a-dependant-with-a-disability
+  slug: insurance-for-a-dependant-with-a-disability
+  title: Insurance for a dependant with a disability
+  summary: A payment into an eligible disability-support scheme can qualify even where payment is structured as an annuity or lump sum.
+  plain_english: A payment into an eligible disability-support scheme can qualify even where payment is structured as an annuity or lump sum. Applies under Section 127(1)(b) (earlier Sec. 80DD of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Disability or caregiving
+  act_2025_section: Section 127(1)(b)
+  act_1961_section: Section 80DD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 162
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 125000
+  max_tax_savings_top_slab_inr: 39000
+  amount_label: Up to ₹1,25,000
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - It shares the Section 127 limit. The approved scheme must meet the beneficiary and payout requirements.
+  how_to_claim:
+  - Check the scheme approval, keep the certificate and include qualifying contributions once.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: multi-year-health-insurance-premiums
+  slug: multi-year-health-insurance-premiums
+  title: Multi-year health insurance premiums
+  summary: A premium paid upfront for more than one year is apportioned across the years covered.
+  plain_english: A premium paid upfront for more than one year is apportioned across the years covered. Applies under Section 126, multi-year premiums (earlier Sec. 80D(4A) of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Salaried
+  act_2025_section: Section 126, multi-year premiums
+  act_1961_section: Section 80D(4A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 162
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80D_SELF
+  max_claim_amount_inr: 25000
+  max_tax_savings_top_slab_inr: 7800
+  amount_label: Allocated over cover years
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The premium must otherwise qualify. Your share for a tax year still counts toward the Section 126 caps.
+  how_to_claim:
+  - Retain the policy period and split the one-time premium across the covered years.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: health-insurance-for-huf-members
+  slug: health-insurance-for-huf-members
+  title: Health insurance for HUF members
+  summary: A HUF can claim qualifying premium or uninsured-senior expenses within its own cap.
+  plain_english: A HUF can claim qualifying premium or uninsured-senior expenses within its own cap. Applies under Section 126, HUF provisions (earlier Sec. 80D of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - HUF
+  topics:
+  - Health & disability
+  personas:
+  - Hindu undivided family (HUF)
+  act_2025_section: Section 126, HUF provisions
+  act_1961_section: Section 80D
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 162
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=162
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80D_SELF
+  max_claim_amount_inr: 25000
+  max_tax_savings_top_slab_inr: 7800
+  amount_label: ₹25,000 or ₹50,000 cap
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The payment must be for an eligible HUF member, and the higher limit requires the statutory senior-citizen conditions.
+  how_to_claim:
+  - Retain the family policy or medical receipts and use the HUF’s return.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+- id: reimbursement-of-a-qualifying-employee-paid-health-premium
+  slug: reimbursement-of-a-qualifying-employee-paid-health-premium
+  title: Reimbursement of a qualifying employee-paid health premium
+  summary: Eligible employer reimbursement of a health premium paid by an employee is excluded from the salary perquisite charge.
+  plain_english: Eligible employer reimbursement of a health premium paid by an employee is excluded from the salary perquisite charge. Applies under Section 17(2)(d) (earlier Sec. 17(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Health & disability
+  personas:
+  - Salaried
+  act_2025_section: Section 17(2)(d)
+  act_1961_section: Section 17(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 39
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=39
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible reimbursed premium
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The employee or eligible family member and insurance scheme must meet the Section 126 cross-reference.
+  how_to_claim:
+  - Keep the policy, employee payment evidence and payroll reimbursement record.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2

@@ -1,0 +1,2649 @@
+- id: savings-interest-80tta
+  slug: savings-interest-80tta
+  title: Savings bank interest deduction (up to ₹10,000)
+  summary: Deduct up to ₹10,000 of interest earned on regular savings accounts across banks and post offices under the Old Tax Regime.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: bank_or_broker
+  topics:
+  - Investments
+  personas:
+  - Salaried
+  - Self-employed
+  - Investor
+  act_2025_section: Section 153(1)
+  act_1961_section: Section 80TTA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=185
+  cap_group_id: null
+  max_claim_amount_inr: 10000
+  max_tax_savings_top_slab_inr: 3120
+  amount_label: Up to ₹10,000 (Old Regime)
+  deadline_code: jul_31
+  who_qualifies:
+  - Individuals below age 60 and HUFs opting for the Old Tax Regime.
+  how_to_claim:
+  - Report total savings interest under Income from Other Sources (matches AIS/TIS), then claim up to ₹10,000 in Schedule VI-A.
+  watch_out_for:
+  - Fixed deposit (FD) and recurring deposit (RD) interest do NOT qualify for under-60 taxpayers.
+  sources:
+  - title: Income-tax Act, 2025 · Section 153
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=185
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Under the Old Regime, non-seniors deduct up to ₹10,000 of savings bank/post-office interest (fixed deposits are excluded).
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 36
+  entity_types:
+  - Individual
+  worked_example: An under-60 Old-Regime filer earns ₹14,500 savings account interest; Section 153(1) deducts ₹10,000 (leaving ₹4,500 taxable), whereas bank FD interest gets ₹0 under this clause.
+- id: senior-deposit-interest-80ttb
+  slug: senior-deposit-interest-80ttb
+  title: Senior citizen bank & FD interest deduction (₹50,000)
+  summary: Resident senior citizens (60+) can deduct up to ₹50,000 of combined interest from savings accounts, FDs, RDs, and Senior Citizen Savings Scheme in the Old Regime.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: bank_or_broker
+  topics:
+  - Retirement & pensions
+  - Investments
+  personas:
+  - Retired or 60+
+  - Investor
+  act_2025_section: Section 153(2)
+  act_1961_section: Section 80TTB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=185
+  cap_group_id: null
+  max_claim_amount_inr: 50000
+  max_tax_savings_top_slab_inr: 15600
+  amount_label: Up to ₹50,000 (Savings + FD + RD)
+  deadline_code: jul_31
+  who_qualifies:
+  - Resident individuals aged 60 or above opting for the Old Tax Regime.
+  how_to_claim:
+  - Report gross bank/post-office interest under Other Sources and claim up to ₹50,000 under 80TTB.
+  watch_out_for:
+  - NRIs aged 60+ cannot claim 80TTB; corporate/company FDs are excluded.
+  sources:
+  - title: Income-tax Act, 2025 · Section 153
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=185
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Resident senior citizens (60+) in the Old Regime deduct up to ₹50,000 of interest from BOTH savings accounts AND fixed/recurring deposits.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 37
+  entity_types:
+  - Individual
+  worked_example: A 67-year-old Old-Regime resident earning ₹12,000 savings interest + ₹36,000 bank FD interest (₹48,000 total) deducts the full ₹48,000 u/s 153(2) within the ₹50,000 ceiling.
+- id: donations-80g
+  slug: donations-80g
+  title: Charitable & relief fund donations (80G)
+  summary: Claim 100% or 50% deduction on donations to approved charities and national relief funds in the Old Regime (digital payments mandatory above ₹2,000).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  - Salaried
+  - Self-employed
+  act_2025_section: Section 133
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=167
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 50% or 100% of qualifying donation
+  deadline_code: mar_31
+  who_qualifies:
+  - Taxpayers in the Old Regime donating via bank/UPI/cheque to 80G-registered trusts or national funds.
+  how_to_claim:
+  - Collect Form 10BE certificate from the charity (linked to your PAN) and populate Schedule 80G in your ITR.
+  watch_out_for:
+  - Cash donations over ₹2,000 are completely disallowed; confirm the charity filed Form 10BD.
+  sources:
+  - title: Income-tax Act, 2025 · Section 133
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=167
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Claim 100% or 50% deduction on donations to approved charities and national relief funds in the Old Regime (digital payments mandatory above ₹2,000).
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  featured_rank: 38
+  calculator_anchor: /compare#sec80g-calc
+  entity_types:
+  - Individual
+  worked_example: With ₹15,00,000 Adjusted GTI, donating ₹2,00,000 digitally to a 50%-qualifying trust hits the 10% AGTI ceiling (₹1,50,000), allowing a ₹75,000 deduction (50% × ₹1,50,000) u/s 133 in Old Regime.
+- id: agniveer-corpus-80cch
+  slug: agniveer-corpus-80cch
+  title: Agnipath / Agniveer corpus contribution deduction
+  summary: 100% deduction on Central Government Agniveer Corpus contributions u/s 125(2) in BOTH regimes; enrollee own contribution u/s 125(1) applies in Old Regime only.
+  status: active
+  regime: either
+  kind: deduction
+  done_by: employer
+  topics:
+  - Retirement & pensions
+  - Salary & benefits
+  personas:
+  - Armed forces
+  - Salaried
+  act_2025_section: Section 125(2) (Both) & Section 125(1) (Old)
+  act_1961_section: Section 80CCH
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=161
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% of Agnipath corpus contribution
+  deadline_code: mar_31
+  who_qualifies:
+  - Individuals enrolled in the Agnipath Scheme contributing to the Agniveer Corpus Fund.
+  how_to_claim:
+  - Claim the Central Government matching contribution u/s 125(2) under Schedule VI-A in either New or Old Regime; claim own contribution u/s 125(1) in Old Regime only.
+  watch_out_for:
+  - Applies strictly to Agnipath scheme enrollees; own contribution u/s 125(1) is disallowed in the default New Regime (Sec 202(2)).
+  sources:
+  - title: Income-tax Act, 2025 · Section 125(2)
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=161
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: 100% deduction on Central Government Agniveer Corpus contributions u/s 125(2) in BOTH regimes; enrollee own contribution u/s 125(1) applies in Old Regime only.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 39
+  entity_types:
+  - Individual
+  worked_example: On ₹1,08,000 own contribution + ₹1,08,000 Central Govt match into the Agniveer Corpus Fund, the ₹1,08,000 govt match is deductible in BOTH New & Old Regimes u/s 125(2), and own ₹1,08,000 is deductible in Old Regime u/s 125(1).
+- id: nps-lump-sum-exit-exemption
+  slug: nps-lump-sum-exit-exemption
+  title: Tax-free 60% NPS Tier-I lump-sum withdrawal at age 60
+  summary: Up to 60% of accumulated NPS Tier-I corpus withdrawn as a lump sum upon superannuation/age 60 is 100% tax-free under BOTH regimes.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  topics:
+  - Retirement & pensions
+  personas:
+  - Retired or 60+
+  - Salaried
+  - Self-employed
+  act_2025_section: Schedule II, item 6
+  act_1961_section: Section 10(12A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 60% of NPS corpus 100% tax-free
+  deadline_code: anytime
+  who_qualifies:
+  - NPS Tier-I subscribers exiting on reaching age 60 or superannuation.
+  how_to_claim:
+  - Report the 60% exempt withdrawal under Exempt Income (Schedule EI) when filing your ITR.
+  watch_out_for:
+  - The remaining 40% used to buy an annuity yields monthly pension that is taxable at slab rates.
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 500
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Up to 60% of accumulated NPS Tier-I corpus withdrawn as a lump sum upon superannuation/age 60 is 100% tax-free under BOTH regimes.
+  when_to_act: Applies automatically upon payroll processing, asset transfer, or qualifying statutory event during Tax Year 2026–27.
+  last_verified: '2026-12-12'
+  featured_rank: 40
+  entity_types:
+  - Individual
+  worked_example: Exiting NPS Tier-I with a ₹50,00,000 corpus lets you withdraw 60% (₹30,00,000) completely tax-free in BOTH regimes under Schedule II, while ₹20,00,000 buys a taxable monthly annuity.
+- id: tax-loss-harvesting-carry-forward
+  slug: tax-loss-harvesting-carry-forward
+  title: Capital loss harvesting & 8-year carry-forward
+  summary: Realise short-term or long-term capital losses before March 31 to offset gains in the same year—or carry unabsorbed losses forward up to 8 years if ITR is filed on time.
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  - NRI
+  - Domestic Company
+  - LLP
+  topics:
+  - Investments
+  - Filing & deadlines
+  personas:
+  - Investor
+  act_2025_section: Sections 108, 109 & 111
+  act_1961_section: Section 70 / 71 / 74
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=148
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Offset gains + 8-year carry-forward
+  deadline_code: jul_31
+  who_qualifies:
+  - Investors with realised equity/MF/property losses who file their original ITR on or before the statutory due date (July 31).
+  how_to_claim:
+  - Book qualifying losses before March 31 and populate Schedule CYLA / BFLA / CFL in ITR-2 or ITR-3.
+  watch_out_for:
+  - Long-term capital losses can ONLY offset long-term gains (not STCG); belated ITR after July 31 forfeits carry-forward!
+  sources:
+  - title: Income-tax Act, 2025 · Section 111
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=148
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Realise short-term or long-term capital losses before March 31 to offset gains in the same year—or carry unabsorbed losses forward up to 8 years if ITR is filed on time.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 41
+  worked_example: Facing ₹1,50,000 realized equity STCG while holding ₹1,20,000 unrealized STCL, booking that ₹1,20,000 loss before 31 Mar 2027 cuts net STCG to ₹30,000—saving ₹24,960 (at 20% + 4% cess) immediately.
+- id: family-pension
+  slug: family-pension
+  title: Family pension deduction
+  summary: Pension received as a surviving family member has a separate deduction.
+  plain_english: Pension received as a surviving family member has a separate deduction. Applies under Section 93(1)(d) (earlier Sec. 57(iia) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Retired or 60+
+  act_2025_section: Section 93(1)(d)
+  act_1961_section: Section 57(iia)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=141
+  sources:
+  - title: Income-tax Act, 2025 · Section 93(1)(d)
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=141
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 25000
+  max_tax_savings_top_slab_inr: 7800
+  amount_label: Up to ₹25,000 (New regime · ₹15,000 old)
+  deadline_code: jul_31
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The deduction is one-third of qualifying family pension or the regime limit, whichever is lower. Regular pension from your former employer belongs under salaries and follows the standard deduction rules.
+  how_to_claim:
+  - Report family pension under income from other sources and apply the deduction for your regime.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: commuted-pension
+  slug: commuted-pension
+  title: Commuted pension
+  summary: Part or all of a qualifying lump-sum commutation of pension can be deductible.
+  plain_english: Part or all of a qualifying lump-sum commutation of pension can be deductible. Applies under Section 19(1), table items 7–9 (earlier Sec. 10(10A) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Retired or 60+
+  - Armed forces
+  act_2025_section: Section 19(1), table items 7–9
+  act_1961_section: Section 10(10A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=42
+  sources:
+  - title: Income-tax Act, 2025 · Section 19(1), table items 7–9
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=42
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Full or partial (Qualifying lump-sum pension)
+  deadline_code: jul_31
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Specified government and other qualifying scheme payments may receive a full deduction. Other employees generally use one-third of the full commuted value if they receive gratuity, or one-half if they do not.
+  how_to_claim:
+  - Collect the pension order and gratuity details. Separate the commuted lump sum from regular pension.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: voluntary-retirement
+  slug: voluntary-retirement
+  title: Voluntary retirement compensation
+  summary: Compensation under an eligible voluntary retirement scheme can reduce taxable salary.
+  plain_english: Compensation under an eligible voluntary retirement scheme can reduce taxable salary. Applies under Section 19(1), table item 12 (earlier Sec. 10(10C) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Retired or 60+
+  act_2025_section: Section 19(1), table item 12
+  act_1961_section: Section 10(10C)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=43
+  sources:
+  - title: Income-tax Act, 2025 · Section 19(1), table item 12
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=43
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: CBDT · Rule 20, qualifying voluntary retirement schemes
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=18
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: 500000
+  max_tax_savings_top_slab_inr: 156000
+  amount_label: Up to ₹5,00,000 (Qualifying scheme compensation)
+  deadline_code: jul_31
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The employer, scheme and receipt must qualify under Rule 20. The deduction is generally available only once. The same amount cannot also receive salary arrears relief.
+  how_to_claim:
+  - Keep the scheme and employer payment statement. Check earlier claims before using the deduction.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: new-regime-individual-tax-slabs
+  slug: new-regime-individual-tax-slabs
+  title: New-regime individual tax slabs
+  summary: The default regime uses a wider nil-rate band and its own progressive slab schedule.
+  plain_english: The default regime uses a wider nil-rate band and its own progressive slab schedule. Applies under Section 202(1) (earlier Sec. 115BAC of 1961 Act).
+  status: active
+  regime: new
+  kind: tax_rate
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  - Self-employed
+  - Investor
+  - Retired or 60+
+  act_2025_section: Section 202(1)
+  act_1961_section: Section 115BAC
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹4 lakh nil-rate band
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Applicable eligible persons include individuals and HUFs. Special-rate income and rebates have separate tests.
+  how_to_claim:
+  - Compare both regimes before choosing and apply each rate only to income in its band.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  - ITR-3
+  - ITR-4
+- id: higher-old-regime-threshold-for-resident-seniors
+  slug: higher-old-regime-threshold-for-resident-seniors
+  title: Higher old-regime threshold for resident seniors
+  summary: An eligible resident aged 60 to 79 uses a larger old-regime basic exemption.
+  plain_english: An eligible resident aged 60 to 79 uses a larger old-regime basic exemption. Applies under Finance Act 2026, First Schedule, Part I-B.
+  status: active
+  regime: old
+  kind: tax_rate
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Retired or 60+
+  act_2025_section: Finance Act 2026, First Schedule, Part I-B
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=85
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 85
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=85
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹3 lakh basic exemption
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The age and Indian residence tests apply within the relevant tax year.
+  how_to_claim:
+  - Use age and residency evidence and the correct old-regime age band.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-2
+- id: higher-old-regime-threshold-for-resident-super-seniors
+  slug: higher-old-regime-threshold-for-resident-super-seniors
+  title: Higher old-regime threshold for resident super seniors
+  summary: An eligible resident aged 80 or older uses the super-senior old-regime exemption band.
+  plain_english: An eligible resident aged 80 or older uses the super-senior old-regime exemption band. Applies under Finance Act 2026, First Schedule, Part I-B.
+  status: active
+  regime: old
+  kind: tax_rate
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Retired or 60+
+  act_2025_section: Finance Act 2026, First Schedule, Part I-B
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=85
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 85
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=85
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹5 lakh basic exemption
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The higher threshold requires both statutory age and Indian residence conditions.
+  how_to_claim:
+  - Confirm age in the tax year and select the correct filing and age category.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-2
+- id: marginal-relief-just-above-the-new-regime-rebate-threshold
+  slug: marginal-relief-just-above-the-new-regime-rebate-threshold
+  title: Marginal relief just above the new-regime rebate threshold
+  summary: Eligible residents just above ₹12 lakh of total income can qualify for marginal rebate relief.
+  plain_english: Eligible residents just above ₹12 lakh of total income can qualify for marginal rebate relief. Applies under Section 156(2)–(3) (earlier Sec. 87A of 1961 Act).
+  status: active
+  regime: new
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 156(2)–(3)
+  act_1961_section: Section 87A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=186
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 186
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=186
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 187
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=187
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Formula-based tax reduction
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Compute income-based relief and the slab-rate tax cap. Special-rate income can affect what is available.
+  how_to_claim:
+  - Check the calculation on your return rather than treating the threshold as an abrupt loss of the entire rebate.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: marginal-relief-when-a-surcharge-threshold-is-crossed
+  slug: marginal-relief-when-a-surcharge-threshold-is-crossed
+  title: Marginal relief when a surcharge threshold is crossed
+  summary: Surcharge marginal relief can limit a jump in tax just above a surcharge threshold.
+  plain_english: Surcharge marginal relief can limit a jump in tax just above a surcharge threshold. Applies under Finance Act 2026, First Schedule, Part I-B.
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Finance Act 2026, First Schedule, Part I-B
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=85
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 85
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=85
+    authority: Gazette of India
+    doc_type: Finance Act
+  - title: Finance Act, 2026 · Gazette of India, p. 86
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=86
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Threshold-based tax cap
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The applicable tax and surcharge at the threshold depend on regime and income composition.
+  how_to_claim:
+  - Calculate both the normal tax and the threshold-based cap, then apply cess as required.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: choose-the-old-regime-with-no-business-income
+  slug: choose-the-old-regime-with-no-business-income
+  title: Choose the old regime with no business income
+  summary: A person without business or professional income can opt out of the default regime in the timely annual return.
+  plain_english: A person without business or professional income can opt out of the default regime in the timely annual return. Applies under Section 202(4)(b); Rule 136 (earlier Sec. 115BAC of 1961 Act).
+  status: active
+  regime: either
+  kind: filing
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 202(4)(b); Rule 136
+  act_1961_section: Section 115BAC
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=228
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 228
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=228
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 104
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=104
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Annual election
+  deadline_code: jul_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Compare eligible exemptions and deductions with the two tax schedules. A payroll choice alone is insufficient.
+  how_to_claim:
+  - Make the election in the return by the relevant original filing deadline.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  compliance_forms:
+  - Rule 136 in-return option (within s.263(1) ITR)
+- id: opt-out-of-the-default-regime-with-business-income
+  slug: opt-out-of-the-default-regime-with-business-income
+  title: Opt out of the default regime with business income
+  summary: Taxpayers with business or professional income face a continuing regime election with limits on withdrawal.
+  plain_english: Taxpayers with business or professional income face a continuing regime election with limits on withdrawal. Applies under Section 202(4)(a); Rule 136 (earlier Sec. 115BAC of 1961 Act).
+  status: active
+  regime: either
+  kind: filing
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Filing & deadlines
+  personas:
+  - Self-employed
+  act_2025_section: Section 202(4)(a); Rule 136
+  act_1961_section: Section 115BAC
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=228
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 228
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=228
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 104
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=104
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Continuing election
+  deadline_code: aug_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - An old-regime election can apply to later years. Withdrawal is normally allowed once, subject to the statutory exception if business income ceases.
+  how_to_claim:
+  - Check earlier elections, use the prescribed method and act by the original filing deadline.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+  compliance_forms:
+  - 'Rule 136 in-return option (legacy AY 2026-27: Form 10-IEA)'
+- id: resident-seniors-without-business-income-and-advance-tax
+  slug: resident-seniors-without-business-income-and-advance-tax
+  title: Resident seniors without business income and advance tax
+  summary: A qualifying senior without business or professional income does not have to pay advance tax.
+  plain_english: A qualifying resident senior (60+) without business or professional income does not have to pay quarterly advance tax. Applies under Section 403(3) (earlier Sec. 207(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Retired or 60+
+  act_2025_section: Section 403(3)
+  act_1961_section: Section 207(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=432
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 432
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=432
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No advance tax if eligible
+  deadline_code: jun_15
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Must be a resident individual aged at least 60 in the relevant year with no business or professional income. Other payment obligations remain.
+  how_to_claim:
+  - Check income heads and calculate any remaining tax at filing.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: advance-tax-minimum-liability-threshold
+  slug: advance-tax-minimum-liability-threshold
+  title: Advance-tax minimum liability threshold
+  summary: Advance tax is ordinarily required only when the amount payable meets the statutory threshold.
+  plain_english: Advance tax is ordinarily required only when the amount payable meets the statutory threshold. Applies under Section 404 (earlier Sec. 208 of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 404
+  act_1961_section: Section 208
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=432
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 432
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=432
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹10,000
+  deadline_code: jun_15
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Calculate eligible advance tax after relevant withholding and credits before applying the threshold.
+  how_to_claim:
+  - Estimate liability and reconcile relevant withholding.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: single-advance-tax-instalment-for-eligible-presumptive-filers
+  slug: single-advance-tax-instalment-for-eligible-presumptive-filers
+  title: Single advance-tax instalment for eligible presumptive filers
+  summary: Qualifying presumptive business and professional taxpayers can use the special single instalment date.
+  plain_english: Qualifying presumptive business and professional taxpayers can use the special single instalment date. Applies under Section 408(2) (earlier Sec. 211 of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Filing & deadlines
+  personas:
+  - Self-employed
+  act_2025_section: Section 408(2)
+  act_1961_section: Section 211
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=434
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 434
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=434
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% by 15 March
+  deadline_code: jun_15
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  calculator_anchor: /compare#advance-tax-calc
+  who_qualifies:
+  - Applies to taxpayers declaring profits under the specified items of Section 58. Goods carriage presumptive income is treated separately.
+  how_to_claim:
+  - Calculate the full eligible advance tax and pay it by 15 March.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: pay-advance-tax-on-unexpected-gains-after-an-instalment-date
+  slug: pay-advance-tax-on-unexpected-gains-after-an-instalment-date
+  title: Pay advance tax on unexpected gains after an instalment date
+  summary: Certain unpredictable gains can qualify for an instalment-shortfall interest exception.
+  plain_english: Certain unpredictable gains can qualify for an instalment-shortfall interest exception. Applies under Sections 408(3), 425 (earlier Sec. 234C of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Investor
+  act_2025_section: Sections 408(3), 425
+  act_1961_section: Section 234C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=434
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 434
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=434
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 447
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=447
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Interest relief if eligible
+  deadline_code: jun_15
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The income must be of a listed kind and the resulting tax must be paid in the remaining instalments or by year end as stated.
+  how_to_claim:
+  - Track when the income arose and pay the prescribed amount on time.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: early-advance-tax-instalment-interest-tolerance
+  slug: early-advance-tax-instalment-interest-tolerance
+  title: Early advance-tax instalment interest tolerance
+  summary: The shortfall-interest calculation has a limited tolerance for the first two ordinary instalments.
+  plain_english: The shortfall-interest calculation has a limited tolerance for the first two ordinary instalments. Applies under Section 425, first two instalments (earlier Sec. 234C of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 425, first two instalments
+  act_1961_section: Section 234C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=446
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 446
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=446
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 447
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=447
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Statutory June and September tolerance
+  deadline_code: jun_15
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The statutory percentages apply to the tax due on returned income and do not reduce the annual tax owed.
+  how_to_claim:
+  - Reconcile instalment and withholding payments and check the separate December and March deadlines.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: apply-for-a-lower-or-nil-tax-withholding-certificate
+  slug: apply-for-a-lower-or-nil-tax-withholding-certificate
+  title: Apply for a lower or nil tax withholding certificate
+  summary: A recipient can apply for a certificate where estimated tax supports lower or nil withholding for covered payments.
+  plain_english: A recipient can apply for a certificate where estimated tax supports lower or nil withholding for covered payments. Applies under Section 395(1)–(2); Rule 213 (earlier Sec. 197 of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: ca
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 395(1)–(2); Rule 213
+  act_1961_section: Section 197
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=419
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 419
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=419
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 158
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=158
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Certified withholding rate
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Approval, payer or payment scope and validity must be checked. A certificate changes collection, not the final tax rate.
+  how_to_claim:
+  - Apply to the Assessing Officer using Form 128 and give the certificate to the payer.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: nil-withholding-declaration-for-an-eligible-non-senior
+  slug: nil-withholding-declaration-for-an-eligible-non-senior
+  title: Nil withholding declaration for an eligible non-senior
+  summary: Eligible resident taxpayers with nil estimated tax can furnish the prescribed declaration for covered income.
+  plain_english: Eligible resident taxpayers with nil estimated tax can furnish the prescribed declaration for covered income. Applies under Section 393(6)(a); Form 121 (earlier Sec. Form 15G of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  - HUF
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 393(6)(a); Form 121
+  act_1961_section: Form 15G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=415
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 415
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=415
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 416
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=416
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 56
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=56
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No withholding on covered payments if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Estimated tax on total income must be nil and the aggregate covered income must stay within the applicable basic exemption. Companies and firms cannot use this declaration.
+  how_to_claim:
+  - Give the payer the correct part of Form 121 and update estimates if income changes.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  - ITR-3
+  - ITR-4
+  compliance_forms:
+  - Form 121
+- id: nil-withholding-declaration-for-an-eligible-resident-senior
+  slug: nil-withholding-declaration-for-an-eligible-resident-senior
+  title: Nil withholding declaration for an eligible resident senior
+  summary: A qualified senior with nil estimated tax may ask a payer to avoid withholding on covered payments.
+  plain_english: A qualified senior with nil estimated tax may ask a payer to avoid withholding on covered payments. Applies under Section 393(6)(a); Form 121 (earlier Sec. Form 15H of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Retired or 60+
+  act_2025_section: Section 393(6)(a); Form 121
+  act_1961_section: Form 15H
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=415
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 415
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=415
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 416
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=416
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 56
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=56
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No withholding on covered payments if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - A resident individual aged at least 60 during the tax year can use the declaration for covered payments when estimated tax on total income is nil.
+  how_to_claim:
+  - Furnish the applicable Form 121 declaration to each payer.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  compliance_forms:
+  - Form 121
+- id: bank-based-return-waiver-for-specified-resident-seniors
+  slug: bank-based-return-waiver-for-specified-resident-seniors
+  title: Bank-based return waiver for specified resident seniors
+  summary: A qualifying resident aged 75 or older can use the specified bank to calculate and deduct tax instead of filing.
+  plain_english: A qualifying resident aged 75 or older can use the specified bank to calculate and deduct tax instead of filing. Applies under Sections 263(8)(b), 393(1), table item 8(iii); Rule 208 (earlier Sec. 194P of 1961 Act).
+  status: active
+  regime: either
+  kind: filing
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Retired or 60+
+  act_2025_section: Sections 263(8)(b), 393(1), table item 8(iii); Rule 208
+  act_1961_section: Section 194P
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=294
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 294
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=294
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 403
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=403
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 431
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=431
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Filing waiver if eligible
+  deadline_code: jul_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The pension must be received in the specified bank. The only other income allowed is interest from accounts held in that same bank. The bank must receive the declaration and perform the required tax deduction.
+  how_to_claim:
+  - Give the designated bank Form 125 and supporting claims.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: protection-against-paying-tax-already-deducted
+  slug: protection-against-paying-tax-already-deducted
+  title: Protection against paying tax already deducted
+  summary: The law protects the recipient from being called on to pay tax directly to the extent it was actually withheld.
+  plain_english: The law protects the recipient from being called on to pay tax directly to the extent it was actually withheld. Applies under Section 401 (earlier Sec. 205 of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 401
+  act_1961_section: Section 205
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=424
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 424
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=424
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Amount actually deducted
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Retain evidence of actual deduction. Credit corrections may require separate steps when payer reporting is wrong.
+  how_to_claim:
+  - Get withholding evidence and reconcile the statement or raise the mismatch through the prescribed process.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: claim-withholding-credit-in-the-year-income-is-assessed
+  slug: claim-withholding-credit-in-the-year-income-is-assessed
+  title: Claim withholding credit in the year income is assessed
+  summary: Credit generally follows the year or years in which the matching income is assessable.
+  plain_english: Credit generally follows the year or years in which the matching income is assessable. Applies under Section 390(5)–(6); Rule 203 (earlier Sec. 199, Rule 37BA of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 390(5)–(6); Rule 203
+  act_1961_section: Section 199, Rule 37BA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=396
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 396
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=396
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 154
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=154
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible TDS credit
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Allocation is required for income spread over several years. The statutory person and attribution rules also apply.
+  how_to_claim:
+  - Reconcile income and actual withholding and apportion the credit as required.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  compliance_forms:
+  - Schedule TDS / TCS
+  - Form 130 / AIS Form 168
+- id: transfer-withholding-credit-to-the-person-assessed-on-the-income
+  slug: transfer-withholding-credit-to-the-person-assessed-on-the-income
+  title: Transfer withholding credit to the person assessed on the income
+  summary: Where the relevant income is assessed in another person’s hands, the corresponding credit can follow under the prescribed process.
+  plain_english: Where the relevant income is assessed in another person’s hands, the corresponding credit can follow under the prescribed process. Applies under Section 390(5)–(6); Rule 203 (earlier Sec. Rule 37BA of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 390(5)–(6); Rule 203
+  act_1961_section: Rule 37BA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=396
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 396
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=396
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 154
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=154
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible attributed credit
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - A covered case, declaration and payer reporting are required.
+  how_to_claim:
+  - Give the payer the prescribed particulars and verify credit appears for the right taxpayer.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  compliance_forms:
+  - Schedule TDS / TCS
+  - Form 130 / AIS Form 168
+- id: tax-collected-at-source-as-a-return-credit
+  slug: tax-collected-at-source-as-a-return-credit
+  title: Tax collected at source as a return credit
+  summary: Qualifying TCS such as applicable collection on a remittance is generally a prepayment that can be credited.
+  plain_english: Qualifying TCS such as applicable collection on a remittance is generally a prepayment that can be credited. Applies under Section 390(5)–(6); Rule 203 (earlier Sec. 206C of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 390(5)–(6); Rule 203
+  act_1961_section: Section 206C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=396
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 396
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=396
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 154
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=154
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible TCS amount
+  deadline_code: jul_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The collection must be valid and attributable to the taxpayer and relevant tax year.
+  how_to_claim:
+  - Reconcile TCS certificates with the tax statement and claim the credit in your return.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  compliance_forms:
+  - Schedule TDS / TCS
+  - Form 130 / AIS Form 168
+- id: offset-your-tax-with-advance-tax-and-withholding-paid
+  slug: offset-your-tax-with-advance-tax-and-withholding-paid
+  title: Offset your tax with advance tax and withholding paid
+  summary: Advance tax and eligible withholding and collection reduce the amount still due on self-assessment.
+  plain_english: Advance tax and eligible withholding and collection reduce the amount still due on self-assessment. Applies under Section 266(1), self-assessment calculation (earlier Sec. 140A of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 266(1), self-assessment calculation
+  act_1961_section: Section 140A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=297
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 297
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=297
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible prepayments
+  deadline_code: jun_15
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Use actual payment and reporting records, with special credits applied under the relevant rules.
+  how_to_claim:
+  - Reconcile challans and tax credit statements before filing.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: refund-of-income-tax-paid-in-excess
+  slug: refund-of-income-tax-paid-in-excess
+  title: Refund of income tax paid in excess
+  summary: A taxpayer can claim a refund when eligible payments exceed the amount properly chargeable.
+  plain_english: A taxpayer can claim a refund when eligible payments exceed the amount properly chargeable. Applies under Section 431 (earlier Sec. 237 of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 431
+  act_1961_section: Section 237
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=449
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 449
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=449
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Excess eligible payment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The claimant must establish the charge and payments. Filing and time-limit rules still apply.
+  how_to_claim:
+  - Reflect all eligible credits and confirm a validated refund bank account.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: interest-on-an-eligible-income-tax-refund
+  slug: interest-on-an-eligible-income-tax-refund
+  title: Interest on an eligible income-tax refund
+  summary: Qualifying refunds can carry interest for the prescribed period.
+  plain_english: Qualifying refunds can carry interest for the prescribed period. Applies under Section 426 (earlier Sec. 244A of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 426
+  act_1961_section: Section 244A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=448
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 448
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=448
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Statutory interest
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Start dates, excluded delays and thresholds depend on the source of the refund and statutory conditions.
+  how_to_claim:
+  - Check the refund order against the payment type, return date and computation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: refund-arising-from-a-successful-appeal
+  slug: refund-arising-from-a-successful-appeal
+  title: Refund arising from a successful appeal
+  summary: An order giving effect to a qualifying appeal can create a refund without a fresh claim.
+  plain_english: An order giving effect to a qualifying appeal can create a refund without a fresh claim. Applies under Section 435 (earlier Sec. 240 of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 435
+  act_1961_section: Section 240
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=450
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 450
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=450
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible refund without separate claim
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The effect of the appellate or other order must establish the overpayment. Remand situations follow their own procedure.
+  how_to_claim:
+  - Track the order giving effect and reconcile the refund and statutory interest.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: revised-return-to-correct-an-eligible-omission
+  slug: revised-return-to-correct-an-eligible-omission
+  title: Revised return to correct an eligible omission
+  summary: A timely or eligible belated return can be revised to correct a qualifying mistake.
+  plain_english: A timely or eligible belated return can be revised to correct a qualifying mistake. Applies under Section 263(5), as amended (earlier Sec. 139(5) of 1961 Act).
+  status: active
+  regime: either
+  kind: filing
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 263(5), as amended
+  act_1961_section: Section 139(5)
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=50
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 50
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=50
+    authority: Gazette of India
+    doc_type: Finance Act
+  - title: Finance Act, 2026 · Gazette of India, p. 59
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=59
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to 12 months from the end of the tax year
+  deadline_code: jul_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The deadline is 12 months from tax-year end or completion of assessment, whichever comes first. After nine months the fee is ₹1,000 if total income is ₹5 lakh or less, and ₹5,000 otherwise.
+  how_to_claim:
+  - File a revised return linked to the original acknowledgement and verify it.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: belated-filing-where-the-original-deadline-was-missed
+  slug: belated-filing-where-the-original-deadline-was-missed
+  title: Belated filing where the original deadline was missed
+  summary: A missed original deadline can still leave a limited period to file a return.
+  plain_english: A missed original deadline can still leave a limited period to file a return. Applies under Section 263(4) (earlier Sec. 139(4) of 1961 Act).
+  status: active
+  regime: either
+  kind: filing
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 263(4)
+  act_1961_section: Section 139(4)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=292
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 292
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=292
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to nine months from the end of the tax year
+  deadline_code: jul_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - File within nine months after the end of the tax year or before the assessment is completed, whichever comes first. A filing fee and restrictions on carrying forward losses may apply.
+  how_to_claim:
+  - Check the legal deadline for your tax year and file and verify the return promptly.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: rectify-an-apparent-mistake-in-a-tax-order-or-intimation
+  slug: rectify-an-apparent-mistake-in-a-tax-order-or-intimation
+  title: Rectify an apparent mistake in a tax order or intimation
+  summary: A mistake apparent from the record can be corrected without reopening the substantive assessment.
+  plain_english: A mistake apparent from the record can be corrected without reopening the substantive assessment. Applies under Section 287 (earlier Sec. 154 of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 287
+  act_1961_section: Section 154
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=322
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 322
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=322
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible correction
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The mistake must meet the statutory rectification test. Disputes that need investigation generally require a different route.
+  how_to_claim:
+  - Identify the precise order, existing record and error and use the proper rectification service.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: reduced-late-filing-fee-for-lower-income-taxpayers
+  slug: reduced-late-filing-fee-for-lower-income-taxpayers
+  title: Reduced late filing fee for lower-income taxpayers
+  summary: Taxpayers with total income within the lower-income test face a reduced late filing fee ceiling.
+  plain_english: Taxpayers with total income within the lower-income test face a reduced late filing fee ceiling. Applies under Section 428(a) (earlier Sec. 234F of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 428(a)
+  act_1961_section: Section 234F
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=59
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 59
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=59
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹1,000 at total income up to ₹5 lakh
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The fee for missing the original deadline is ₹1,000 if total income does not exceed ₹5 lakh, and ₹5,000 otherwise. Interest is calculated separately.
+  how_to_claim:
+  - Recheck total income and filing category before paying the fee.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: small-taxpayer-dispute-resolution-and-eligible-penalty-relief
+  slug: small-taxpayer-dispute-resolution-and-eligible-penalty-relief
+  title: Small-taxpayer dispute resolution and eligible penalty relief
+  summary: Eligible cases can be handled through the Dispute Resolution Committee, which has limited penalty and immunity powers.
+  plain_english: Eligible cases can be handled through the Dispute Resolution Committee, which has limited penalty and immunity powers. Applies under Section 379 (earlier Sec. 245MA of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 379
+  act_1961_section: Section 245MA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=392
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 392
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=392
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 393
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=393
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 56
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=56
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Variations up to ₹10 lakh and returned income up to ₹50 lakh
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The order must be of a specified type, with aggregate variations of up to ₹10 lakh. If a return was filed, total income in it cannot exceed ₹50 lakh. Orders based on specified searches, requisitions, surveys or treaty information are excluded.
+  how_to_claim:
+  - Check the order and statutory thresholds and apply under the prescribed process.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: taxpayer-favourable-revision-of-a-qualifying-order
+  slug: taxpayer-favourable-revision-of-a-qualifying-order
+  title: Taxpayer-favourable revision of a qualifying order
+  summary: The competent authority can revise certain orders in the taxpayer’s favour.
+  plain_english: The competent authority can revise certain orders in the taxpayer’s favour. Applies under Section 378 (earlier Sec. 264 of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 378
+  act_1961_section: Section 264
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=391
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 391
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=391
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible revision
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Time limits and restrictions for appealable or appealed matters apply.
+  how_to_claim:
+  - Check the eligibility and deadline before filing a revision request.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: reduce-advance-tax-estimate-by-relevant-withholding
+  slug: reduce-advance-tax-estimate-by-relevant-withholding
+  title: Reduce advance-tax estimate by relevant withholding
+  summary: Relevant deductible or collectible tax can reduce the advance-tax estimate.
+  plain_english: Relevant deductible or collectible tax can reduce the advance-tax estimate. Applies under Section 405 (earlier Sec. 209 of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Filing & deadlines
+  personas:
+  - Salaried
+  act_2025_section: Section 405
+  act_1961_section: Section 209
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=432
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 432
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=432
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible estimated withholding
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Apply the statute’s conditions, including exclusions for tax not deducted in prescribed circumstances.
+  how_to_claim:
+  - Reconcile payer deductions and projected income before calculating instalments.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: august-deadline-for-eligible-non-audit-business-returns
+  slug: august-deadline-for-eligible-non-audit-business-returns
+  title: August deadline for eligible non-audit business returns
+  summary: The statute provides a separate original due date for eligible non-audit business or professional cases.
+  plain_english: The statute provides a separate original due date for eligible non-audit business or professional cases. Applies under Section 263(1), as amended.
+  status: active
+  regime: either
+  kind: filing
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Filing & deadlines
+  personas:
+  - Self-employed
+  act_2025_section: Section 263(1), as amended
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=290
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 290
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=290
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 291
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=291
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 49
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=49
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Generally 31 August
+  deadline_code: aug_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Verify no audit or transfer-pricing reporting trigger applies and check any extension.
+  how_to_claim:
+  - Use the statutory category when planning the return, regime election and loss claim.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: partial-nps-withdrawals
+  slug: partial-nps-withdrawals
+  title: Partial NPS withdrawals
+  summary: Eligible partial withdrawals can be exempt within the contribution-based limit.
+  plain_english: Eligible partial withdrawals can be exempt within the contribution-based limit. Applies under Schedule III, item 4.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Parent or guardian
+  act_2025_section: Schedule III, item 4
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=504
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 504
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=504
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to 25% of contributions
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Applies to an employee or an eligible parent or guardian drawing on the minor’s account. The withdrawal must meet PFRDA rules and the exclusion is measured against contributions, not accumulated gains.
+  how_to_claim:
+  - Keep the approved withdrawal and contribution history.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: personal-nps-contributions-within-the-main-savings-limit
+  slug: personal-nps-contributions-within-the-main-savings-limit
+  title: Personal NPS contributions within the main savings limit
+  summary: Eligible personal pension contributions can use the main savings deduction.
+  plain_english: Eligible personal pension contributions can use the main savings deduction. Applies under Section 123; Schedule XV, para 1(y) (earlier Sec. 80CCD(1) of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Salaried
+  act_2025_section: Section 123; Schedule XV, para 1(y)
+  act_1961_section: Section 80CCD(1)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 160
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=160
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 561
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The own-contribution limit within this basket is generally 10% of eligible salary for employees or 20% of gross total income otherwise, subject to the shared limit.
+  how_to_claim:
+  - Keep the annual pension statement and allocate claims between this basket and the separate ₹50,000 deduction.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: nps-vatsalya-contributions-by-a-parent-or-guardian
+  slug: nps-vatsalya-contributions-by-a-parent-or-guardian
+  title: NPS Vatsalya contributions by a parent or guardian
+  summary: An eligible payment into a minor’s pension account can use the additional NPS deduction.
+  plain_english: An eligible payment into a minor’s pension account can use the additional NPS deduction. Applies under Section 124(4)–(5).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Parent or guardian
+  act_2025_section: Section 124(4)–(5)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=160
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 160
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=160
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 561
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_NPS_80CCD1B_50K
+  max_claim_amount_inr: 50000
+  max_tax_savings_top_slab_inr: 15600
+  amount_label: Shared ₹50,000 cap
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - A parent or guardian must contribute to the notified minor’s account. The combined cap covers own and eligible minor contributions.
+  how_to_claim:
+  - Keep your account and your child’s account statements with evidence of who made the contribution.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: move-an-nps-exit-amount-into-an-annuity
+  slug: move-an-nps-exit-amount-into-an-annuity
+  title: Move an NPS exit amount into an annuity
+  summary: The qualifying amount used to buy an annuity is treated as unreceived in the account-closure year.
+  plain_english: The qualifying amount used to buy an annuity is treated as unreceived in the account-closure year. Applies under Section 124(9) (earlier Sec. 80CCD(5) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Retired or 60+
+  act_2025_section: Section 124(9)
+  act_1961_section: Section 80CCD(5)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=160
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 160
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=160
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Defers tax on eligible amount
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The purchase must be in the same tax year as the eligible account closure or exit. Tax applies separately to annuity payments.
+  how_to_claim:
+  - Keep the pension operator’s annuity purchase and payment statements.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: agniveers-own-corpus-contributions
+  slug: agniveers-own-corpus-contributions
+  title: Agniveer’s own corpus contributions
+  summary: An eligible Agnipath participant can deduct what they contribute to the Agniveer Corpus Fund.
+  plain_english: An eligible Agnipath participant can deduct what they contribute to the Agniveer Corpus Fund. Applies under Section 125(1) (earlier Sec. 80CCH(1) of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Armed forces
+  act_2025_section: Section 125(1)
+  act_1961_section: Section 80CCH(1)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=161
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 161
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=161
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible contribution
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The participant must have subscribed to the eligible fund on or after 1 November 2022. Government contributions follow their own rule.
+  how_to_claim:
+  - Separate your own contribution from the government contribution on the fund statement.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: agniveer-corpus-fund-payout
+  slug: agniveer-corpus-fund-payout
+  title: Agniveer Corpus Fund payout
+  summary: The scheme’s qualifying payout to an Agniveer or nominee is excluded from income.
+  plain_english: The scheme’s qualifying payout to an Agniveer or nominee is excluded from income. Applies under Schedule II, item 7 (earlier Sec. 10(12C) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Armed forces
+  act_2025_section: Schedule II, item 7
+  act_1961_section: Section 10(12C)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 501
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible payment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Payment must come from the Agniveer Corpus Fund to the eligible participant or nominee.
+  how_to_claim:
+  - Keep the official fund settlement and recipient documentation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: unified-pension-scheme-final-withdrawal
+  slug: unified-pension-scheme-final-withdrawal
+  title: Unified Pension Scheme final withdrawal
+  summary: An eligible UPS withdrawal from the NPS Trust can be exempt up to the statutory limit.
+  plain_english: An eligible UPS withdrawal from the NPS Trust can be exempt up to the statutory limit. Applies under Schedule II, item 15.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  - Trust / RNPO
+  topics:
+  - Retirement & pensions
+  personas:
+  - Retired or 60+
+  act_2025_section: Schedule II, item 15
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=502
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 502
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=502
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to 60% of individual corpus
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The qualifying exit occurs at superannuation, eligible voluntary retirement or specified non-penal retirement. The limit is measured against the individual corpus.
+  how_to_claim:
+  - Request the account’s individual corpus calculation and classify the final withdrawal separately from the scheme lump sum.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  - ITR-7
+- id: unified-pension-scheme-service-linked-lump-sum
+  slug: unified-pension-scheme-service-linked-lump-sum
+  title: Unified Pension Scheme service-linked lump sum
+  summary: The separately defined UPS lump sum can be excluded from income.
+  plain_english: The separately defined UPS lump sum can be excluded from income. Applies under Schedule II, item 16.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Retired or 60+
+  act_2025_section: Schedule II, item 16
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=502
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 502
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=502
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible lump sum
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - You must be a UPS subscriber and receive the specific lump-sum amount under the notified UPS terms.
+  how_to_claim:
+  - Keep the pension sanction showing the payment type and applicable notification.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: recognised-provident-fund-payout-after-qualifying-service
+  slug: recognised-provident-fund-payout-after-qualifying-service
+  title: Recognised provident fund payout after qualifying service
+  summary: Recognised provident fund withdrawals can be exempt after qualifying service.
+  plain_english: Recognised provident fund withdrawals can be exempt after qualifying service. Applies under Schedule II, item 4; Schedule XI, Part A, para 8 (earlier Sec. 10(12) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Retired or 60+
+  - Changing jobs
+  act_2025_section: Schedule II, item 4; Schedule XI, Part A, para 8
+  act_1961_section: Section 10(12)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 500
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 550
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=550
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible accumulated balance
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The usual test is five years of continuous service (including transferred balances from prior employers).
+  - Under Schedule XI, Part A, Para 8(1)(b), EPF withdrawals remain tax-exempt even under 5 years if termination was due to ill-health, contraction/closure of the employer's business (layoff), or other causes beyond the employee's control, or upon transfer to another EPF / notified Sec 124 NPS account.
+  how_to_claim:
+  - Keep your termination/contraction letter and full service/transfer history; submit declaration to avoid 10% TDS u/s 392(7) on withdrawals >= ₹50,000.
+  watch_out_for:
+  - Voluntary resignation withdrawals under 5 years (when not transferred) attract 10% TDS at >= ₹50,000 and taxability u/Schedule XI Para 9; verify Form 130/16 & AIS Form 168 before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: transfer-a-provident-fund-balance-when-changing-jobs
+  slug: transfer-a-provident-fund-balance-when-changing-jobs
+  title: Transfer a provident fund balance when changing jobs
+  summary: A qualifying transfer lets the correct service and balance history carry forward instead of treating the amount as an early cash payout.
+  plain_english: A qualifying transfer lets the correct service and balance history carry forward instead of treating the amount as an early cash payout. Applies under Schedule II, item 4; Schedule XI, Part A, para 8 (earlier Sec. 10(12) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Changing jobs
+  act_2025_section: Schedule II, item 4; Schedule XI, Part A, para 8
+  act_1961_section: Section 10(12)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 500
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 550
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=550
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible transferred balance
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The balance must transfer in the prescribed manner, generally to the new employer’s recognised fund or another qualifying account under the schedule.
+  how_to_claim:
+  - Preserve prior account records and confirm the receiving fund posts the transfer.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: provident-fund-interest-on-employee-contributions
+  slug: provident-fund-interest-on-employee-contributions
+  title: Provident fund interest on employee contributions
+  summary: Interest attributable to contributions within the statutory limits may retain its exemption.
+  plain_english: Interest attributable to contributions within the statutory limits may retain its exemption. Applies under Schedule II, items 3–4 (earlier Sec. 10(11), 10(12) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Salaried
+  act_2025_section: Schedule II, items 3–4
+  act_1961_section: Section 10(11), 10(12)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 500
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 243
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=243
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: 250000
+  max_tax_savings_top_slab_inr: 78000
+  amount_label: ₹2.5 lakh or ₹5 lakh contribution base
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The usual contribution base is ₹2.5 lakh per year, rising to ₹5 lakh when the employer makes no contribution to that fund. The limits apply under the respective conditions to contributions from April 2021.
+  how_to_claim:
+  - Reconcile the taxable and exempt interest accounts separately.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: approved-superannuation-fund-distributions
+  slug: approved-superannuation-fund-distributions
+  title: Approved superannuation fund distributions
+  summary: Certain distributions from an approved superannuation fund can be received without income tax.
+  plain_english: Certain distributions from an approved superannuation fund can be received without income tax. Applies under Schedule II, item 8(a)–(c) (earlier Sec. 10(13) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Retired or 60+
+  act_2025_section: Schedule II, item 8(a)–(c)
+  act_1961_section: Section 10(13)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 501
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible payment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - It covers the listed death payments, qualifying commutation on retirement or incapacity, and refunds of contributions on death. Other distributions have narrower rules.
+  how_to_claim:
+  - Check the fund’s approval status and request a statement of the distribution reason.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: transfer-approved-superannuation-funds-to-nps
+  slug: transfer-approved-superannuation-funds-to-nps
+  title: Transfer approved superannuation funds to NPS
+  summary: A qualifying direct transfer to a notified pension account is excluded from income.
+  plain_english: A qualifying direct transfer to a notified pension account is excluded from income. Applies under Schedule II, item 8(e) (earlier Sec. 10(13) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Changing jobs
+  act_2025_section: Schedule II, item 8(e)
+  act_1961_section: Section 10(13)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 501
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible transfer
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The transfer must come from an approved superannuation fund and go to an eligible pension account under Section 124.
+  how_to_claim:
+  - Have the fund and receiving pension operator document the direct transfer.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: employee-contributions-to-approved-superannuation
+  slug: employee-contributions-to-approved-superannuation
+  title: Employee contributions to approved superannuation
+  summary: Your own contribution to an approved superannuation fund may count toward the savings deduction.
+  plain_english: Your own contribution to an approved superannuation fund may count toward the savings deduction. Applies under Schedule XV, para 1(g) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Salaried
+  act_2025_section: Schedule XV, para 1(g)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 561
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The fund must have the necessary tax approval and the same amount cannot be counted twice.
+  how_to_claim:
+  - Use the employee contribution on payroll and verify the fund reference.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: senior-citizens-savings-scheme-deposits
+  slug: senior-citizens-savings-scheme-deposits
+  title: Senior Citizens’ Savings Scheme deposits
+  summary: A deposit into an eligible Senior Citizens’ Savings Scheme account can use the main savings deduction.
+  plain_english: A deposit into an eligible Senior Citizens’ Savings Scheme account can use the main savings deduction. Applies under Schedule XV, para 1(u) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Retired or 60+
+  act_2025_section: Schedule XV, para 1(u)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 562
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The account must qualify under the notified scheme. Interest taxation is a separate question.
+  how_to_claim:
+  - Keep the account statement and claim the eligible deposit made during the tax year.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: premiums-for-a-notified-annuity-plan
+  slug: premiums-for-a-notified-annuity-plan
+  title: Premiums for a notified annuity plan
+  summary: Premiums for certain notified insurer annuity plans can be deducted.
+  plain_english: Premiums for certain notified insurer annuity plans can be deducted. Applies under Schedule XV, para 1(l) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Salaried
+  act_2025_section: Schedule XV, para 1(l)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 562
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The annuity plan and insurer must be covered by the provision or notification. Account or policy withdrawals follow their own rules.
+  how_to_claim:
+  - Verify the plan’s notification and keep dated premium evidence.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: notified-mutual-fund-pension-contributions
+  slug: notified-mutual-fund-pension-contributions
+  title: Notified mutual fund pension contributions
+  summary: Payments to an eligible mutual fund pension fund can count toward the savings limit.
+  plain_english: Payments to an eligible mutual fund pension fund can count toward the savings limit. Applies under Schedule XV, para 1(n) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Salaried
+  act_2025_section: Schedule XV, para 1(n)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 562
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The fund must be a qualifying notified pension fund set up by an eligible mutual fund or the specified administrator.
+  how_to_claim:
+  - Check the scheme’s status and keep the contribution statement.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: gallantry-award-pension
+  slug: gallantry-award-pension
+  title: Gallantry award pension
+  summary: Qualifying gallantry award recipients can exclude eligible government pension.
+  plain_english: Qualifying gallantry award recipients can exclude eligible government pension. Applies under Schedule III, item 14 (earlier Sec. 10(18)(i) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Armed forces
+  act_2025_section: Schedule III, item 14
+  act_1961_section: Section 10(18)(i)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=507
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 507
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=507
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible pension
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The individual must have served the Central or State Government and received a specified gallantry award.
+  how_to_claim:
+  - Keep the award certificate and pension order.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: family-pension-of-a-gallantry-award-recipient
+  slug: family-pension-of-a-gallantry-award-recipient
+  title: Family pension of a gallantry award recipient
+  summary: A qualifying family pension paid to family of a specified gallantry award recipient is exempt.
+  plain_english: A qualifying family pension paid to family of a specified gallantry award recipient is exempt. Applies under Schedule III, item 15 (earlier Sec. 10(18)(ii) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Armed forces
+  act_2025_section: Schedule III, item 15
+  act_1961_section: Section 10(18)(ii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=507
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 507
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=507
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible family pension
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The deceased recipient and family payment must meet the conditions in items 14 and 15.
+  how_to_claim:
+  - Keep the pension sanction and documents linking it to the eligible recipient.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: family-pension-after-operational-death-in-the-armed-forces
+  slug: family-pension-after-operational-death-in-the-armed-forces
+  title: Family pension after operational death in the armed forces
+  summary: Some family pensions for deaths during operational duties are fully exempt.
+  plain_english: Some family pensions for deaths during operational duties are fully exempt. Applies under Schedule III, item 16 (earlier Sec. 10(19) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Armed forces
+  act_2025_section: Schedule III, item 16
+  act_1961_section: Section 10(19)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=507
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 507
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=507
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 251
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=251
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible family pension
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Applies to eligible widows, children or nominated heirs of armed or paramilitary forces personnel, subject to the prescribed operational circumstances.
+  how_to_claim:
+  - Keep the pension order and official operational death certificate.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: tax-deferral-for-a-notified-overseas-retirement-account
+  slug: tax-deferral-for-a-notified-overseas-retirement-account
+  title: Tax deferral for a notified overseas retirement account
+  summary: Eligible returning residents can align Indian taxation of a foreign retirement account with the prescribed withdrawal treatment.
+  plain_english: Eligible returning residents can align Indian taxation of a foreign retirement account with the prescribed withdrawal treatment. Applies under Section 158; Rule 74 (earlier Sec. 89A of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 158; Rule 74
+  act_1961_section: Section 89A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=187
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 187
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=187
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 53
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=53
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Tax linked to withdrawal
+  deadline_code: jul_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The account must have been opened while you were resident in the notified country and non-resident in India. Confirm the jurisdiction is covered by a government notification and taxes the account on withdrawal or redemption. The election applies to all qualifying accounts and carries into later years.
+  how_to_claim:
+  - File Form 40 by the applicable return due date and track later withdrawals.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+  compliance_forms:
+  - Schedule FA / Form 41-44
+- id: nps-balance-paid-to-a-nominee-on-death
+  slug: nps-balance-paid-to-a-nominee-on-death
+  title: NPS balance paid to a nominee on death
+  summary: A covered death settlement paid to a pension nominee is excluded from the nominee’s income.
+  plain_english: A covered death settlement paid to a pension nominee is excluded from the nominee’s income. Applies under Section 124(7) (earlier Sec. 80CCD(3) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Retirement & pensions
+  personas:
+  - Salaried
+  act_2025_section: Section 124(7)
+  act_1961_section: Section 80CCD(3)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=160
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 160
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=160
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible death settlement
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The payment must be covered by Section 124(7). Regular annuity payments and other account withdrawals have separate rules.
+  how_to_claim:
+  - Keep the fund’s death settlement and nominee record.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2

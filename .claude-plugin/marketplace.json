@@ -1,0 +1,17 @@
+{
+  "name": "taxcode-india",
+  "owner": {
+    "name": "TaxCode India"
+  },
+  "metadata": {
+    "description": "Open, source-linked Indian Tax Year 2026-27 skills library and deterministic TypeScript tax engine.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "taxcode-india",
+      "source": ".",
+      "description": "16 modular Indian Income-tax Act, 2025 skills backed by @tax-engine/core CLI and primary GoI citations."
+    }
+  ]
+}

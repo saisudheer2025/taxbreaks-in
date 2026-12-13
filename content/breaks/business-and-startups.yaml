@@ -1,0 +1,3142 @@
+- id: presumptive-business-44ad
+  slug: presumptive-business-44ad
+  title: Presumptive taxation for small businesses (44AD)
+  summary: Declare 6% of digital turnover (or 8% of cash turnover) as taxable profit without maintaining detailed books, up to ₹3 crore turnover.
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  - Sole Proprietorship
+  - MSME / Udyam
+  - Partnership Firm
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  - Startup founder
+  act_2025_section: Section 58
+  act_1961_section: Section 44AD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=88
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 6% (digital) / 8% (cash) deemed profit
+  deadline_code: aug_31
+  who_qualifies:
+  - Resident individuals, HUFs, and partnership firms (excluding LLPs) running eligible businesses with turnover up to ₹2 Cr (or ₹3 Cr if cash receipts <= 5%).
+  how_to_claim:
+  - File ITR-4 (Sugam) reporting gross digital and cash turnover under Section 58 / 44AD.
+  - Pay 100% of advance tax in a single instalment by March 15.
+  watch_out_for:
+  - Opting out within 5 years triggers mandatory books of account and tax audit if income exceeds basic exemption.
+  itr_forms:
+  - ITR-4 (Sugam)
+  compliance_forms:
+  - 'Rule 136 in-return option (legacy AY 2026-27: Form 10-IEA)'
+  worked_example: E-commerce trader with ₹1,50,00,000 digital turnover declares 6% = ₹9,00,000 deemed profit; under New Regime (up to ₹12L), total tax is ₹0.
+  sources:
+  - title: Income-tax Act, 2025 · Section 58, table item 1
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=88
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income Tax Department · 2025 Act Transition FAQs
+    url: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq
+    authority: CBDT / ITD
+    doc_type: e-Filing Guide
+  plain_english: Small Indian businesses up to ₹3 Cr turnover (with <=5% cash receipts) can declare just 6% of digital receipts (8% cash) as profit under either regime—skipping complex books.
+  when_to_act: Eligible users generally pay the full advance-tax amount by 15 March 2027.
+  last_verified: '2026-12-12'
+  featured_rank: 1
+  calculator_anchor: /compare#presumptive-inputs
+- id: presumptive-profession-44ada
+  slug: presumptive-profession-44ada
+  title: Presumptive taxation for freelancers & professionals (44ADA)
+  summary: Treat a flat 50% of gross professional receipts as expenses and pay tax on only 50% profit, up to ₹75 lakh annual receipts.
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  - Sole Proprietorship
+  - MSME / Udyam
+  - Partnership Firm
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 58
+  act_1961_section: Section 44ADA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=90
+  cap_group_id: null
+  max_claim_amount_inr: 3750000
+  max_tax_savings_top_slab_inr: 1170000
+  amount_label: 50% flat deemed deduction (up to ₹75L receipts)
+  deadline_code: aug_31
+  who_qualifies:
+  - 'Resident individuals and partnerships in specified professions: software/IT consultants, doctors, lawyers, architects, designers, CAs, engineers.'
+  - Gross receipts up to ₹50 lakh (extended to ₹75 lakh if cash receipts <= 5%).
+  how_to_claim:
+  - Report gross receipts and >= 50% deemed profit in ITR-4 under Section 58 / 44ADA.
+  - Pay full advance tax by March 15 if total tax exceeds ₹10,000.
+  watch_out_for:
+  - No extra business deductions (laptop depreciation, rent, travel) can be claimed on top of the 50% flat allowance.
+  itr_forms:
+  - ITR-4 (Sugam)
+  compliance_forms:
+  - 'Rule 136 in-return option (legacy AY 2026-27: Form 10-IEA)'
+  worked_example: Independent software consultant billing ₹24,00,000 digitally declares 50% = ₹12,00,000 deemed profit → ₹0 tax under New Regime after Sec 156 rebate.
+  sources:
+  - title: Income-tax Act, 2025 · Section 58, table item 3
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=90
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income Tax Department · 2025 Act Transition FAQs
+    url: https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/objective-and-scope-new-act-faq
+    authority: CBDT / ITD
+    doc_type: e-Filing Guide
+  plain_english: Doctors, engineers, software consultants, designers, CAs, and architects up to ₹75L receipts (<=5% cash) can treat flat 50% as profit in either regime—meaning half your fees go untaxed.
+  when_to_act: Eligible users generally pay the full advance-tax amount by 15 March 2027.
+  last_verified: '2026-12-12'
+  featured_rank: 2
+  calculator_anchor: /compare#presumptive-inputs
+- id: business-expense-deduction-37
+  slug: business-expense-deduction-37
+  title: General business & freelance expense deduction
+  summary: Deduct ordinary expenses incurred wholly and exclusively for business or profession—cloud servers, software, rent, contractor payouts, and travel.
+  status: active
+  regime: either
+  kind: deduction
+  done_by: ca
+  entity_types:
+  - Sole Proprietorship
+  - MSME / Udyam
+  - LLP
+  - Partnership Firm
+  - Domestic Company
+  - DPIIT Startup
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  - Startup founder
+  act_2025_section: Section 34
+  act_1961_section: Section 37(1)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=58
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% of verified business expenses
+  deadline_code: mar_31
+  who_qualifies:
+  - Businesses and professionals maintaining books of account (ITR-3) rather than using presumptive 44AD/44ADA.
+  how_to_claim:
+  - Maintain invoices, bank trail, and TDS compliance (where applicable) and report in Schedule P&L of ITR-3.
+  watch_out_for:
+  - Capital assets (laptops, furniture) must be depreciated over years rather than expensed 100% upfront.
+  sources:
+  - title: Income-tax Act, 2025 · Section 34
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=58
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Deduct ordinary expenses incurred wholly and exclusively for business or profession—cloud servers, software, rent, contractor payouts, and travel.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 3
+  worked_example: A sole proprietor with ₹18,00,000 consulting revenue spends ₹4,50,000 on business rent, software licences, and laptop repairs; taxable business income drops to ₹13,50,000, saving ₹1,40,400 at the 30% + 4% cess slab.
+- id: depreciation-business-assets
+  slug: depreciation-business-assets
+  title: Depreciation on business laptops, equipment & IP
+  summary: 'Write off business assets annually on Written Down Value blocks: 40% for computers/software, 15% for plant & machinery, 25% for intangibles.'
+  status: active
+  regime: either
+  kind: deduction
+  done_by: ca
+  entity_types:
+  - Sole Proprietorship
+  - MSME / Udyam
+  - LLP
+  - Partnership Firm
+  - Domestic Company
+  - DPIIT Startup
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  - Startup founder
+  act_2025_section: Section 33
+  act_1961_section: Section 32
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=55
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 40% computers / 15% machinery / 25% IP
+  deadline_code: mar_31
+  who_qualifies:
+  - Businesses and professionals filing regular books (ITR-3) owning and using depreciable assets.
+  how_to_claim:
+  - Put the asset to use before Oct 3 for full-year depreciation (50% rate if put to use for <180 days).
+  watch_out_for:
+  - Cannot be claimed separately if using Section 58 (44AD/44ADA) presumptive taxation.
+  sources:
+  - title: Income-tax Act, 2025 · Section 33
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=55
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: 'Write off business assets annually on Written Down Value blocks: 40% for computers/software, 15% for plant & machinery, 25% for intangibles.'
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 4
+  worked_example: Buying a ₹1,20,000 business laptop put to use before 4 Oct 2026 unlocks 40% WDV depreciation = ₹48,000 deduction in FY 2026–27 (or 20% = ₹24,000 if put to use for under 180 days).
+- id: startup-80iac-tax-holiday
+  slug: startup-80iac-tax-holiday
+  title: DPIIT eligible startup 3-year 100% profit holiday
+  summary: 100% income-tax deduction on business profits for any 3 consecutive years out of the first 10 years for IMB-certified startups.
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - LLP
+  - DPIIT Startup
+  topics:
+  - Business & self-employment
+  - Equity & startups
+  personas:
+  - Startup founder
+  act_2025_section: Section 140
+  act_1961_section: Section 80-IAC
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=172
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% profit deduction (3 of 10 years)
+  deadline_code: oct_31
+  who_qualifies:
+  - Private Limited Companies (including converted OPCs) or LLPs incorporated between 1 Apr 2016 and 31 Mar 2030 with turnover <= ₹300 Cr (raised from ₹100 Cr by Finance Act, 2026 s. 46) and Inter-Ministerial Board (IMB) certification.
+  how_to_claim:
+  - Obtain DPIIT recognition first, then apply for Section 80-IAC IMB certificate via Startup India portal.
+  - File Form 10CCB audit report and ITR-5/ITR-6 by the audit deadline.
+  watch_out_for:
+  - Sole proprietorships and general partnerships do not qualify; Minimum Alternate Tax (MAT) / AMT considerations still apply.
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 172
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=172
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 175
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=175
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 43
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=43
+    authority: Gazette of India
+    doc_type: Finance Act
+  plain_english: 100% income-tax deduction on business profits for any 3 consecutive years out of the first 10 years for IMB-certified startups.
+  when_to_act: Complete statutory CA audit forms by 30 September 2027 and file ITR by 31 October 2027.
+  last_verified: '2026-12-12'
+  featured_rank: 5
+  worked_example: An IMB-certified DPIIT startup incorporated before 1 Apr 2030 earns ₹80,00,000 taxable profit in Year 4 and claims 100% deduction u/s 140, reducing normal corporate income tax to ₹0 (check MAT exposure if not under 115BAA).
+- id: rent-for-business-premises
+  slug: rent-for-business-premises
+  title: Rent for business premises
+  summary: Rent on premises occupied for your business may reduce taxable profit.
+  plain_english: Rent on premises occupied for your business may reduce taxable profit. Applies under Section 28(1)(c) (earlier Sec. 30 of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 28(1)(c)
+  act_1961_section: Section 30
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 50
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible rent
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The premises must be used for the business or profession. Restrict the claim to the business portion.
+  how_to_claim:
+  - Keep the lease, payment records and use allocation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: tenant-repairs-to-business-premises
+  slug: tenant-repairs-to-business-premises
+  title: Tenant repairs to business premises
+  summary: Qualifying repair costs borne by a business tenant may be deductible.
+  plain_english: Qualifying repair costs borne by a business tenant may be deductible. Applies under Section 28(1)(e) (earlier Sec. 30 of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 28(1)(e)
+  act_1961_section: Section 30
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 50
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Current repairs
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The tenancy agreement must put the obligation on the tenant. Capital work follows separate rules.
+  how_to_claim:
+  - Keep the lease clause and repair invoices.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: repairs-to-owned-business-premises
+  slug: repairs-to-owned-business-premises
+  title: Repairs to owned business premises
+  summary: An owner using premises for business can deduct qualifying current repairs.
+  plain_english: An owner using premises for business can deduct qualifying current repairs. Applies under Section 28(1)(d) (earlier Sec. 30 of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 28(1)(d)
+  act_1961_section: Section 30
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 50
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Current repairs
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Distinguish work that restores the asset from capital improvements or expansion.
+  how_to_claim:
+  - Keep itemised invoices and document the nature of the repairs.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: local-rates-and-taxes-on-business-premises
+  slug: local-rates-and-taxes-on-business-premises
+  title: Local rates and taxes on business premises
+  summary: Rates, land revenue and qualifying local taxes on business premises may be deductible.
+  plain_english: Rates, land revenue and qualifying local taxes on business premises may be deductible. Applies under Section 28(1)(b) (earlier Sec. 30 of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 28(1)(b)
+  act_1961_section: Section 30
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 50
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible charges
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The property and charges must qualify and payment-timing rules may apply.
+  how_to_claim:
+  - Keep municipal bills and proof of payment.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: insurance-on-business-premises
+  slug: insurance-on-business-premises
+  title: Insurance on business premises
+  summary: Insurance against damage to qualifying premises can reduce taxable business profit.
+  plain_english: Insurance against damage to qualifying premises can reduce taxable business profit. Applies under Section 28(1)(a) (earlier Sec. 30 of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 28(1)(a)
+  act_1961_section: Section 30
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 50
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible premium
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The risk insured and premises use must fall within the provision.
+  how_to_claim:
+  - Keep the policy schedule and premium payment.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: repairs-to-plant-machinery-and-furniture
+  slug: repairs-to-plant-machinery-and-furniture
+  title: Repairs to plant, machinery and furniture
+  summary: Maintaining machinery or furniture used in business can qualify for a current deduction.
+  plain_english: Maintaining machinery or furniture used in business can qualify for a current deduction. Applies under Section 28(1)(f) (earlier Sec. 31(i) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 28(1)(f)
+  act_1961_section: Section 31(i)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 50
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Current repairs
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Capital expenditure is excluded from current repairs and can follow depreciation rules.
+  how_to_claim:
+  - Keep equipment records and itemised repair bills.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: insurance-on-machinery-and-furniture
+  slug: insurance-on-machinery-and-furniture
+  title: Insurance on machinery and furniture
+  summary: Qualifying asset insurance can be a deductible business expense.
+  plain_english: Qualifying asset insurance can be a deductible business expense. Applies under Section 28(1)(a) (earlier Sec. 31(ii) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 28(1)(a)
+  act_1961_section: Section 31(ii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 50
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=50
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible premium
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The cover must insure qualifying business machinery, plant or furniture against damage or destruction.
+  how_to_claim:
+  - Keep the policy and identify the assets and business use.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: insurance-on-trading-stock
+  slug: insurance-on-trading-stock
+  title: Insurance on trading stock
+  summary: A premium to protect business stocks or stores from damage or destruction can be deducted.
+  plain_english: A premium to protect business stocks or stores from damage or destruction can be deducted. Applies under Section 30(a) (earlier Sec. 36(1)(i) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 30(a)
+  act_1961_section: Section 36(1)(i)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=51
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 51
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=51
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible premium
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The assets must be stocks or stores used for the business or profession.
+  how_to_claim:
+  - Retain the policy, stock schedule and receipts.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: employee-health-insurance-for-businesses
+  slug: employee-health-insurance-for-businesses
+  title: Employee health insurance for businesses
+  summary: Eligible premiums to insure employees can be a deductible business expense.
+  plain_english: Eligible premiums to insure employees can be a deductible business expense. Applies under Section 30(c) (earlier Sec. 36(1)(ib) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: employer
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  - Individual
+  topics:
+  - Business & self-employment
+  personas:
+  - Startup founder
+  act_2025_section: Section 30(c)
+  act_1961_section: Section 36(1)(ib)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=52
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 52
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=52
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible non-cash premium
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The insurance scheme must qualify and payment cannot be in cash.
+  how_to_claim:
+  - Retain the approved policy, payroll records and electronic payment evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: employer-contributions-to-approved-staff-funds
+  slug: employer-contributions-to-approved-staff-funds
+  title: Employer contributions to approved staff funds
+  summary: Qualifying employer contributions to recognised provident or approved superannuation funds are deductible.
+  plain_english: Qualifying employer contributions to recognised provident or approved superannuation funds are deductible. Applies under Section 29(1)(a) (earlier Sec. 36(1)(iv) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: employer
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 29(1)(a)
+  act_1961_section: Section 36(1)(iv)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=51
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 51
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=51
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Prescribed eligible amounts
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The fund, period, payment and prescribed recognition limits must qualify.
+  how_to_claim:
+  - Keep the current fund approval and contribution evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: employer-business-deduction-for-staff-nps
+  slug: employer-business-deduction-for-staff-nps
+  title: Employer business deduction for staff NPS
+  summary: A qualifying employer contribution can reduce the employer’s business profit.
+  plain_english: A qualifying employer contribution can reduce the employer’s business profit. Applies under Section 29(1)(b) (earlier Sec. 36(1)(iva) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: employer
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 29(1)(b)
+  act_1961_section: Section 36(1)(iva)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=51
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 51
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=51
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to 14% of eligible salary
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The Section 124 pension scheme and the statutory definition of salary apply. This is separate from the employee’s deduction.
+  how_to_claim:
+  - Use payroll and actual fund payment records for the calculation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: contributions-to-an-approved-gratuity-fund
+  slug: contributions-to-an-approved-gratuity-fund
+  title: Contributions to an approved gratuity fund
+  summary: Funding an approved gratuity trust may qualify for a business deduction.
+  plain_english: Funding an approved gratuity trust may qualify for a business deduction. Applies under Section 29(1)(c)–(d) (earlier Sec. 36(1)(v); 40A(7) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Trust / RNPO
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 29(1)(c)–(d)
+  act_1961_section: Section 36(1)(v); 40A(7)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=51
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 51
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=51
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible amount
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The fund must be created under an irrevocable trust for employees. If an eligible provision was already deducted, the payment cannot be deducted again.
+  how_to_claim:
+  - Keep fund approval, actuarial or liability records and payment evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+  - ITR-7
+- id: remit-employees-collected-fund-contributions
+  slug: remit-employees-collected-fund-contributions
+  title: Remit employees’ collected fund contributions
+  summary: Employee contributions credited to the relevant fund can qualify within the statutory timing rule.
+  plain_english: Employee contributions credited to the relevant fund can qualify within the statutory timing rule. Applies under Section 29(1)(e), as amended (earlier Sec. 36(1)(va) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 29(1)(e), as amended
+  act_1961_section: Section 36(1)(va)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=51
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 51
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=51
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 41
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=41
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible remittance
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The employer must credit the contributions to the relevant fund by the applicable income-tax return deadline under Section 263(1). Labour and social security payment deadlines apply separately.
+  how_to_claim:
+  - Reconcile payroll deductions with deposit records and the applicable tax-return due date.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: staff-performance-bonuses-and-commissions
+  slug: staff-performance-bonuses-and-commissions
+  title: Staff performance bonuses and commissions
+  summary: Qualifying employee bonuses and commissions for services can reduce business profit.
+  plain_english: Qualifying employee bonuses and commissions for services can reduce business profit. Applies under Section 32(a) (earlier Sec. 36(1)(ii) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: employer
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Startup founder
+  act_2025_section: Section 32(a)
+  act_1961_section: Section 36(1)(ii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=53
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 53
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=53
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible business payment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The bonus or commission must relate to services and not be a substitute for profits or dividends the employee would otherwise receive.
+  how_to_claim:
+  - Keep the performance terms, payroll ledger and payment evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: interest-on-business-borrowing
+  slug: interest-on-business-borrowing
+  title: Interest on business borrowing
+  summary: Interest on money borrowed for business can be deducted subject to the capitalisation rules.
+  plain_english: Interest on money borrowed for business can be deducted subject to the capitalisation rules. Applies under Section 32(b) (earlier Sec. 36(1)(iii) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 32(b)
+  act_1961_section: Section 36(1)(iii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=53
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 53
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=53
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible interest
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Interest for acquiring an asset before it is first put to use can need capitalising. Allocate mixed personal and business use.
+  how_to_claim:
+  - Keep the loan agreement, use-of-funds evidence and first-use date.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: annual-deduction-for-zero-coupon-bond-discount
+  slug: annual-deduction-for-zero-coupon-bond-discount
+  title: Annual deduction for zero-coupon bond discount
+  summary: An eligible issuer may deduct the notified bond discount over the bond term.
+  plain_english: An eligible issuer may deduct the notified bond discount over the bond term. Applies under Section 32(d) (earlier Sec. 36(1)(iiia) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 32(d)
+  act_1961_section: Section 36(1)(iiia)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=53
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 53
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=53
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 54
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=54
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Pro rata discount
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The bond and issuer must meet the statutory zero-coupon bond definition.
+  how_to_claim:
+  - Keep issue, maturity and discount schedules and calculate the annual portion.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: special-reserve-deduction-for-eligible-lenders
+  slug: special-reserve-deduction-for-eligible-lenders
+  title: Special reserve deduction for eligible lenders
+  summary: A specified finance entity can deduct eligible profit transferred to a special reserve.
+  plain_english: A specified finance entity can deduct eligible profit transferred to a special reserve. Applies under Section 32(e) (earlier Sec. 36(1)(viii) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 32(e)
+  act_1961_section: Section 36(1)(viii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=54
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 54
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=54
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Statutory share of qualifying profits
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Eligible entities, activities and maximum reserve depend on the statute. Transfers back can affect tax.
+  how_to_claim:
+  - Track reserve transfers against the qualifying income and statutory ceiling.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: credit-guarantee-fund-contributions-by-a-public-financial-institution
+  slug: credit-guarantee-fund-contributions-by-a-public-financial-institution
+  title: Credit guarantee fund contributions by a public financial institution
+  summary: Qualifying contributions by eligible institutions into a notified credit guarantee fund can be deductible.
+  plain_english: Qualifying contributions by eligible institutions into a notified credit guarantee fund can be deductible. Applies under Section 32(c), notified credit guarantee contributions (earlier Sec. 36(1)(xiv) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 32(c), notified credit guarantee contributions
+  act_1961_section: Section 36(1)(xiv)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=53
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 53
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=53
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible contribution
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The institution and fund must meet the stated government notification requirements.
+  how_to_claim:
+  - Verify approval and keep fund payment evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: business-bad-debts-written-off
+  slug: business-bad-debts-written-off
+  title: Business bad debts written off
+  summary: A qualifying receivable actually written off as irrecoverable can reduce taxable business profit.
+  plain_english: A qualifying receivable actually written off as irrecoverable can reduce taxable business profit. Applies under Section 31(2)–(4) (earlier Sec. 36(1)(vii), 36(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 31(2)–(4)
+  act_1961_section: Section 36(1)(vii), 36(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=52
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 52
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=52
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 53
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=53
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Qualifying write-off
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Usually the amount must have been included in income or arise from ordinary banking or money-lending business. A mere reserve generally does not qualify.
+  how_to_claim:
+  - Keep the ledger write-off and earlier income or loan evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: rural-advance-and-doubtful-debt-provisions-for-banks
+  slug: rural-advance-and-doubtful-debt-provisions-for-banks
+  title: Rural advance and doubtful debt provisions for banks
+  summary: Eligible banks can deduct specified doubtful debt provisions, including a rural-advance component.
+  plain_english: Eligible banks can deduct specified doubtful debt provisions, including a rural-advance component. Applies under Section 31(1), table item 1 (earlier Sec. 36(1)(viia) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: bank_or_broker
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 31(1), table item 1
+  act_1961_section: Section 36(1)(viia)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=52
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 52
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=52
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Statutory percentage limits
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The bank type, provision, income base and qualifying rural advances determine the available limit.
+  how_to_claim:
+  - Reconcile the provision with branch advances under the prescribed calculation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: doubtful-debt-provisions-for-specified-financial-institutions
+  slug: doubtful-debt-provisions-for-specified-financial-institutions
+  title: Doubtful debt provisions for specified financial institutions
+  summary: Certain public or state financial institutions and other listed lenders have a bad-debt provision deduction.
+  plain_english: Certain public or state financial institutions and other listed lenders have a bad-debt provision deduction. Applies under Section 31(1), other specified lenders (earlier Sec. 36(1)(viia) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 31(1), other specified lenders
+  act_1961_section: Section 36(1)(viia)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=52
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 52
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=52
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 53
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=53
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Statutory percentage limit
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The type of institution and its prescribed maximum, if any, come from the table.
+  how_to_claim:
+  - Document the institution classification and provision made.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: additional-depreciation-for-new-manufacturing-or-power-equipment
+  slug: additional-depreciation-for-new-manufacturing-or-power-equipment
+  title: Additional depreciation for new manufacturing or power equipment
+  summary: Eligible new plant may receive an additional deduction over ordinary depreciation.
+  plain_english: Eligible new plant may receive an additional deduction over ordinary depreciation. Applies under Section 33(8)–(9) (earlier Sec. 32(1)(iia) of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 33(8)–(9)
+  act_1961_section: Section 32(1)(iia)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=56
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 56
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=56
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 57
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=57
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to 20% of actual cost
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Eligible manufacturing or power businesses and asset-use conditions apply. A purchase used for under 180 days generally splits the claim across two years.
+  how_to_claim:
+  - Document acquisition, first use and asset qualifications.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: depreciation-on-improvements-to-a-leased-workplace
+  slug: depreciation-on-improvements-to-a-leased-workplace
+  title: Depreciation on improvements to a leased workplace
+  summary: Qualifying capital improvements to leased premises may be treated as a building owned for depreciation.
+  plain_english: Qualifying capital improvements to leased premises may be treated as a building owned for depreciation. Applies under Section 33(6) (earlier Sec. 32, Explanation 1 of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 33(6)
+  act_1961_section: Section 32, Explanation 1
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=56
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 56
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=56
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Applicable building rate
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The leased property must be used for business and the improvement or construction must meet the provision.
+  how_to_claim:
+  - Keep the occupancy agreement and capital works documentation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: shortfall-on-disposal-of-a-power-sector-depreciable-asset
+  slug: shortfall-on-disposal-of-a-power-sector-depreciable-asset
+  title: Shortfall on disposal of a power-sector depreciable asset
+  summary: Eligible power assets using the specified depreciation method can produce a deduction when scrapped or sold below written-down value.
+  plain_english: Eligible power assets using the specified depreciation method can produce a deduction when scrapped or sold below written-down value. Applies under Section 33(10) (earlier Sec. 32(1)(iii) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 33(10)
+  act_1961_section: Section 32(1)(iii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=57
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 57
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=57
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible written-down shortfall
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The result must be below written-down value after including scrap and the deficiency written off. First-use-year exclusions apply.
+  how_to_claim:
+  - Keep the disposal, scrap valuation and write-off entries.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: carry-forward-unabsorbed-depreciation
+  slug: carry-forward-unabsorbed-depreciation
+  title: Carry forward unabsorbed depreciation
+  summary: Depreciation which cannot be fully used may carry forward under its own rules.
+  plain_english: Depreciation which cannot be fully used may carry forward under its own rules. Applies under Section 33(11) (earlier Sec. 32(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 33(11)
+  act_1961_section: Section 32(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=57
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 57
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=57
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 58
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=58
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Subject to set-off rules
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Apply the depreciation carry-forward rules and any reorganisation restrictions. The new regime excludes brought-forward amounts attributable to deductions Section 202 disallows.
+  how_to_claim:
+  - Reconcile the current allowance and prior balances in the return schedules.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: depreciation-on-qualifying-intellectual-property
+  slug: depreciation-on-qualifying-intellectual-property
+  title: Depreciation on qualifying intellectual property
+  summary: Acquired qualifying intangibles can be depreciated for business.
+  plain_english: Acquired qualifying intangibles can be depreciated for business. Applies under Section 33(1)(b) (earlier Sec. 32(1)(ii) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 33(1)(b)
+  act_1961_section: Section 32(1)(ii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=55
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 55
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=55
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Applicable block rate
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The right must be within the listed business or commercial rights. Goodwill does not qualify.
+  how_to_claim:
+  - Retain acquisition and ownership documentation and identify the asset block.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: depreciation-method-for-power-generation-assets
+  slug: depreciation-method-for-power-generation-assets
+  title: Depreciation method for power generation assets
+  summary: An eligible undertaking may use prescribed actual-cost rates or make the permitted block-rate election.
+  plain_english: An eligible undertaking may use prescribed actual-cost rates or make the permitted block-rate election. Applies under Section 33(2); Rule 25(3)–(6) (earlier Sec. 32(1)(i) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 33(2); Rule 25(3)–(6)
+  act_1961_section: Section 32(1)(i)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=55
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 55
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=55
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 20
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=20
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Actual-cost rates or valid block option
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The undertaking and asset must qualify. The alternative option has a first-year deadline and continuing effect.
+  how_to_claim:
+  - Verify the asset schedule and make any election by the original filing due date.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: recover-a-disallowed-expense-after-paying-tds
+  slug: recover-a-disallowed-expense-after-paying-tds
+  title: Recover a disallowed expense after paying TDS
+  summary: The resident-payment TDS disallowance may be recovered in the later payment year.
+  plain_english: The resident-payment TDS disallowance may be recovered in the later payment year. Applies under Section 35(b) (earlier Sec. 40(a)(ia) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: bank_or_broker
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 35(b)
+  act_1961_section: Section 40(a)(ia)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=59
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 59
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=59
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Previously disallowed 30%
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Tax must be deducted and paid under the conditions set by Section 35. This does not erase separate interest or compliance liabilities.
+  how_to_claim:
+  - Match the disallowance working to the TDS deposit and later deduction year.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: interest-paid-to-partners-by-a-firm
+  slug: interest-paid-to-partners-by-a-firm
+  title: Interest paid to partners by a firm
+  summary: A deed-authorised interest payment to partners can reduce eligible partnership profit.
+  plain_english: A deed-authorised interest payment to partners can reduce eligible partnership profit. Applies under Section 35(e)(iv) (earlier Sec. 40(b) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - LLP
+  - MSME / Udyam
+  - Partnership Firm
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 35(e)(iv)
+  act_1961_section: Section 40(b)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=60
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 60
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=60
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to 12% simple interest
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Interest above the statutory rate and periods before deed authorisation are disallowed. Representative-capacity rules may affect attribution.
+  how_to_claim:
+  - Keep the deed and individual partner loan or capital account.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+- id: cash-business-payments-in-prescribed-exceptional-cases
+  slug: cash-business-payments-in-prescribed-exceptional-cases
+  title: Cash business payments in prescribed exceptional cases
+  summary: A business expense can escape cash-payment disallowance where a prescribed exception genuinely applies.
+  plain_english: A business expense can escape cash-payment disallowance where a prescribed exception genuinely applies. Applies under Section 36; Rule 26 (earlier Sec. 40A(3), Rule 6DD of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 36; Rule 26
+  act_1961_section: Section 40A(3), Rule 6DD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=62
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 62
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=62
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 21
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=21
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 22
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=22
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible case-specific exception
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The general disallowance applies above ₹10,000 paid to a person in a day, or ₹35,000 for payments for plying, hiring or leasing goods carriages. The specific Rule 26 exceptions depend on the payee, payment or circumstances.
+  how_to_claim:
+  - Document the qualifying exception and evidence of the underlying expense.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: claim-specified-unpaid-charges-after-actual-payment
+  slug: claim-specified-unpaid-charges-after-actual-payment
+  title: Claim specified unpaid charges after actual payment
+  summary: Taxes, duties and other listed business liabilities may be deductible once actually paid.
+  plain_english: Taxes, duties and other listed business liabilities may be deductible once actually paid. Applies under Section 37(1)–(2) (earlier Sec. 43B of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 37(1)–(2)
+  act_1961_section: Section 43B
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=63
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 63
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=63
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible amounts when paid
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Some categories allow a payment up to the return due date. The MSME payment rule differs.
+  how_to_claim:
+  - Match the charge, payment date and prior disallowance.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: amortise-eligible-business-start-up-expenses
+  slug: amortise-eligible-business-start-up-expenses
+  title: Amortise eligible business start-up expenses
+  summary: Specified preliminary expenditure may be deducted in instalments instead of being permanently disallowed.
+  plain_english: Specified preliminary expenditure may be deducted in instalments instead of being permanently disallowed. Applies under Section 44 (earlier Sec. 35D of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - DPIIT Startup
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  - Startup founder
+  act_2025_section: Section 44
+  act_1961_section: Section 35D
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=72
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 72
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=72
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 73
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=73
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Five yearly instalments
+  deadline_code: jun_15
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The taxpayer and project must qualify, with caps tied to prescribed cost measures.
+  how_to_claim:
+  - Document qualifying outlays and build the instalment schedule.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: capital-expenditure-on-business-scientific-research
+  slug: capital-expenditure-on-business-scientific-research
+  title: Capital expenditure on business scientific research
+  summary: Qualifying business research assets can receive a specific deduction instead of ordinary depreciation.
+  plain_english: Qualifying business research assets can receive a specific deduction instead of ordinary depreciation. Applies under Section 45, capital research provisions (earlier Sec. 35(1)(iv) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 45, capital research provisions
+  act_1961_section: Section 35(1)(iv)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=74
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 74
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=74
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 75
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=75
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible capital cost excluding land
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Land is excluded and asset disposal and double-claim rules apply.
+  how_to_claim:
+  - Track eligible capital expenditure, use and disposal separately.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: business-payments-to-approved-research-institutions
+  slug: business-payments-to-approved-research-institutions
+  title: Business payments to approved research institutions
+  summary: Qualifying payments to approved scientific or social research bodies may reduce business income.
+  plain_english: Qualifying payments to approved scientific or social research bodies may reduce business income. Applies under Section 45(3)(a)–(c) (earlier Sec. 35(1)(ii), (iia), (iii) of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - Individual
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  - Donor
+  act_2025_section: Section 45(3)(a)–(c)
+  act_1961_section: Section 35(1)(ii), (iia), (iii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=74
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 74
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=74
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible approved payment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Approval, qualifying use and reporting conditions apply. The same payment should not be used for another deduction.
+  how_to_claim:
+  - Check approval and retain confirmation of the payment and its purpose.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: capital-costs-of-a-qualifying-specified-business
+  slug: capital-costs-of-a-qualifying-specified-business
+  title: Capital costs of a qualifying specified business
+  summary: Qualifying projects can deduct specified capital expenditure under the special-business provision.
+  plain_english: Qualifying projects can deduct specified capital expenditure under the special-business provision. Applies under Section 46 (earlier Sec. 35AD of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 46
+  act_1961_section: Section 35AD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=76
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 76
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=76
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible capital cost
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Business type, commencement date, excluded assets and use conditions apply. Some regimes restrict this deduction.
+  how_to_claim:
+  - Check the business against the statutory table and record eligible asset costs and use.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: capital-deduction-for-qualifying-hotels-and-hospitals
+  slug: capital-deduction-for-qualifying-hotels-and-hospitals
+  title: Capital deduction for qualifying hotels and hospitals
+  summary: A qualifying hotel or hospital business can be within the special capital expenditure deduction.
+  plain_english: A qualifying hotel or hospital business can be within the special capital expenditure deduction. Applies under Section 46, business rows 2–3 (earlier Sec. 35AD of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 46, business rows 2–3
+  act_1961_section: Section 35AD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=77
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 77
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=77
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible project capital cost
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The notified hotel classification or hospital capacity and start-date requirements apply. Land and other excluded assets do not qualify.
+  how_to_claim:
+  - Keep the project start, classification or capacity evidence and capital accounts.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: capital-deduction-for-cold-chain-and-agricultural-warehouses
+  slug: capital-deduction-for-cold-chain-and-agricultural-warehouses
+  title: Capital deduction for cold chain and agricultural warehouses
+  summary: Some qualifying new cold-chain and agricultural warehousing projects can deduct eligible capital outlays.
+  plain_english: Some qualifying new cold-chain and agricultural warehousing projects can deduct eligible capital outlays. Applies under Section 46, cold chain and agricultural warehousing (earlier Sec. 35AD of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 46, cold chain and agricultural warehousing
+  act_1961_section: Section 35AD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=77
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 77
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=77
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 78
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=78
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible project capital cost
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The activity and commencement date must match the statutory specified business.
+  how_to_claim:
+  - Preserve commissioning and project expenditure records.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: capital-costs-for-eligible-inland-depots-beekeeping-or-sugar-storage
+  slug: capital-costs-for-eligible-inland-depots-beekeeping-or-sugar-storage
+  title: Capital costs for eligible inland depots, beekeeping or sugar storage
+  summary: The specified business list covers eligible depots, honey or beeswax production and qualifying sugar warehousing.
+  plain_english: The specified business list covers eligible depots, honey or beeswax production and qualifying sugar warehousing. Applies under Section 46, specified business rows 7–9 (earlier Sec. 35AD of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 46, specified business rows 7–9
+  act_1961_section: Section 35AD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=78
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 78
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=78
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible project capital cost
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Each business has its own eligible commencement and statutory conditions.
+  how_to_claim:
+  - Identify the relevant row and document the activity and qualifying asset use.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: approved-agricultural-extension-or-skill-development-spending
+  slug: approved-agricultural-extension-or-skill-development-spending
+  title: Approved agricultural extension or skill development spending
+  summary: Approved project expense can be deductible under the specific business rule.
+  plain_english: Approved project expense can be deductible under the specific business rule. Applies under Section 47 (earlier Sec. 35CCC, 35CCD of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 47
+  act_1961_section: Section 35CCC, 35CCD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=80
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 80
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=80
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible project expense
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - An eligible taxpayer can deduct qualifying agricultural extension expenditure in the old regime. The separate notified skill development provision is for Indian companies. Check the relevant company tax election and exclude land and building costs.
+  how_to_claim:
+  - Keep approval, project reports and the qualifying expenditure ledger.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: tea-coffee-and-rubber-development-accounts
+  slug: tea-coffee-and-rubber-development-accounts
+  title: Tea, coffee and rubber development accounts
+  summary: Eligible growers and manufacturers may deduct deposits made under the approved development arrangement.
+  plain_english: Eligible growers and manufacturers may deduct deposits made under the approved development arrangement. Applies under Section 48 (earlier Sec. 33AB of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: ca
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  - Agriculture
+  act_2025_section: Section 48
+  act_1961_section: Section 33AB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=80
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 80
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=80
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Statutory deposit or profit limit
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Eligible commodity, deposit timing and utilisation conditions apply. Withdrawals can trigger taxation if misused.
+  how_to_claim:
+  - Use the approved account and keep audited activity and deposit records.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-3
+- id: site-restoration-deposits-for-qualifying-petroleum-operators
+  slug: site-restoration-deposits-for-qualifying-petroleum-operators
+  title: Site restoration deposits for qualifying petroleum operators
+  summary: Eligible oil or gas operators may deduct qualifying deposits for future site restoration.
+  plain_english: Eligible oil or gas operators may deduct qualifying deposits for future site restoration. Applies under Section 49 (earlier Sec. 33ABA of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 49
+  act_1961_section: Section 33ABA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=81
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 81
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=81
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Statutory deposit or profit limit
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The prescribed agreement, account, deadline and use conditions apply.
+  how_to_claim:
+  - Reconcile qualifying profits with the actual deposit and restoration obligation.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-3
+- id: trade-or-professional-association-costs
+  slug: trade-or-professional-association-costs
+  title: Trade or professional association costs
+  summary: A qualifying association can deduct the shortfall when member receipts are below the cost of protecting or advancing members’ common interests.
+  plain_english: A qualifying association can deduct the shortfall when member receipts are below the cost of protecting or advancing members’ common interests. Applies under Section 50 (earlier Sec. 44A of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 50
+  act_1961_section: Section 44A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=81
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 81
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=81
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Qualifying shortfall in member receipts
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Exclude remuneration for specific services from member receipts. The deduction applies first against business income, then against other income. The association must meet the non-distribution condition and be outside Schedule III item 24.
+  how_to_claim:
+  - Separate subscriptions, service fees and expenses incurred solely for the members’ common interests.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: prospecting-and-mineral-development-expenses
+  slug: prospecting-and-mineral-development-expenses
+  title: Prospecting and mineral development expenses
+  summary: Eligible mineral prospecting or development costs may be spread over statutory years.
+  plain_english: Eligible mineral prospecting or development costs may be spread over statutory years. Applies under Section 51 (earlier Sec. 35E of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 51
+  act_1961_section: Section 35E
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=81
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 81
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=81
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Prescribed instalments
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Taxpayer, mineral and qualifying operation conditions apply, and certain assets are excluded.
+  how_to_claim:
+  - Maintain a mineral project ledger and relevant commencement dates.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: amortise-qualifying-voluntary-retirement-payments
+  slug: amortise-qualifying-voluntary-retirement-payments
+  title: Amortise qualifying voluntary retirement payments
+  summary: An employer can spread qualifying voluntary retirement payments over five tax years.
+  plain_english: An employer can spread qualifying voluntary retirement payments over five tax years. Applies under Section 52(1), table item 1 (earlier Sec. 35DDA of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 52(1), table item 1
+  act_1961_section: Section 35DDA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=83
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 83
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=83
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Five tax years
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - It must actually pay compensation in connection with an eligible voluntary retirement scheme.
+  how_to_claim:
+  - Keep the scheme, employee settlement and annual amortisation schedule.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: amortise-qualifying-business-reorganisation-expenses
+  slug: amortise-qualifying-business-reorganisation-expenses
+  title: Amortise qualifying business reorganisation expenses
+  summary: An Indian company can spread qualifying amalgamation or demerger expenses over five years.
+  plain_english: An Indian company can spread qualifying amalgamation or demerger expenses over five years. Applies under Section 52(1), table item 2 (earlier Sec. 35DD of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 52(1), table item 2
+  act_1961_section: Section 35DD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=83
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 83
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=83
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Five tax years
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The company, transaction and cost must meet the business reorganisation conditions.
+  how_to_claim:
+  - Link legal and professional invoices to the qualifying transaction.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: amortise-telecom-spectrum-fees
+  slug: amortise-telecom-spectrum-fees
+  title: Amortise telecom spectrum fees
+  summary: Qualifying capital expenditure for spectrum rights can be deducted in instalments.
+  plain_english: Qualifying capital expenditure for spectrum rights can be deducted in instalments. Applies under Section 52(1), table item 3 (earlier Sec. 35ABA of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 52(1), table item 3
+  act_1961_section: Section 35ABA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=83
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 83
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=83
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Over the statutory term
+  deadline_code: jun_15
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The statutory start year, payment rule and period of the right govern the schedule.
+  how_to_claim:
+  - Keep the spectrum award and fee schedule.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: amortise-telecom-licence-fees
+  slug: amortise-telecom-licence-fees
+  title: Amortise telecom licence fees
+  summary: Eligible capital licence costs for operating telecom services are spread under the statutory formula.
+  plain_english: Eligible capital licence costs for operating telecom services are spread under the statutory formula. Applies under Section 52(1), table item 4 (earlier Sec. 35ABB of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 52(1), table item 4
+  act_1961_section: Section 35ABB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=84
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 84
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=84
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Over the licence term
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Commencement, actual payment and the licence period govern the start and duration.
+  how_to_claim:
+  - Keep the licence and reconcile fees to the annual deduction.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: stamp-duty-tolerance-for-real-estate-held-as-inventory
+  slug: stamp-duty-tolerance-for-real-estate-held-as-inventory
+  title: Stamp duty tolerance for real estate held as inventory
+  summary: A property business may retain its actual sale consideration when stamp value is within the statutory tolerance.
+  plain_english: A property business may retain its actual sale consideration when stamp value is within the statutory tolerance. Applies under Section 53(2) (earlier Sec. 43CA of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 53(2)
+  act_1961_section: Section 43CA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=86
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 86
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=86
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to 110% of sale price
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The asset must be land or building held as stock, not a capital asset.
+  how_to_claim:
+  - Compare the sale price and stamp value and retain the sale and inventory records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: eligible-partner-payments-under-presumptive-goods-carriage-tax
+  slug: eligible-partner-payments-under-presumptive-goods-carriage-tax
+  title: Eligible partner payments under presumptive goods carriage tax
+  summary: A firm using eligible goods-carriage presumptive taxation can deduct qualifying partner remuneration and interest.
+  plain_english: A firm using eligible goods-carriage presumptive taxation can deduct qualifying partner remuneration and interest. Applies under Section 58, presumptive partnership adjustment (earlier Sec. 44AE(3) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - LLP
+  - MSME / Udyam
+  - Partnership Firm
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 58, presumptive partnership adjustment
+  act_1961_section: Section 44AE(3)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=90
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 90
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=90
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 91
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=91
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Deed and statutory limits
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The specific goods-carriage adjustment and Section 35(e) limits apply. Other presumptive schemes do not use this adjustment.
+  how_to_claim:
+  - Reconcile eligible working partner and interest payments to the deed.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-4
+  - ITR-5
+- id: higher-audit-threshold-for-low-cash-businesses
+  slug: higher-audit-threshold-for-low-cash-businesses
+  title: Higher audit threshold for low-cash businesses
+  summary: A business meeting both specified low-cash tests may use the higher turnover threshold for the ordinary audit requirement.
+  plain_english: A business meeting both specified low-cash tests may use the higher turnover threshold for the ordinary audit requirement. Applies under Section 63(1), turnover and payment tests (earlier Sec. 44AB of 1961 Act).
+  status: active
+  regime: either
+  kind: filing
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 63(1), turnover and payment tests
+  act_1961_section: Section 44AB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=97
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 97
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=97
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to ₹10 crore turnover test
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Both cash receipts and cash payments must fit their limits. Other audit triggers can still apply.
+  how_to_claim:
+  - Reconcile all receipts and payments, including modes the law treats as cash.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: carry-forward-ordinary-business-losses
+  slug: carry-forward-ordinary-business-losses
+  title: Carry forward ordinary business losses
+  summary: Unused eligible business losses may offset business income in subsequent years.
+  plain_english: Unused eligible business losses may offset business income in subsequent years. Applies under Section 112 (earlier Sec. 72 of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 112
+  act_1961_section: Section 72
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=148
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 148
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=148
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to eight tax years
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Ordinary business loss is distinct from depreciation, speculation and specified-business loss. A timely return is generally needed.
+  how_to_claim:
+  - File by the original due date and keep the loss schedules and later utilisation history.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: carry-forward-speculation-losses
+  slug: carry-forward-speculation-losses
+  title: Carry forward speculation losses
+  summary: Eligible speculation losses may offset speculation profits in the permitted window.
+  plain_english: Eligible speculation losses may offset speculation profits in the permitted window. Applies under Section 113 (earlier Sec. 73 of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 113
+  act_1961_section: Section 73
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=149
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 149
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=149
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to four tax years
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Only qualifying speculation profit can absorb the carry-forward, and timely filing conditions apply.
+  how_to_claim:
+  - Keep trade classifications and separate speculative loss schedules.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: carry-forward-specified-business-losses
+  slug: carry-forward-specified-business-losses
+  title: Carry forward specified-business losses
+  summary: Unused qualifying specified-business losses can be set off against eligible specified-business income.
+  plain_english: Unused qualifying specified-business losses can be set off against eligible specified-business income. Applies under Section 114 (earlier Sec. 73A of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 114
+  act_1961_section: Section 73A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=149
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 149
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=149
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 228
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=228
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible balance against specified profits
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Only specified-business profits can absorb the loss. File the loss return on time. Section 202 excludes carried-forward losses attributable to Section 46 deductions in the new regime.
+  how_to_claim:
+  - Maintain a separate loss record by the qualifying business activity.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: legacy-profit-deduction-for-a-special-economic-zone-developer
+  slug: legacy-profit-deduction-for-a-special-economic-zone-developer
+  title: Legacy profit deduction for a Special Economic Zone developer
+  summary: A qualifying SEZ developer may continue the legacy profit deduction for its remaining eligible years.
+  plain_english: A qualifying SEZ developer may continue the legacy profit deduction for its remaining eligible years. Applies under Section 139 (earlier Sec. 80-IAB of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 139
+  act_1961_section: Section 80-IAB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=172
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 172
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=172
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Remaining eligible period
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The zone, developer and original claim must meet the predecessor’s conditions, with unused statutory years remaining.
+  how_to_claim:
+  - Keep the SEZ notification, original election and separate profit computation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: legacy-infrastructure-profit-deduction
+  slug: legacy-infrastructure-profit-deduction
+  title: Legacy infrastructure profit deduction
+  summary: A qualifying infrastructure project can retain a legacy deduction for remaining eligible tax years.
+  plain_english: A qualifying infrastructure project can retain a legacy deduction for remaining eligible tax years. Applies under Section 138 (earlier Sec. 80-IA of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 138
+  act_1961_section: Section 80-IA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=171
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 171
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=171
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 172
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=172
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Remaining eligible period
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The predecessor provision, original eligibility window and remaining term matter.
+  how_to_claim:
+  - Trace project approval, tax history and the original election period.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: affordable-housing-project-profit-deduction
+  slug: affordable-housing-project-profit-deduction
+  title: Affordable housing project profit deduction
+  summary: Developers of qualifying projects may claim a legacy deduction on eligible profits.
+  plain_english: Developers of qualifying projects may claim a legacy deduction on eligible profits. Applies under Section 142 (earlier Sec. 80-IBA of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 142
+  act_1961_section: Section 80-IBA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=175
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 175
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=175
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible approved project profit
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Approval window, unit size, project completion and other statutory conditions control.
+  how_to_claim:
+  - Obtain project approvals and keep project-level profit calculations and completion evidence.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-3
+- id: legacy-profits-of-qualifying-industrial-undertakings
+  slug: legacy-profits-of-qualifying-industrial-undertakings
+  title: Legacy profits of qualifying industrial undertakings
+  summary: An eligible industrial business may continue a deduction preserved from the 1961 Act.
+  plain_english: An eligible industrial business may continue a deduction preserved from the 1961 Act. Applies under Section 141 (earlier Sec. 80-IB of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 141
+  act_1961_section: Section 80-IB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=175
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 175
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=175
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Remaining statutory incentive
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - It must still qualify under former Section 80-IB for this year. The original industry and dates control eligibility.
+  how_to_claim:
+  - Review the original assessment and remaining qualifying period.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: eligible-business-profits-in-the-north-east
+  slug: eligible-business-profits-in-the-north-east
+  title: Eligible business profits in the North East
+  summary: Qualifying undertakings in specified North Eastern states may have a legacy deduction.
+  plain_english: Qualifying undertakings in specified North Eastern states may have a legacy deduction. Applies under Section 143 (earlier Sec. 80-IE of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 143
+  act_1961_section: Section 80-IE
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=176
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 176
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=176
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Remaining statutory period
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The original business start window, eligible activities and ten-year term determine eligibility.
+  how_to_claim:
+  - Verify the undertaking’s original qualifications and remaining years.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: export-profit-deduction-for-a-legacy-sez-unit
+  slug: export-profit-deduction-for-a-legacy-sez-unit
+  title: Export profit deduction for a legacy SEZ unit
+  summary: The Act preserves eligible legacy SEZ unit deductions for the remaining claim years.
+  plain_english: The Act preserves eligible legacy SEZ unit deductions for the remaining claim years. Applies under Sections 144, 202(2)(a)(xii) (earlier Sec. 10AA of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Sections 144, 202(2)(a)(xii)
+  act_1961_section: Section 10AA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=158
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 158
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=158
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 177
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=177
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Remaining eligible export profits
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The unit must still qualify under former Section 10AA. The Finance Act removed the separate Section 144 reference in Section 202, but the broader exclusion for Chapter VIII continues to apply in the new individual regime.
+  how_to_claim:
+  - Verify the unit’s original claim history and isolate eligible export profit.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-3
+- id: domestic-intercorporate-dividends-redistributed-to-shareholders
+  slug: domestic-intercorporate-dividends-redistributed-to-shareholders
+  title: Domestic intercorporate dividends redistributed to shareholders
+  summary: A domestic company can deduct eligible dividend income up to qualifying onward distributions.
+  plain_english: A domestic company can deduct eligible dividend income up to qualifying onward distributions. Applies under Section 148 (earlier Sec. 80M of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 148
+  act_1961_section: Section 80M
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=179
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 179
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=179
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 180
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=180
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible redistribution
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The deduction cannot exceed eligible dividends received or the amount distributed at least one month before the Section 263(1) filing deadline.
+  how_to_claim:
+  - Link each dividend receipt to the eligible declared and paid dividend.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: co-operative-society-deductions-on-member-businesses
+  slug: co-operative-society-deductions-on-member-businesses
+  title: Co-operative society deductions on member businesses
+  summary: Co-operative societies have deductions for listed member-focused activities.
+  plain_english: Co-operative societies have deductions for listed member-focused activities. Applies under Section 149, as amended (earlier Sec. 80P of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Trust / RNPO
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 149, as amended
+  act_1961_section: Section 80P
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=180
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 180
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=180
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 44
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=44
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible activity profits
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The activity, member status and tax regime affect eligibility. Review the amendments for the current year.
+  how_to_claim:
+  - Keep activity-wise accounts and member transaction records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-5
+- id: interest-and-dividends-from-investments-in-another-co-operative
+  slug: interest-and-dividends-from-investments-in-another-co-operative
+  title: Interest and dividends from investments in another co-operative
+  summary: A qualifying co-operative society may deduct certain inter-co-operative investment receipts.
+  plain_english: A qualifying co-operative society may deduct certain inter-co-operative investment receipts. Applies under Section 149, co-operative investments (earlier Sec. 80P(2)(d) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Trust / RNPO
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 149, co-operative investments
+  act_1961_section: Section 80P(2)(d)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=181
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 181
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=181
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 44
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=44
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible receipt
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Verify the investment entity and current provisions, including how onward distributions or the chosen regime affect a claim.
+  how_to_claim:
+  - Keep the investee’s registration and dividend or interest statement.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-5
+- id: dividend-deduction-for-specified-federal-co-operative-societies
+  slug: dividend-deduction-for-specified-federal-co-operative-societies
+  title: Dividend deduction for specified federal co-operative societies
+  summary: The substituted deduction concerns qualifying dividends received and distributed by a notified federal co-operative society.
+  plain_english: The substituted deduction concerns qualifying dividends received and distributed by a notified federal co-operative society. Applies under Section 150, as substituted.
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Trust / RNPO
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 150, as substituted
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=45
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 45
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=45
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible onward dividend
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The notified federal co-operative must have recorded the qualifying investment by 31 January 2026 and distributed the relevant dividends to members at least one month before its return deadline. The deduction ends for tax years starting on or after 1 April 2029.
+  how_to_claim:
+  - Verify the notification and keep a dividend receipt and distribution schedule.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-5
+- id: concessional-corporate-tax-for-legacy-new-manufacturers
+  slug: concessional-corporate-tax-for-legacy-new-manufacturers
+  title: Concessional corporate tax for legacy new manufacturers
+  summary: A domestic manufacturer already satisfying the statutory start and production windows can use the concessional rate.
+  plain_english: A domestic manufacturer already satisfying the statutory start and production windows can use the concessional rate. Applies under Section 201 (earlier Sec. 115BAB of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: tax_rate
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 201
+  act_1961_section: Section 115BAB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=225
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 225
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=225
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 46
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=46
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 15% base rate
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Eligibility includes incorporation and commencement dates, business restrictions, used-asset limits and election.
+  how_to_claim:
+  - Review the statutory dates and maintain manufacture and asset evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: optional-corporate-rate-for-eligible-manufacturing-companies
+  slug: optional-corporate-rate-for-eligible-manufacturing-companies
+  title: Optional corporate rate for eligible manufacturing companies
+  summary: Eligible domestic manufacturing companies can use the Section 201 regime if the conditions and election are met.
+  plain_english: Eligible domestic manufacturing companies can use the Section 201 regime if the conditions and election are met. Applies under Section 199 (earlier Sec. 115BA of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: tax_rate
+  done_by: you
+  entity_types:
+  - Domestic Company
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 199
+  act_1961_section: Section 115BA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=224
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 224
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=224
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 25% base rate
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - It is separate from Sections 200 and 201 and disallows listed preferences.
+  how_to_claim:
+  - Verify the manufacture and formation conditions before electing.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-6
+- id: concessional-tax-for-resident-co-operative-societies
+  slug: concessional-tax-for-resident-co-operative-societies
+  title: Concessional tax for resident co-operative societies
+  summary: A resident co-operative society may elect a lower base rate under specified conditions.
+  plain_english: A resident co-operative society may elect a lower base rate under specified conditions. Applies under Section 203 (earlier Sec. 115BAD of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: tax_rate
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Trust / RNPO
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 203
+  act_1961_section: Section 115BAD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=228
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 228
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=228
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 46
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=46
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 22% base rate
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The election affects deductions, depreciation and loss treatment. Surcharge and cess apply separately.
+  how_to_claim:
+  - Compare the value of forgone deductions and file the prescribed option.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-5
+- id: concessional-tax-for-eligible-new-manufacturing-co-operatives
+  slug: concessional-tax-for-eligible-new-manufacturing-co-operatives
+  title: Concessional tax for eligible new manufacturing co-operatives
+  summary: An eligible manufacturing co-operative can apply the specified concessional base rate.
+  plain_english: An eligible manufacturing co-operative can apply the specified concessional base rate. Applies under Section 204 (earlier Sec. 115BAE of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: tax_rate
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Trust / RNPO
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  act_2025_section: Section 204
+  act_1961_section: Section 115BAE
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=229
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 229
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=229
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 46
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=46
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 15% base rate
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Registration and commencement windows, business type and compliance with statutory conditions apply.
+  how_to_claim:
+  - Retain incorporation, plant, manufacture and election records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-5

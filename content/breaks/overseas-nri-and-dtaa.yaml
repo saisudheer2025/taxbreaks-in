@@ -1,0 +1,1280 @@
+- id: non-resident-income-outside-indias-tax-scope
+  slug: non-resident-income-outside-indias-tax-scope
+  title: Non-resident income outside India’s tax scope
+  summary: A non-resident’s total income is generally limited to receipts and accruals
+    within the statutory Indian scope.
+  plain_english: A non-resident’s total income is generally limited to receipts and
+    accruals within the statutory Indian scope. Applies under Section 5(2) (earlier
+    Sec. 5(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 5(2)
+  act_1961_section: Section 5(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=25
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 25
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=25
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible foreign income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  calculator_anchor: /compare#residency-sec6
+  who_qualifies:
+  - Residence, deemed Indian source, first receipt and business connection all matter.
+    Remittance alone is a different question from first receipt.
+  how_to_claim:
+  - Establish tax residency and source for each income stream.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: foreign-income-exclusion-for-residents-not-ordinarily-resident
+  slug: foreign-income-exclusion-for-residents-not-ordinarily-resident
+  title: Foreign income exclusion for residents not ordinarily resident
+  summary: RNOR status can exclude qualifying foreign accruals from Indian income.
+  plain_english: RNOR status can exclude qualifying foreign accruals from Indian income.
+    Applies under Section 5(1), RNOR proviso (earlier Sec. 5(1) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 5(1), RNOR proviso
+  act_1961_section: Section 5(1)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=25
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 25
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=25
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible foreign income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  calculator_anchor: /compare#residency-sec6
+  who_qualifies:
+  - Foreign business controlled in India or a profession set up in India can change
+    the result, as can Indian receipt.
+  how_to_claim:
+  - Retain travel history and income source and control documentation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: residence-rules-for-an-indian-citizen-leaving-for-employment
+  slug: residence-rules-for-an-indian-citizen-leaving-for-employment
+  title: Residence rules for an Indian citizen leaving for employment
+  summary: A qualifying citizen leaving India for overseas employment can use the
+    specific residence day-count rules.
+  plain_english: A qualifying citizen leaving India for overseas employment can use
+    the specific residence day-count rules. Applies under Section 6 (earlier Sec.
+    6(1) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 6
+  act_1961_section: Section 6(1)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=25
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 25
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=25
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 26
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=26
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Special stay test
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - For a qualifying Indian citizen departing for overseas employment, the 182-day
+    test applies in place of the usual alternative 60-day test. Deemed residence can
+    still apply if the citizen is not liable to tax abroad on residence-type grounds
+    and non-foreign income exceeds ₹15 lakh.
+  how_to_claim:
+  - Keep passport, travel records and the overseas employment contract.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: exclude-qualifying-voyage-days-for-indian-ship-crew
+  slug: exclude-qualifying-voyage-days-for-indian-ship-crew
+  title: Exclude qualifying voyage days for Indian ship crew
+  summary: Eligible crew can apply the statutory method when computing days in India
+    for residence.
+  plain_english: Eligible crew can apply the statutory method when computing days
+    in India for residence. Applies under Section 6(6); Rule 8 (earlier Sec. 6, Rule
+    126 of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 6(6); Rule 8
+  act_1961_section: Section 6, Rule 126
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=25
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 25
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=25
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 3
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=3
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 4
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=4
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Prescribed voyage day count
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - An Indian citizen on a qualifying international voyage excludes the period from
+    signing on to signing off as recorded in the Continuous Discharge Certificate.
+    The voyage must begin in India and end abroad, or begin abroad and end in India.
+  how_to_claim:
+  - Reconcile the continuous discharge certificate and immigration records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: residence-day-count-rules-for-visiting-nris
+  slug: residence-day-count-rules-for-visiting-nris
+  title: Residence day-count rules for visiting NRIs
+  summary: A qualifying visitor can apply special residence thresholds.
+  plain_english: A qualifying visitor can apply special residence thresholds. Applies
+    under Section 6, visiting citizen or person of Indian origin (earlier Sec. 6(1)
+    of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 6, visiting citizen or person of Indian origin
+  act_1961_section: Section 6(1)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=25
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 25
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=25
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 26
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=26
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Income-sensitive stay test
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The general threshold for a qualifying visitor is 182 days. If non-foreign income
+    exceeds ₹15 lakh, the alternative test is at least 120 days this year and 365
+    days in the preceding four years. A qualifying visitor counted as resident with
+    120 to 181 days in India is RNOR.
+  how_to_claim:
+  - Keep a presence-day ledger and calculate the relevant non-foreign income.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: interest-on-eligible-foreign-currency-deposits
+  slug: interest-on-eligible-foreign-currency-deposits
+  title: Interest on eligible foreign-currency deposits
+  summary: Interest on specified foreign-currency deposits can be exempt for eligible
+    non-residents or RNORs.
+  plain_english: Interest on specified foreign-currency deposits can be exempt for
+    eligible non-residents or RNORs. Applies under Schedule IV, item 8 (earlier Sec.
+    10(15)(iv)(fa) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Schedule IV, item 8
+  act_1961_section: Section 10(15)(iv)(fa)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=518
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 518
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=518
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible notified interest
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The exact bank, deposit and residential status must match the statutory conditions.
+  how_to_claim:
+  - Check the deposit certificate against the official criteria.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: remuneration-of-qualifying-foreign-diplomatic-personnel
+  slug: remuneration-of-qualifying-foreign-diplomatic-personnel
+  title: Remuneration of qualifying foreign diplomatic personnel
+  summary: Some foreign mission officials and staff can exclude remuneration received
+    in their official capacity.
+  plain_english: Some foreign mission officials and staff can exclude remuneration
+    received in their official capacity. Applies under Schedule IV, item 2 (earlier
+    Sec. 10(6)(ii) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Schedule IV, item 2
+  act_1961_section: Section 10(6)(ii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=516
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 516
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=516
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible remuneration
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Nationality, role, reciprocity and other Indian employment conditions apply.
+  how_to_claim:
+  - Retain official accreditation and employment and reciprocity evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: salary-of-a-qualifying-short-visit-foreign-employee
+  slug: salary-of-a-qualifying-short-visit-foreign-employee
+  title: Salary of a qualifying short-visit foreign employee
+  summary: Salary of a qualifying foreign enterprise employee in India for a short
+    stay can be excluded.
+  plain_english: Salary of a qualifying foreign enterprise employee in India for a
+    short stay can be excluded. Applies under Schedule IV, item 3 (earlier Sec. 10(6)(vi)
+    of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Schedule IV, item 3
+  act_1961_section: Section 10(6)(vi)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=516
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 516
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=516
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible salary
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The employee must be a non-citizen present in India for up to 90 days in total
+    during the year. The foreign enterprise must have no trade or business in India,
+    and the remuneration must not be deductible from its taxable Indian income.
+  how_to_claim:
+  - Keep travel days and evidence of the employer and who bears the salary.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: pay-on-a-foreign-ship-for-a-qualifying-non-resident
+  slug: pay-on-a-foreign-ship-for-a-qualifying-non-resident
+  title: Pay on a foreign ship for a qualifying non-resident
+  summary: A qualifying non-resident non-citizen may exclude salary connected with
+    foreign ship employment.
+  plain_english: A qualifying non-resident non-citizen may exclude salary connected
+    with foreign ship employment. Applies under Schedule IV, item 4 (earlier Sec.
+    10(6)(viii) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Schedule IV, item 4
+  act_1961_section: Section 10(6)(viii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=517
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 517
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=517
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible remuneration
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Total stay in India cannot exceed the statutory 90-day cap.
+  how_to_claim:
+  - Keep ship engagement papers and travel history.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: training-pay-for-qualifying-foreign-government-employees
+  slug: training-pay-for-qualifying-foreign-government-employees
+  title: Training pay for qualifying foreign government employees
+  summary: Certain foreign government employees receiving pay while training in India
+    can exclude it.
+  plain_english: Certain foreign government employees receiving pay while training
+    in India can exclude it. Applies under Schedule IV, item 5 (earlier Sec. 10(6)(xi)
+    of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: employer
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Schedule IV, item 5
+  act_1961_section: Section 10(6)(xi)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=517
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 517
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=517
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible remuneration
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The individual must satisfy the status conditions and train within the listed
+    government-linked establishments.
+  how_to_claim:
+  - Keep the training assignment and proof of eligible employer and institution.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: use-a-more-beneficial-tax-treaty-provision
+  slug: use-a-more-beneficial-tax-treaty-provision
+  title: Use a more beneficial tax treaty provision
+  summary: Eligible taxpayers can apply treaty protection where the Act recognises
+    the more beneficial treatment.
+  plain_english: Eligible taxpayers can apply treaty protection where the Act recognises
+    the more beneficial treatment. Applies under Section 159(4) (earlier Sec. 90,
+    90A of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 159(4)
+  act_1961_section: Section 90, 90A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=187
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 187
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=187
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 188
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=188
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Applicable treaty relief
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Treaty residence, applicable article, any protocol or MLI rules and anti-abuse
+    conditions must be met.
+  how_to_claim:
+  - Compare the statute and current treaty article and keep supporting records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: prove-residence-for-a-treaty-claim
+  slug: prove-residence-for-a-treaty-claim
+  title: Prove residence for a treaty claim
+  summary: Tax residency evidence supports access to a treaty’s reduced tax or exemption.
+  plain_english: Tax residency evidence supports access to a treaty’s reduced tax
+    or exemption. Applies under Section 159(8) (earlier Sec. 90(4), 90(5) of 1961
+    Act).
+  status: active
+  regime: either
+  kind: filing
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 159(8)
+  act_1961_section: Section 90(4), 90(5)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=188
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 188
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=188
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax (Eleventh Amendment) Rules, 2026 · CBDT, p. 8
+    url: https://egazette.gov.in/WriteReadData/2026/278426.pdf#page=8
+    authority: Gazette of India
+    doc_type: Circular / Notification
+  - title: Income-tax (Eleventh Amendment) Rules, 2026 · CBDT, p. 9
+    url: https://egazette.gov.in/WriteReadData/2026/278426.pdf#page=9
+    authority: Gazette of India
+    doc_type: Circular / Notification
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Treaty documentation
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - A non-resident provides a tax residence certificate and Form 41A on transfers
+    of investments made before 1 April 2017. Form 41 applies to transfers of later
+    investments and other income. The Assessing Officer can request further evidence
+    in the Form 41 cases.
+  how_to_claim:
+  - Obtain the residence certificate and check the revised CBDT documents for the
+    particular claim.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: foreign-tax-credit-for-residents
+  slug: foreign-tax-credit-for-residents
+  title: Foreign tax credit for residents
+  summary: A resident can credit eligible foreign tax against Indian tax on the same
+    income.
+  plain_english: A resident can credit eligible foreign tax against Indian tax on
+    the same income. Applies under Sections 159–160; Rule 76 (earlier Sec. Rule 128,
+    Form 67 of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  - Domestic Company
+  - LLP
+  topics:
+  - Overseas & NRIs
+  - Filing & deadlines
+  personas:
+  - NRI or overseas income
+  - Investor
+  - Self-employed
+  act_2025_section: Sections 159–160; Rule 76
+  act_1961_section: Rule 128, Form 67
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=187
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 187
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=187
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 189
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=189
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 54
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=54
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Usually the lower eligible tax
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Calculate separately by country and source, subject to treaty limits and the tax
+    year in which income is offered in India.
+  how_to_claim:
+  - File Form 44 and proof of foreign withholding or payment within 12 months from
+    tax-year end for a timely or belated return. For an updated return, file the documents
+    by the date of the updated return. Accountant verification applies to companies
+    and other claimants who paid foreign tax of at least ₹1 lakh.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  compliance_forms:
+  - 'Form 44 (Rule 76; legacy AY 2026-27: Form 67)'
+- id: unilateral-double-tax-relief-without-a-treaty
+  slug: unilateral-double-tax-relief-without-a-treaty
+  title: Unilateral double tax relief without a treaty
+  summary: India can grant qualifying double-tax relief even when no applicable agreement
+    exists.
+  plain_english: India can grant qualifying double-tax relief even when no applicable
+    agreement exists. Applies under Section 160; Rule 76(3)(b) (earlier Sec. 91 of
+    1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 160; Rule 76(3)(b)
+  act_1961_section: Section 91
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=189
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 189
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=189
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 54
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=54
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Lower statutory rate basis
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The taxpayer must be resident, the income must meet the foreign-source rules and
+    eligible foreign tax must have been paid.
+  how_to_claim:
+  - Document both countries’ assessments and the source-wise credit computation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: spread-foreign-tax-credit-across-indian-income-years
+  slug: spread-foreign-tax-credit-across-indian-income-years
+  title: Spread foreign tax credit across Indian income years
+  summary: A foreign tax amount can be matched to Indian income recognised across
+    more than one year.
+  plain_english: A foreign tax amount can be matched to Indian income recognised across
+    more than one year. Applies under Rule 76(2) (earlier Sec. Rule 128 of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Rule 76(2)
+  act_1961_section: Rule 128
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=54
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 54
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=54
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Proportionate by year
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The underlying income must be offered or assessed in India over multiple tax years.
+  how_to_claim:
+  - Allocate the foreign tax by the same proportions as the Indian income.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: foreign-tax-credit-after-an-overseas-dispute-settles
+  slug: foreign-tax-credit-after-an-overseas-dispute-settles
+  title: Foreign tax credit after an overseas dispute settles
+  summary: Previously disputed foreign tax can qualify after final settlement and
+    payment.
+  plain_english: Previously disputed foreign tax can qualify after final settlement
+    and payment. Applies under Rule 76(5)–(6) (earlier Sec. Rule 128 of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Rule 76(5)–(6)
+  act_1961_section: Rule 128
+  official_source_url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=54
+  sources:
+  - title: Income-tax Rules, 2026 · CBDT, p. 54
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=54
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Income-tax Rules, 2026 · CBDT, p. 55
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=55
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible credit after settlement
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Evidence and a no-refund undertaking are required within the prescribed six-month
+    window.
+  how_to_claim:
+  - Track the settlement month, payment proof and undertaking.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: special-rate-on-specified-nri-investment-income
+  slug: special-rate-on-specified-nri-investment-income
+  title: Special rate on specified NRI investment income
+  summary: A non-resident Indian may qualify for a special rate on income from specified
+    foreign-exchange assets.
+  plain_english: A non-resident Indian may qualify for a special rate on income from
+    specified foreign-exchange assets. Applies under Sections 212–214 (earlier Sec.
+    115E of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: tax_rate
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Sections 212–214
+  act_1961_section: Section 115E
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=249
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 249
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=249
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 20% base rate on eligible investment income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The covered asset must have been acquired in qualifying foreign exchange, and
+    the regime has its own deductions and election rules.
+  how_to_claim:
+  - Keep investment eligibility and foreign currency funding records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: special-rate-on-nri-long-term-foreign-exchange-assets
+  slug: special-rate-on-nri-long-term-foreign-exchange-assets
+  title: Special rate on NRI long-term foreign-exchange assets
+  summary: Qualifying long-term gains in the NRI chapter have a special computation.
+  plain_english: Qualifying long-term gains in the NRI chapter have a special computation.
+    Applies under Sections 212–214 (earlier Sec. 115E of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: tax_rate
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Sections 212–214
+  act_1961_section: Section 115E
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=249
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 249
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=249
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 12.5% base rate on eligible long-term gains
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The taxpayer must be a qualifying non-resident Indian and the asset must qualify
+    as a specified foreign-exchange asset. Section 213 restricts deductions against
+    this income.
+  how_to_claim:
+  - Establish the asset and residency classifications and use the current statute.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: reinvest-an-nri-foreign-exchange-asset-gain
+  slug: reinvest-an-nri-foreign-exchange-asset-gain
+  title: Reinvest an NRI foreign-exchange asset gain
+  summary: A qualifying NRI can shelter part or all of covered long-term gain through
+    specified reinvestment.
+  plain_english: A qualifying NRI can shelter part or all of covered long-term gain
+    through specified reinvestment. Applies under Section 215 (earlier Sec. 115F of
+    1961 Act).
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 215
+  act_1961_section: Section 115F
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=249
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 249
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=249
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 250
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=250
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to eligible reinvestment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Reinvest net proceeds within six months. Disposal of the new asset within three
+    years can reverse relief.
+  how_to_claim:
+  - Keep original and replacement asset records, payment dates and cost.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: nri-return-waiver-for-fully-withheld-investment-income
+  slug: nri-return-waiver-for-fully-withheld-investment-income
+  title: NRI return waiver for fully withheld investment income
+  summary: Eligible NRIs with only specified investment income or gains and full applicable
+    withholding can avoid a return under this provision.
+  plain_english: Eligible NRIs with only specified investment income or gains and
+    full applicable withholding can avoid a return under this provision. Applies under
+    Section 216 (earlier Sec. 115G of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: filing
+  done_by: bank_or_broker
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 216
+  act_1961_section: Section 115G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=250
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 250
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=250
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Filing waiver if eligible
+  deadline_code: jul_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Both the composition of income and full required withholding conditions must be
+    met.
+  how_to_claim:
+  - Verify all Indian income and withholding before relying on the waiver.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: continue-specified-foreign-exchange-asset-treatment-after-returning
+  slug: continue-specified-foreign-exchange-asset-treatment-after-returning
+  title: Continue specified foreign-exchange asset treatment after returning
+  summary: A returning NRI can elect to preserve prescribed treatment on covered investments
+    after becoming resident.
+  plain_english: A returning NRI can elect to preserve prescribed treatment on covered
+    investments after becoming resident. Applies under Section 217(1), as substituted
+    (earlier Sec. 115H of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 217(1), as substituted
+  act_1961_section: Section 115H
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=48
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 48
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=48
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Until specified disposal if eligible
+  deadline_code: jul_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - An NRI who becomes resident can make a written declaration to the Assessing Officer
+    with the first resident return. The treatment continues on eligible investment
+    income until the foreign exchange asset is transferred or converted to money.
+    Shares in an Indian company are excluded.
+  how_to_claim:
+  - Document the change of residence and file the prescribed declaration with the
+    return.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+- id: elect-out-of-the-special-nri-investment-regime
+  slug: elect-out-of-the-special-nri-investment-regime
+  title: Elect out of the special NRI investment regime
+  summary: A non-resident Indian can compare and elect eligible ordinary treatment
+    instead of the special investment chapter.
+  plain_english: A non-resident Indian can compare and elect eligible ordinary treatment
+    instead of the special investment chapter. Applies under Section 217(2), as substituted
+    (earlier Sec. 115I of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: filing
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 217(2), as substituted
+  act_1961_section: Section 115I
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=48
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 48
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=48
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Ordinary computation if elected
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - A qualifying NRI can elect out for the tax year by declaring that choice in the
+    return under Section 263. Ordinary provisions then apply to the year’s total income.
+  how_to_claim:
+  - Compare the tax and deduction effect, then declare the choice in the relevant
+    return.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: qualifying-offshore-transfer-of-specified-bonds
+  slug: qualifying-offshore-transfer-of-specified-bonds
+  title: Qualifying offshore transfer of specified bonds
+  summary: Certain covered bonds and receipts transferred outside India between qualifying
+    parties fall outside the immediate transfer charge.
+  plain_english: Certain covered bonds and receipts transferred outside India between
+    qualifying parties fall outside the immediate transfer charge. Applies under Section
+    70(1)(p)–(q) (earlier Sec. 47(viia), 47(viiaa) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 70(1)(p)–(q)
+  act_1961_section: Section 47(viia), 47(viiaa)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 111
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate Indian gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The bond type, location, investor residency and exact clause matter.
+  how_to_claim:
+  - Record the instrument and offshore settlement and establish both parties’ status.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: eligible-non-resident-trades-on-a-recognised-ifsc-exchange
+  slug: eligible-non-resident-trades-on-a-recognised-ifsc-exchange
+  title: Eligible non-resident trades on a recognised IFSC exchange
+  summary: Certain securities trades in an IFSC can be excluded from transfer treatment.
+  plain_english: Certain securities trades in an IFSC can be excluded from transfer
+    treatment. Applies under Section 70(1)(r) (earlier Sec. 47(viiab) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 70(1)(r)
+  act_1961_section: Section 47(viiab)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 111
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain on eligible transaction
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The non-resident, security and foreign-currency consideration must satisfy the
+    statutory provision.
+  how_to_claim:
+  - Keep exchange statements and settlement currency evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: qualifying-offshore-fund-relocation-to-an-ifsc
+  slug: qualifying-offshore-fund-relocation-to-an-ifsc
+  title: Qualifying offshore fund relocation to an IFSC
+  summary: An eligible fund and its investors can receive transfer relief on a qualifying
+    relocation.
+  plain_english: An eligible fund and its investors can receive transfer relief on
+    a qualifying relocation. Applies under Section 70(1)(t)–(u) (earlier Sec. 47(viiac),
+    47(viiad) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 70(1)(t)–(u)
+  act_1961_section: Section 47(viiac), 47(viiad)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 111
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain on eligible transfer
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Original and resultant fund conditions, dates and exchange consideration must
+    meet the statutory definition.
+  how_to_claim:
+  - Keep regulatory approvals and investor identification and exchange records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: profit-deduction-for-eligible-offshore-banking-units
+  slug: profit-deduction-for-eligible-offshore-banking-units
+  title: Profit deduction for eligible offshore banking units
+  summary: Covered offshore banking units can claim the specified profit deduction
+    under the extended timetable.
+  plain_english: Covered offshore banking units can claim the specified profit deduction
+    under the extended timetable. Applies under Section 147, as amended (earlier Sec.
+    80LA of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: bank_or_broker
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 147, as amended
+  act_1961_section: Section 80LA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=179
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 179
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=179
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 43
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=43
+    authority: Gazette of India
+    doc_type: Finance Act
+  - title: Finance Act, 2026 · Gazette of India, p. 44
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=44
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Twenty-year statutory period if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The entity, permission, eligible income and rules for newly commenced or legacy
+    units apply.
+  how_to_claim:
+  - Keep the regulatory permission and work through the applicable twenty-year period.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: profit-deduction-for-eligible-ifsc-units
+  slug: profit-deduction-for-eligible-ifsc-units
+  title: Profit deduction for eligible IFSC units
+  summary: Eligible IFSC units can elect a twenty-year continuous deduction period
+    within the prescribed window.
+  plain_english: Eligible IFSC units can elect a twenty-year continuous deduction
+    period within the prescribed window. Applies under Section 147, as amended (earlier
+    Sec. 80LA of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  personas:
+  - NRI or overseas income
+  act_2025_section: Section 147, as amended
+  act_1961_section: Section 80LA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=179
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 179
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=179
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 43
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=43
+    authority: Gazette of India
+    doc_type: Finance Act
+  - title: Finance Act, 2026 · Gazette of India, p. 44
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=44
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Twenty years out of twenty-five if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Income must come from covered activities. New units face reconstruction and prior
+    Indian business restrictions.
+  how_to_claim:
+  - Identify the permission year, isolate eligible profits and retain the election
+    documentation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2

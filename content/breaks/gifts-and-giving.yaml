@@ -1,0 +1,1693 @@
+- id: gifts-from-specified-relatives
+  slug: gifts-from-specified-relatives
+  title: Gifts from specified relatives
+  summary: A genuine gift from a statutory relative is outside the gift-income charge.
+  plain_english: A genuine gift from a statutory relative is outside the gift-income
+    charge. Applies under Section 92(3)(a), (5)(g) (earlier Sec. 56(2)(x) of 1961
+    Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - HUF
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Hindu undivided family (HUF)
+  act_2025_section: Section 92(3)(a), (5)(g)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 139
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 141
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=141
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible gift
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The Act defines relatives for individuals and HUFs. The donor and relationship
+    must meet that definition.
+  how_to_claim:
+  - Keep the gift instrument, proof of relationship and payment trail.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+- id: gifts-on-your-own-marriage
+  slug: gifts-on-your-own-marriage
+  title: Gifts on your own marriage
+  summary: Gifts to an individual on the occasion of their marriage fall outside the
+    usual gift-income charge.
+  plain_english: Gifts to an individual on the occasion of their marriage fall outside
+    the usual gift-income charge. Applies under Section 92(3)(b) (earlier Sec. 56(2)(x)
+    of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 92(3)(b)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 139
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible gift
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The gift must be connected with the recipient’s own marriage. Other family ceremonies
+    follow ordinary gift rules.
+  how_to_claim:
+  - Retain a gift record and marriage documentation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: inherited-money-or-property
+  slug: inherited-money-or-property
+  title: Inherited money or property
+  summary: A receipt under a will or inheritance is outside the gift-income charge.
+  plain_english: A receipt under a will or inheritance is outside the gift-income
+    charge. Applies under Section 92(3)(c) (earlier Sec. 56(2)(x) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 92(3)(c)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 139
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible inheritance
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The exemption applies to receipt, and later income or gains from the property
+    have their own treatment.
+  how_to_claim:
+  - Keep the will, succession papers and historical acquisition records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: gifts-in-contemplation-of-the-donors-death
+  slug: gifts-in-contemplation-of-the-donors-death
+  title: Gifts in contemplation of the donor’s death
+  summary: Qualifying gifts made in contemplation of death are outside the gift-income
+    charge.
+  plain_english: Qualifying gifts made in contemplation of death are outside the gift-income
+    charge. Applies under Section 92(3)(d) (earlier Sec. 56(2)(x) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 92(3)(d)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 139
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible gift
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The statutory circumstances of the donor and gift must be established.
+  how_to_claim:
+  - Keep the instrument and evidence of the facts supporting the exception.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: small-cash-gifts-from-non-relatives
+  slug: small-cash-gifts-from-non-relatives
+  title: Small cash gifts from non-relatives
+  summary: Gratuitous money receipts below or at the aggregate threshold fall outside
+    the ordinary gift-income charge.
+  plain_english: Gratuitous money receipts below or at the aggregate threshold fall
+    outside the ordinary gift-income charge. Applies under Section 92(2)(m)(i) (earlier
+    Sec. 56(2)(x) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 92(2)(m)(i)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 139
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹50,000 annual threshold
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Use the total of non-exempt receipts from all sources for the year. If the threshold
+    is exceeded, the whole taxable aggregate is generally included.
+  how_to_claim:
+  - Record each receipt, excluding items independently exempt under Section 92(3).
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: property-bought-below-stamp-value-within-tolerance
+  slug: property-bought-below-stamp-value-within-tolerance
+  title: Property bought below stamp value within tolerance
+  summary: A qualifying purchase within the buyer-side tolerance avoids a deemed gift
+    on the difference.
+  plain_english: A qualifying purchase within the buyer-side tolerance avoids a deemed
+    gift on the difference. Applies under Section 92(2)(m)(ii)(B) (earlier Sec. 56(2)(x)
+    of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 92(2)(m)(ii)(B)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 139
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Greater of ₹50,000 or 10% of price
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Compare consideration with stamp duty value and separately check exemptions and
+    valuation date rules.
+  how_to_claim:
+  - Keep the consideration and stamp valuation records for the same property.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: low-value-gifts-of-specified-movable-property
+  slug: low-value-gifts-of-specified-movable-property
+  title: Low-value gifts of specified movable property
+  summary: The gift-income rules for specified movable property have a statutory value
+    threshold.
+  plain_english: The gift-income rules for specified movable property have a statutory
+    value threshold. Applies under Section 92(2)(m)(iii) (earlier Sec. 56(2)(x) of
+    1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 92(2)(m)(iii)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 139
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹50,000 threshold
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The rule applies to listed capital assets such as shares, jewellery and bullion.
+    Without-consideration and discounted-transfer computations differ.
+  how_to_claim:
+  - Record the prescribed fair market value and any consideration given.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: grants-or-property-received-from-a-local-authority
+  slug: grants-or-property-received-from-a-local-authority
+  title: Grants or property received from a local authority
+  summary: A receipt from a qualifying local authority is outside the ordinary gift-income
+    charge.
+  plain_english: A receipt from a qualifying local authority is outside the ordinary
+    gift-income charge. Applies under Section 92(3)(e) (earlier Sec. 56(2)(x) of 1961
+    Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 92(3)(e)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 139
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=139
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 140
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=140
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible transfer
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The source must satisfy the Act’s definition of local authority. Other heads of
+    income can apply depending on the payment.
+  how_to_claim:
+  - Retain the authority’s award letter and the payment purpose.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: eligible-receipts-involving-registered-nonprofits
+  slug: eligible-receipts-involving-registered-nonprofits
+  title: Eligible receipts involving registered nonprofits
+  summary: Some receipts from or by a registered nonprofit fall outside the gift-income
+    charge.
+  plain_english: Some receipts from or by a registered nonprofit fall outside the
+    gift-income charge. Applies under Section 92(3)(f) (earlier Sec. 56(2)(x) of 1961
+    Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Trust / RNPO
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Nonprofit
+  act_2025_section: Section 92(3)(f)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=140
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 140
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=140
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible transfer
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The organisation must be registered under the Act and the specified-person exclusion
+    applies.
+  how_to_claim:
+  - Verify the organisation’s registration, recipient relationship and purpose.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-7
+- id: property-gifted-into-a-trust-for-relatives
+  slug: property-gifted-into-a-trust-for-relatives
+  title: Property gifted into a trust for relatives
+  summary: A qualifying individual transfer to a trust solely for eligible relatives
+    can avoid gift-income treatment for the trust.
+  plain_english: A qualifying individual transfer to a trust solely for eligible relatives
+    can avoid gift-income treatment for the trust. Applies under Section 92(3)(h)
+    (earlier Sec. 56(2)(x) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Trust / RNPO
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Nonprofit
+  act_2025_section: Section 92(3)(h)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=140
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 140
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=140
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible transfer
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The trust must be created solely for benefit of statutorily qualifying relatives
+    of the donor.
+  how_to_claim:
+  - Review the trust instrument and retain recipient and transfer records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-7
+- id: agreement-date-value-for-a-property-buyer
+  slug: agreement-date-value-for-a-property-buyer
+  title: Agreement-date value for a property buyer
+  summary: A qualifying agreement may lock the stamp duty reference date for the buyer’s
+    deemed-income calculation.
+  plain_english: A qualifying agreement may lock the stamp duty reference date for
+    the buyer’s deemed-income calculation. Applies under Section 92(4)(a) (earlier
+    Sec. 56(2)(x) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 92(4)(a)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=140
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 140
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=140
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Earlier stamp value if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The agreement and registration dates differ, and qualifying payment must have
+    been made on or before the agreement date.
+  how_to_claim:
+  - Keep the signed agreement and bank or electronic payment evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: valuation-review-for-deemed-property-gift
+  slug: valuation-review-for-deemed-property-gift
+  title: Valuation review for deemed property gift
+  summary: A disputed stamp value may be referred for valuation for the buyer-side
+    gift-income calculation.
+  plain_english: A disputed stamp value may be referred for valuation for the buyer-side
+    gift-income calculation. Applies under Section 92(4)(b) (earlier Sec. 56(2)(x)
+    of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 92(4)(b)
+  act_1961_section: Section 56(2)(x)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=140
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 140
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=140
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Official valuation review
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The statutory dispute grounds and applicable reference conditions must be met.
+  how_to_claim:
+  - Preserve the stamp assessment and reasons the value is disputed.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: gift-of-a-capital-asset-by-an-individual-or-huf
+  slug: gift-of-a-capital-asset-by-an-individual-or-huf
+  title: Gift of a capital asset by an individual or HUF
+  summary: A qualifying gift or will transfer can be outside the donor’s capital gains
+    charge.
+  plain_english: A qualifying gift or will transfer can be outside the donor’s capital
+    gains charge. Applies under Sections 70(1)(b), 73 (earlier Sec. 47(iii) of 1961
+    Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Hindu undivided family (HUF)
+  act_2025_section: Sections 70(1)(b), 73
+  act_1961_section: Section 47(iii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 109
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 118
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=118
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate capital gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Apply the donor eligibility and statutory exceptions. The recipient can separately
+    face gift income unless an exception applies.
+  how_to_claim:
+  - Keep the transfer document, recipient basis records and evidence of the relationship
+    if relevant.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+- id: previous-owners-cost-for-inherited-assets
+  slug: previous-owners-cost-for-inherited-assets
+  title: Previous owner’s cost for inherited assets
+  summary: Eligible inherited or gifted assets can use the previous owner’s cost when
+    the recipient eventually sells.
+  plain_english: Eligible inherited or gifted assets can use the previous owner’s
+    cost when the recipient eventually sells. Applies under Section 73(1), inherited
+    and gifted assets (earlier Sec. 49(1) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 73(1), inherited and gifted assets
+  act_1961_section: Section 49(1)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=118
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 118
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=118
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Carryover basis
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The original acquisition route must be covered by the table. Valuation for older
+    assets may follow additional rules.
+  how_to_claim:
+  - Get prior owners’ acquisition and improvement records before selling.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: previous-owners-holding-period-on-inherited-assets
+  slug: previous-owners-holding-period-on-inherited-assets
+  title: Previous owner’s holding period on inherited assets
+  summary: Qualifying inherited or gifted property can include earlier ownership when
+    deciding whether the gain is long-term.
+  plain_english: Qualifying inherited or gifted property can include earlier ownership
+    when deciding whether the gain is long-term. Applies under Section 2(101), explanation
+    on holding period (earlier Sec. 2(42A) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 2(101), explanation on holding period
+  act_1961_section: Section 2(42A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=22
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 22
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=22
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Includes qualifying earlier ownership
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The previous ownership must be within the statutory carryover categories.
+  how_to_claim:
+  - Retain the acquisition and succession chain and count the relevant periods.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: distribution-on-a-total-huf-partition
+  slug: distribution-on-a-total-huf-partition
+  title: Distribution on a total HUF partition
+  summary: A qualifying distribution of capital assets on partition can fall outside
+    capital gains and deemed gift rules.
+  plain_english: A qualifying distribution of capital assets on partition can fall
+    outside capital gains and deemed gift rules. Applies under Sections 70(1)(a),
+    92(3)(g) (earlier Sec. 47(i) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - HUF
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Hindu undivided family (HUF)
+  act_2025_section: Sections 70(1)(a), 92(3)(g)
+  act_1961_section: Section 47(i)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 109
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 140
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=140
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No deemed transfer if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Tax recognition rules for HUF partitions apply, including limits on recognised
+    partial partitions.
+  how_to_claim:
+  - Document the partition and check whether assessment recognition is needed.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+- id: income-from-a-genuinely-irrevocable-transfer
+  slug: income-from-a-genuinely-irrevocable-transfer
+  title: Income from a genuinely irrevocable transfer
+  summary: Certain transfers not revocable during the beneficiary’s lifetime may escape
+    the usual revocable-transfer attribution rule.
+  plain_english: Certain transfers not revocable during the beneficiary’s lifetime
+    may escape the usual revocable-transfer attribution rule. Applies under Section
+    97(2) (earlier Sec. 62 of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Gifts & inheritance
+  personas:
+  - Salaried
+  act_2025_section: Section 97(2)
+  act_1961_section: Section 62
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 143
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Attribution exception
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The transferor must derive no direct or indirect benefit from the income and other
+    statutory conditions must hold.
+  how_to_claim:
+  - Retain the trust or transfer terms and evidence of who benefits from the income.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: donations-to-the-national-defence-fund-pmnrf-or-pm-cares
+  slug: donations-to-the-national-defence-fund-pmnrf-or-pm-cares
+  title: Donations to the National Defence Fund, PMNRF or PM CARES
+  summary: These named funds qualify for the full deduction outside the adjusted-income
+    cap that applies to some other donees.
+  plain_english: These named funds qualify for the full deduction outside the adjusted-income
+    cap that applies to some other donees. Applies under Section 133(1)(a)(i)–(ii)
+    (earlier Sec. 80G of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 133(1)(a)(i)–(ii)
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=167
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 167
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=167
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 169
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=169
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% of eligible gift
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Pay the correct statutory fund and comply with the cash threshold.
+  how_to_claim:
+  - Keep a receipt naming the exact fund and your qualifying non-cash payment.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: donations-to-specified-armed-forces-welfare-funds
+  slug: donations-to-specified-armed-forces-welfare-funds
+  title: Donations to specified armed forces welfare funds
+  summary: Named army, navy and air force welfare funds qualify for the full donation
+    deduction.
+  plain_english: Named army, navy and air force welfare funds qualify for the full
+    donation deduction. Applies under Section 133(1)(a)(xii) (earlier Sec. 80G of
+    1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 133(1)(a)(xii)
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 168
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 169
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=169
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% of eligible gift
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The fund must be the Army Central Welfare Fund, Indian Naval Benevolent Fund or
+    Air Force Central Welfare Fund identified by the Act.
+  how_to_claim:
+  - Verify the fund and retain acknowledgement and payment evidence.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: donations-to-a-qualifying-state-or-ut-relief-fund
+  slug: donations-to-a-qualifying-state-or-ut-relief-fund
+  title: Donations to a qualifying state or UT relief fund
+  summary: Eligible Chief Minister or Lieutenant Governor relief fund donations can
+    be fully deductible.
+  plain_english: Eligible Chief Minister or Lieutenant Governor relief fund donations
+    can be fully deductible. Applies under Section 133(1)(a)(xv) (earlier Sec. 80G
+    of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 133(1)(a)(xv)
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 168
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 169
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=169
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% of eligible gift
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The fund must satisfy the sole fund, administrator and official control conditions.
+  how_to_claim:
+  - Keep the exact government fund receipt and verify its Section 133 status.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: donations-to-national-or-state-medical-relief-funds
+  slug: donations-to-national-or-state-medical-relief-funds
+  title: Donations to national or state medical relief funds
+  summary: Specified blood transfusion councils, medical relief funds and the national
+    illness fund qualify for the full deduction.
+  plain_english: Specified blood transfusion councils, medical relief funds and the
+    national illness fund qualify for the full deduction. Applies under Section 133(1)(a)(x)–(xi),
+    (xiv) (earlier Sec. 80G of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 133(1)(a)(x)–(xi), (xiv)
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=167
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 167
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=167
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 168
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% of eligible gift
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The institution or fund must match the exact legislative description.
+  how_to_claim:
+  - Save the official receipt and proof of qualifying payment.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: donations-to-named-national-sports-culture-and-technology-funds
+  slug: donations-to-named-national-sports-culture-and-technology-funds
+  title: Donations to named national sports, culture and technology funds
+  summary: Certain central funds for sports, culture and technology qualify for the
+    full donation deduction.
+  plain_english: Certain central funds for sports, culture and technology qualify
+    for the full donation deduction. Applies under Section 133(1)(a)(xvi)–(xviii)
+    (earlier Sec. 80G of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 133(1)(a)(xvi)–(xviii)
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 168
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% of eligible gift
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Payment must go to an exact named fund in the Act. A similarly named organisation
+    is independently assessed.
+  how_to_claim:
+  - Keep the named fund’s receipt and payment evidence.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: donations-to-named-disability-welfare-or-drug-abuse-funds
+  slug: donations-to-named-disability-welfare-or-drug-abuse-funds
+  title: Donations to named disability welfare or drug-abuse funds
+  summary: The Act allows full deductions for payments to specified national funds
+    for these purposes.
+  plain_english: The Act allows full deductions for payments to specified national
+    funds for these purposes. Applies under Section 133(1)(a)(xix), (xxii) (earlier
+    Sec. 80G of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  - Trust / RNPO
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 133(1)(a)(xix), (xxii)
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 168
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% of eligible gift
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The fund must be the statutory National Trust or National Fund for Control of
+    Drug Abuse identified by the provision.
+  how_to_claim:
+  - Confirm the legal recipient name and retain a qualifying receipt.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  - ITR-7
+- id: donations-to-swachh-bharat-kosh-or-the-clean-ganga-fund
+  slug: donations-to-swachh-bharat-kosh-or-the-clean-ganga-fund
+  title: Donations to Swachh Bharat Kosh or the Clean Ganga Fund
+  summary: Eligible contributions to these named funds can qualify for the full deduction.
+  plain_english: Eligible contributions to these named funds can qualify for the full
+    deduction. Applies under Section 133(1)(a)(xx)–(xxi) (earlier Sec. 80G of 1961
+    Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 133(1)(a)(xx)–(xxi)
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 168
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% of eligible gift
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - CSR expenditure is excluded, and the Clean Ganga Fund rule requires a resident
+    donor.
+  how_to_claim:
+  - Keep the receipt and confirm the donation is outside mandatory CSR.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: donations-for-approved-family-planning
+  slug: donations-for-approved-family-planning
+  title: Donations for approved family planning
+  summary: A contribution for approved family planning can qualify at 100%, subject
+    to the shared qualifying limit.
+  plain_english: A contribution for approved family planning can qualify at 100%,
+    subject to the shared qualifying limit. Applies under Section 133(1)(a)(xxiii)
+    (earlier Sec. 80G of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 133(1)(a)(xxiii)
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 168
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 169
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=169
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% within adjusted-income cap
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The recipient and purpose must fit the provision; the 10% adjusted gross total
+    income limit applies to the relevant group of claims.
+  how_to_claim:
+  - Retain approval and purpose evidence and calculate the shared limit.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: corporate-donations-for-approved-sports-development
+  slug: corporate-donations-for-approved-sports-development
+  title: Corporate donations for approved sports development
+  summary: A company may deduct an eligible qualifying sports donation at 100%, subject
+    to the adjusted-income limit.
+  plain_english: A company may deduct an eligible qualifying sports donation at 100%,
+    subject to the adjusted-income limit. Applies under Section 133(1)(a)(xxiv) (earlier
+    Sec. 80G of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  topics:
+  - Giving & charities
+  personas:
+  - Startup founder
+  act_2025_section: Section 133(1)(a)(xxiv)
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 168
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=168
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 169
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=169
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% within adjusted-income cap
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The donee and purpose must satisfy the Act and notifications. The company’s chosen
+    corporate regime can restrict the claim.
+  how_to_claim:
+  - Confirm the donee and retain the donation and statutory purpose records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-6
+- id: donations-to-approved-nonprofits
+  slug: donations-to-approved-nonprofits
+  title: Donations to approved nonprofits
+  summary: A donation to a covered approved nonprofit can qualify for a 50% deduction.
+  plain_english: A donation to a covered approved nonprofit can qualify for a 50%
+    deduction. Applies under Section 133(1)(b)(ii) (earlier Sec. 80G of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  - Trust / RNPO
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 133(1)(b)(ii)
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=169
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 169
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=169
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 50% within adjusted-income cap
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The donee needs appropriate approval. The donated amount generally shares the
+    10% qualifying limit with similar claims.
+  how_to_claim:
+  - Obtain the receipt and prescribed donor certificate and match the reported payment.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  - ITR-7
+- id: donations-for-restoration-of-notified-places-of-worship
+  slug: donations-for-restoration-of-notified-places-of-worship
+  title: Donations for restoration of notified places of worship
+  summary: Eligible donations specifically for repair or renovation of a notified
+    place can qualify.
+  plain_english: Eligible donations specifically for repair or renovation of a notified
+    place can qualify. Applies under Section 133(1)(b)(vi) (earlier Sec. 80G of 1961
+    Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 133(1)(b)(vi)
+  act_1961_section: Section 80G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=169
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 169
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=169
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 50% within adjusted-income cap
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The site must be notified for historic, artistic, archaeological or public importance.
+    General worship donations do not automatically qualify.
+  how_to_claim:
+  - Verify the government notification and identify the purpose in your receipt.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: donations-for-approved-research-or-rural-development
+  slug: donations-for-approved-research-or-rural-development
+  title: Donations for approved research or rural development
+  summary: Qualifying payments to listed research and rural development bodies may
+    be deductible under a separate provision.
+  plain_english: Qualifying payments to listed research and rural development bodies
+    may be deductible under a separate provision. Applies under Section 135 (earlier
+    Sec. 80GGA of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 135
+  act_1961_section: Section 80GGA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=171
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 171
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=171
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Qualifying donation amount
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Gross total income must exclude business or professional income. Donations over
+    ₹2,000 must be paid by a mode other than cash, and the donee or scheme must qualify.
+  how_to_claim:
+  - Verify donee approval and declared activity and preserve proof of payment.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: qualifying-political-contributions-by-an-indian-company
+  slug: qualifying-political-contributions-by-an-indian-company
+  title: Qualifying political contributions by an Indian company
+  summary: An Indian company can claim deduction for qualifying non-cash contributions
+    to eligible political parties or electoral trusts.
+  plain_english: An Indian company can claim deduction for qualifying non-cash contributions
+    to eligible political parties or electoral trusts. Applies under Section 136 (earlier
+    Sec. 80GGB of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - Trust / RNPO
+  topics:
+  - Giving & charities
+  personas:
+  - Startup founder
+  act_2025_section: Section 136
+  act_1961_section: Section 80GGB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=171
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 171
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=171
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible non-cash contribution
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Separate corporate law restrictions and corporate tax regime choices may affect
+    availability.
+  how_to_claim:
+  - Keep statutory party or trust identification and traceable payment records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-6
+  - ITR-7
+- id: qualifying-political-contributions-by-non-companies
+  slug: qualifying-political-contributions-by-non-companies
+  title: Qualifying political contributions by non-companies
+  summary: Eligible non-company taxpayers can deduct specified non-cash contributions.
+  plain_english: Eligible non-company taxpayers can deduct specified non-cash contributions.
+    Applies under Section 137 (earlier Sec. 80GGC of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - Individual
+  - Trust / RNPO
+  topics:
+  - Giving & charities
+  personas:
+  - Donor
+  act_2025_section: Section 137
+  act_1961_section: Section 80GGC
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=171
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 171
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=171
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible non-cash contribution
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The party must be registered under the stated election law or the recipient must
+    be an eligible electoral trust. Certain taxpayers are excluded.
+  how_to_claim:
+  - Keep party or trust identification and non-cash evidence.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  - ITR-6
+  - ITR-7
+- id: registration-for-nonprofit-tax-treatment
+  slug: registration-for-nonprofit-tax-treatment
+  title: Registration for nonprofit tax treatment
+  summary: Recognised tax registration allows qualifying organisations to access nonprofit
+    tax rules.
+  plain_english: Recognised tax registration allows qualifying organisations to access
+    nonprofit tax rules. Applies under Section 332 (earlier Sec. 12AB of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: filing
+  done_by: you
+  entity_types:
+  - Trust / RNPO
+  topics:
+  - Giving & charities
+  personas:
+  - Nonprofit
+  act_2025_section: Section 332
+  act_1961_section: Section 12AB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=356
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 356
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=356
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 357
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=357
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Enables eligible relief
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Establish the statutory eligible entity, category, registration type and relevant
+    timing.
+  how_to_claim:
+  - File the applicable registration application with governing and activity documents.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-7
+- id: separately-maintained-nonprofit-corpus-gifts
+  slug: separately-maintained-nonprofit-corpus-gifts
+  title: Separately maintained nonprofit corpus gifts
+  summary: A qualifying corpus gift receives special treatment if it is earmarked
+    and held as required.
+  plain_english: A qualifying corpus gift receives special treatment if it is earmarked
+    and held as required. Applies under Sections 339–340 (earlier Sec. 11(1)(d) of
+    1961 Act).
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Trust / RNPO
+  topics:
+  - Giving & charities
+  personas:
+  - Nonprofit
+  act_2025_section: Sections 339–340
+  act_1961_section: Section 11(1)(d)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=362
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 362
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=362
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 363
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=363
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Qualifying corpus donation
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The donor’s specific corpus direction, permitted investment and separate identification
+    conditions apply.
+  how_to_claim:
+  - Keep the donor direction and dedicated corpus accounts and investments.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-7
+- id: qualifying-nonprofit-expenditure-as-application-of-income
+  slug: qualifying-nonprofit-expenditure-as-application-of-income
+  title: Qualifying nonprofit expenditure as application of income
+  summary: A registered nonprofit can count qualifying spending toward statutory application
+    of income.
+  plain_english: A registered nonprofit can count qualifying spending toward statutory
+    application of income. Applies under Section 341 (earlier Sec. 11 of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Trust / RNPO
+  topics:
+  - Giving & charities
+  personas:
+  - Nonprofit
+  act_2025_section: Section 341
+  act_1961_section: Section 11
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=363
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 363
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=363
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 364
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=364
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible applied amount
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Apply purpose, place, payment source and exclusions. Donations to another nonprofit
+    have their own rule.
+  how_to_claim:
+  - Keep recipient, purpose and payment records and separate excluded applications.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-7
+- id: grants-from-one-registered-nonprofit-to-another
+  slug: grants-from-one-registered-nonprofit-to-another
+  title: Grants from one registered nonprofit to another
+  summary: A qualifying grant to another registered nonprofit may count partly toward
+    application of income.
+  plain_english: A qualifying grant to another registered nonprofit may count partly
+    toward application of income. Applies under Section 341(1)(b) (earlier Sec. 11(1)
+    of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Trust / RNPO
+  topics:
+  - Giving & charities
+  personas:
+  - Nonprofit
+  act_2025_section: Section 341(1)(b)
+  act_1961_section: Section 11(1)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=363
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 363
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=363
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 85% of qualifying non-corpus grant
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The donee and payment must qualify. Corpus donations to another organisation are
+    not treated the same way.
+  how_to_claim:
+  - Verify donee status and record the non-corpus nature of the payment.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-7
+- id: accumulate-nonprofit-income-for-a-specified-purpose
+  slug: accumulate-nonprofit-income-for-a-specified-purpose
+  title: Accumulate nonprofit income for a specified purpose
+  summary: A registered nonprofit can set aside eligible income for a documented purpose.
+  plain_english: A registered nonprofit can set aside eligible income for a documented
+    purpose. Applies under Section 342 (earlier Sec. 11(2) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Trust / RNPO
+  topics:
+  - Giving & charities
+  personas:
+  - Nonprofit
+  act_2025_section: Section 342
+  act_1961_section: Section 11(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=366
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 366
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=366
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Prescribed accumulation window
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Statement, permitted investment, purpose and maximum period conditions apply.
+    Non-application or misuse can trigger taxation.
+  how_to_claim:
+  - File the prescribed statement and track expenditure and investments by purpose
+    and year.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-7
+- id: approval-for-tax-deductible-donations-to-an-organisation
+  slug: approval-for-tax-deductible-donations-to-an-organisation
+  title: Approval for tax-deductible donations to an organisation
+  summary: A qualifying organisation can seek the approval that lets eligible supporters
+    claim a deduction.
+  plain_english: A qualifying organisation can seek the approval that lets eligible
+    supporters claim a deduction. Applies under Section 354 (earlier Sec. 80G(5) of
+    1961 Act).
+  status: active
+  regime: special_rules
+  kind: filing
+  done_by: you
+  entity_types:
+  - Trust / RNPO
+  topics:
+  - Giving & charities
+  personas:
+  - Nonprofit
+  act_2025_section: Section 354
+  act_1961_section: Section 80G(5)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=374
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 374
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=374
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 376
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=376
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Enables eligible donor deductions
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Recipient eligibility, reporting and approval periods apply. Donor deductions
+    still depend on each donor’s regime and conditions.
+  how_to_claim:
+  - Track approval validity and issue the prescribed acknowledgements and reports.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-7

@@ -1,0 +1,1198 @@
+- id: ltcg-equity-exemption-112a
+  slug: ltcg-equity-exemption-112a
+  title: ₹1,25,000 annual LTCG exemption on listed shares & equity MFs
+  summary: First ₹1,25,000 of long-term capital gains (>12 months) on listed equity shares and equity mutual funds is tax-free every year in BOTH regimes; excess taxed at 12.5%.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  - NRI
+  topics:
+  - Investments
+  - Equity & startups
+  personas:
+  - Investor
+  - Retired or 60+
+  act_2025_section: Section 198
+  act_1961_section: Section 112A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=222
+  cap_group_id: IN_LTCG_112A_125K
+  max_claim_amount_inr: 125000
+  max_tax_savings_top_slab_inr: 16250
+  amount_label: ₹1,25,000/yr tax-free; 12.5% above
+  deadline_code: mar_31
+  who_qualifies:
+  - Individuals and HUFs selling listed equity shares or equity-oriented mutual funds held for more than 12 months (STT paid).
+  how_to_claim:
+  - Harvest up to ₹1,25,000 of unrealised equity gains before March 31 and report in Schedule 112A of ITR-2/ITR-3.
+  watch_out_for:
+  - Unlisted shares (e.g. startup ESOPs) require >24 months for long-term status and do not get the ₹1,25,000 exemption.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+  compliance_forms:
+  - Schedule 112A
+  worked_example: Realising ₹3,25,000 listed equity LTCG → first ₹1,25,000 exempt → remaining ₹2,00,000 × 12.5% = ₹25,000 + 4% cess = ₹26,000.
+  sources:
+  - title: Income-tax Act, 2025 · Section 198
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=222
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: The first ₹1,25,000 of long-term capital gains per year from listed shares or equity mutual funds (held >12 months) is completely tax-free in both regimes; gains above that pay 12.5%.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 17
+  calculator_anchor: /compare#cg-inputs
+- id: stcg-equity-special-rate-111a
+  slug: stcg-equity-special-rate-111a
+  title: Lower 20% flat rate on short-term listed equity gains
+  summary: Short-term gains (<= 12 months) on STT-paid listed shares and equity mutual funds are taxed at a flat 20% special rate rather than the 30% top slab.
+  status: active
+  regime: either
+  kind: tax_rate
+  done_by: bank_or_broker
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Section 196
+  act_1961_section: Section 111A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=220
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 20% flat vs 30% slab rate
+  deadline_code: mar_31
+  who_qualifies:
+  - Investors selling listed equity shares or equity MFs within 12 months of purchase (STT paid).
+  how_to_claim:
+  - Download broker Tax P&L statement and enter gains under Schedule CG (111A / Sec 196) in ITR-2 or ITR-3.
+  watch_out_for:
+  - F&O trading and intraday equity profits do not qualify—they are taxed as business income at normal slab rates.
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 220
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=220
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Short-term gains on listed equity/mutual funds held <=12 months pay a flat 20% special rate instead of up to 30% slab rates in both regimes.
+  when_to_act: Complete qualifying payments, deposits, or vendor settlements on or before 31 March 2027 for Tax Year 2026–27.
+  last_verified: '2026-12-12'
+  featured_rank: 18
+  calculator_anchor: /compare#cg-inputs
+  entity_types:
+  - Individual
+  - HUF
+  worked_example: An investor in the 30% bracket realizes ₹3,00,000 listed equity STCG (STT paid, held 6 months); special tax is 20% = ₹60,000 + ₹2,400 cess = ₹62,400 instead of ₹93,600 slab tax.
+- id: capital-gains-reinvestment-house-54
+  slug: capital-gains-reinvestment-house-54
+  title: Roll over residential property LTCG into a new home (Sec 54)
+  summary: Exempts long-term capital gains from selling a residential house (held >24 months) if reinvested into 1–2 Indian residential properties, capped at ₹10 crore.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: ca
+  entity_types:
+  - Individual
+  - HUF
+  topics:
+  - Home & rent
+  - Investments
+  personas:
+  - Homeowner
+  - Investor
+  - Retired or 60+
+  act_2025_section: Section 82
+  act_1961_section: Section 54
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=126
+  cap_group_id: null
+  max_claim_amount_inr: 100000000
+  max_tax_savings_top_slab_inr: 13000000
+  amount_label: Up to ₹10 Cr reinvestment exemption
+  deadline_code: jul_31
+  who_qualifies:
+  - Individuals and HUFs selling a long-term residential house and buying (within 1 yr before or 2 yrs after) or constructing (within 3 yrs) a new home in India.
+  how_to_claim:
+  - Deposit unutilised gains into a Capital Gains Account Scheme (CGAS) bank account before the ITR due date if not yet reinvested.
+  watch_out_for:
+  - Selling the newly acquired home within 3 years revokes the exemption.
+  sources:
+  - title: Income-tax Act, 2025 · Section 82
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=126
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Exempts long-term capital gains from selling a residential house (held >24 months) if reinvested into 1–2 Indian residential properties, capped at ₹10 crore.
+  when_to_act: Purchase or build within the statutory window. Unused eligible gains generally need depositing by the applicable original filing due date.
+  last_verified: '2026-12-12'
+  featured_rank: 19
+  worked_example: Selling a house held >24 months yields ₹1,20,00,000 LTCG; buying a new Indian residential house for ₹1,30,00,000 within 2 years (or parking funds in CGAS before ITR due date) exempts the full ₹1,20,00,000 gain u/s 82.
+- id: capital-gains-reinvestment-54f
+  slug: capital-gains-reinvestment-54f
+  title: Roll over shares/ESOP/gold LTCG into a residential house (Sec 54F)
+  summary: Exempts long-term gains from shares, mutual funds, unlisted startup equity, or land if the net sale proceeds are invested in one residential house (capped at ₹10 Cr).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: ca
+  topics:
+  - Home & rent
+  - Equity & startups
+  - Investments
+  personas:
+  - Startup founder
+  - Employee shares
+  - Investor
+  - Homeowner
+  act_2025_section: Section 86
+  act_1961_section: Section 54F
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=130
+  cap_group_id: null
+  max_claim_amount_inr: 100000000
+  max_tax_savings_top_slab_inr: 13000000
+  amount_label: Up to ₹10 Cr net-proceeds reinvestment
+  deadline_code: jul_31
+  who_qualifies:
+  - Individuals/HUFs owning not more than 1 residential house on the date of transfer of the long-term asset.
+  how_to_claim:
+  - Invest full net sale consideration (not just the gain) into a house within 2 years (or construct within 3 years), using CGAS before ITR filing.
+  watch_out_for:
+  - Buying a second residential house within 2 years (or constructing within 3 years) voids the exemption.
+  sources:
+  - title: Income-tax Act, 2025 · Section 86
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=130
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Exempts long-term gains from shares, mutual funds, unlisted startup equity, or land if the net sale proceeds are invested in one residential house (capped at ₹10 Cr).
+  when_to_act: Generally buy one year before or two years after transfer, or build within three years.
+  last_verified: '2026-12-12'
+  featured_rank: 20
+  entity_types:
+  - Individual
+  - HUF
+  worked_example: Selling equity for ₹1,00,00,000 net proceeds with ₹60,00,000 LTCG (owning ≤1 home) and buying an ₹80,00,000 residential home exempts ₹60L × (₹80L / ₹100L) = ₹48,00,000 u/s 86; ₹12,00,000 stays taxable.
+- id: capital-gains-bonds-54ec
+  slug: capital-gains-bonds-54ec
+  title: 54EC capital-gains tax exemption bonds (up to ₹50L)
+  summary: Invest up to ₹50,00,000 of long-term capital gains from land or building within 6 months into notified NHAI/REC/PFC/IRFC 5-year bonds.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  - Domestic Company
+  - LLP
+  - NRI
+  topics:
+  - Home & rent
+  - Investments
+  personas:
+  - Homeowner
+  - Landlord
+  - Investor
+  act_2025_section: Section 85
+  act_1961_section: Section 54EC
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=129
+  cap_group_id: null
+  max_claim_amount_inr: 5000000
+  max_tax_savings_top_slab_inr: 650000
+  amount_label: Up to ₹50,00,000 gain exempt
+  deadline_code: anytime
+  who_qualifies:
+  - Any taxpayer with LTCG exclusively from land, building, or both.
+  how_to_claim:
+  - Subscribe to eligible 54EC bonds within 6 months of the property sale date (strictly tracked).
+  watch_out_for:
+  - Does NOT apply to equity shares or mutual fund capital gains; bond interest is taxable at slab rates.
+  sources:
+  - title: Income-tax Act, 2025 · Section 85
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=129
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Invest up to ₹50,00,000 of long-term capital gains from land or building within 6 months into notified NHAI/REC/PFC/IRFC 5-year bonds.
+  when_to_act: Invest within six months of the transfer.
+  last_verified: '2026-12-12'
+  featured_rank: 21
+  worked_example: Realizing ₹45,00,000 LTCG on land/building and investing ₹45,00,000 in notified NHAI/REC/PFC 54EC bonds within 6 months (5-year lock-in, ₹50L cap) saves ₹5,85,000 LTCG tax (12.5% + 4% cess).
+- id: home-loan-interest-24b
+  slug: home-loan-interest-24b
+  title: Home loan interest deduction (Self-occupied ₹2L)
+  summary: Deduct up to ₹2,00,000 of annual home loan interest on a self-occupied home in the Old Regime; let-out property interest is deductible against rent in both regimes.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: bank_or_broker
+  topics:
+  - Home & rent
+  - Rental property
+  personas:
+  - Homeowner
+  - Landlord
+  act_2025_section: Section 22(1)(b)
+  act_1961_section: Section 24(b)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  cap_group_id: IN_24B_HOME_200K
+  max_claim_amount_inr: 200000
+  max_tax_savings_top_slab_inr: 62400
+  amount_label: Up to ₹2,00,000 (self-occupied, Old Regime)
+  deadline_code: mar_31
+  who_qualifies:
+  - Homeowners paying interest on a housing loan for purchase or construction completed within 5 years.
+  how_to_claim:
+  - Download annual home loan interest certificate from your bank and enter under Schedule HP.
+  watch_out_for:
+  - Self-occupied interest is NOT deductible under the New Regime; let-out property losses cannot offset salary in the New Regime.
+  sources:
+  - title: Income-tax Act, 2025 · Section 22(1)(b)
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Combined self-occupied interest ceiling
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=41
+    authority: Gazette of India
+    doc_type: Finance Act
+  plain_english: Old Regime homeowners can deduct up to ₹2,00,000/year in home loan interest on a self-occupied house (and let-out interest remains deductible in either regime against rent).
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 22
+  entity_types:
+  - Individual
+  worked_example: An Old-Regime borrower paying ₹2,40,000 self-occupied home loan interest claims the statutory ₹2,00,000 ceiling u/s 22(2), saving ₹62,400 in the 30% + cess slab (New Regime grants ₹0 on self-occupied homes).
+- id: home-loan-principal-80c
+  slug: home-loan-principal-80c
+  title: Home loan principal & stamp duty deduction
+  summary: Claim repayment of housing loan principal plus stamp duty/registration charges up to ₹1,50,000 under Section 123 (80C) in the Old Regime.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: bank_or_broker
+  topics:
+  - Home & rent
+  personas:
+  - Homeowner
+  act_2025_section: Section 123 + Schedule XV
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Up to ₹1,50,000 (shared 80C cap)
+  deadline_code: mar_31
+  who_qualifies:
+  - Individuals and HUFs repaying a home loan on a completed residential property (Old Regime only).
+  how_to_claim:
+  - Submit bank principal repayment certificate to your employer or report in Schedule VI-A.
+  watch_out_for:
+  - Selling the house within 5 years of possession reverses all previously claimed 80C principal deductions.
+  sources:
+  - title: Income-tax Act, 2025 · Section 123 & Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Shared Section 123 limit
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Claim repayment of housing loan principal plus stamp duty/registration charges up to ₹1,50,000 under Section 123 (80C) in the Old Regime.
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  featured_rank: 23
+  entity_types:
+  - Individual
+  - HUF
+  worked_example: Paying ₹1,80,000 home loan principal in FY 2026–27 allows up to ₹1,50,000 deduction u/s 123 (Old Regime, shared with EPF/PPF/ELSS), saving ₹46,800 at 30% + cess.
+- id: standard-deduction-rental-income
+  slug: standard-deduction-rental-income
+  title: Flat 30% standard deduction on rental income
+  summary: Automatically deduct 30% of Net Annual Value (rent received minus municipal taxes) for repairs and upkeep in BOTH regimes—no repair bills required.
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  topics:
+  - Rental property
+  personas:
+  - Landlord
+  act_2025_section: Section 22(1)(a)
+  act_1961_section: Section 24(a)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 30% of Net Annual Value
+  deadline_code: jul_31
+  who_qualifies:
+  - Landlords earning taxable rent from let-out residential or commercial properties (available in both New & Old regimes).
+  how_to_claim:
+  - Enter gross rent received and municipal taxes paid in Schedule HP; the ITR utility subtracts 30% automatically.
+  watch_out_for:
+  - Cannot claim actual painting or maintenance bills separately on top of the 30% flat allowance.
+  sources:
+  - title: Income-tax Act, 2025 · Section 22(1)(a)
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Landlords automatically deduct 30% of Net Annual Value from rental income in both regimes for maintenance—even without submitting repair bills.
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  featured_rank: 24
+  entity_types:
+  - Individual
+  worked_example: Collecting ₹4,80,000 annual rent after paying ₹30,000 municipal taxes produces Net Annual Value ₹4,50,000; flat 30% statutory repair deduction = ₹1,35,000 in BOTH regimes with zero receipts.
+- id: rent-without-hra
+  slug: rent-without-hra
+  title: Rent paid without HRA
+  summary: A rent deduction may be available even without a house rent allowance.
+  plain_english: A rent deduction may be available even without a house rent allowance. Applies under Section 134 (earlier Sec. 80GG of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Renter
+  act_2025_section: Section 134
+  act_1961_section: Section 80GG
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=170
+  sources:
+  - title: Income-tax Act, 2025 · Section 134
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=170
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: CBDT · Rule 65 and Form 31
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=49
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: 60000
+  max_tax_savings_top_slab_inr: 18720
+  amount_label: Up to ₹60,000 (Annual cap at ₹5,000 a month)
+  deadline_code: jul_31
+  when_to_act: Claim for eligible months of rented occupation on your return.
+  last_verified: '2026-12-12'
+  calculator_anchor: /compare#sec80gg-calc
+  who_qualifies:
+  - Ownership restrictions apply. The deduction is the least of ₹5,000 per eligible month, 25% of adjusted total income and eligible rent less 10% of adjusted total income, subject to the prescribed conditions.
+  how_to_claim:
+  - Retain rent receipts and submit Form 31 with your tax return.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-2
+- id: first-home-interest
+  slug: first-home-interest
+  title: Extra interest on a legacy first-home loan
+  summary: An earlier first-home loan may still qualify for an extra interest deduction.
+  plain_english: An earlier first-home loan may still qualify for an extra interest deduction. Applies under Section 130 (earlier Sec. 80EE of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Homeowner
+  act_2025_section: Section 130
+  act_1961_section: Section 80EE
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=165
+  sources:
+  - title: Income-tax Act, 2025 · Section 130
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=165
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 50000
+  max_tax_savings_top_slab_inr: 15600
+  amount_label: Up to ₹50,000 (Eligible first-home loan interest)
+  deadline_code: jul_31
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Eligible loans were sanctioned between 1 April 2016 and 31 March 2017. The loan cannot exceed ₹35 lakh and the house value cannot exceed ₹50 lakh. You must have owned no residential house on the sanction date.
+  how_to_claim:
+  - Check your original sanction letter and use only qualifying interest not already claimed elsewhere.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-2
+- id: affordable-home-interest
+  slug: affordable-home-interest
+  title: Extra interest on a legacy affordable home loan
+  summary: A qualifying affordable-home loan sanctioned in the earlier window may still unlock extra relief.
+  plain_english: A qualifying affordable-home loan sanctioned in the earlier window may still unlock extra relief. Applies under Section 131 (earlier Sec. 80EEA of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Homeowner
+  act_2025_section: Section 131
+  act_1961_section: Section 80EEA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=166
+  sources:
+  - title: Income-tax Act, 2025 · Section 131
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=166
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Up to ₹1,50,000 (Eligible affordable-home loan interest)
+  deadline_code: jul_31
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - For eligible first-home loans sanctioned between 1 April 2019 and 31 March 2022. The stamp-duty value cannot exceed ₹45 lakh, and you must be ineligible for Section 130.
+  how_to_claim:
+  - Check the sanction date, ownership requirements and stamp-duty value. Do not claim the same interest twice.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-2
+- id: nil-annual-value-for-up-to-two-homes
+  slug: nil-annual-value-for-up-to-two-homes
+  title: Nil annual value for up to two homes
+  summary: Eligible homes that are self-occupied or cannot actually be occupied may have nil annual value.
+  plain_english: Eligible homes that are self-occupied or cannot actually be occupied may have nil annual value. Applies under Section 21(6)–(7) (earlier Sec. 23(2), 23(4) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Homeowner
+  act_2025_section: Section 21(6)–(7)
+  act_1961_section: Section 23(2), 23(4)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 47
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to two qualifying properties
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The statutory choice is limited to two qualifying homes. Let-out properties and the treatment of other homes follow separate rules.
+  how_to_claim:
+  - Identify the two qualifying properties and document their occupancy or non-occupation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: interest-for-repairs-on-a-self-occupied-home
+  slug: interest-for-repairs-on-a-self-occupied-home
+  title: Interest for repairs on a self-occupied home
+  summary: Borrowing for qualifying repairs or renovation can fall under the lower self-occupied interest cap.
+  plain_english: Borrowing for qualifying repairs or renovation can fall under the lower self-occupied interest cap. Applies under Sections 22(1)(b), 202(2)(a)(v) (earlier Sec. 24(b) of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Homeowner
+  act_2025_section: Sections 22(1)(b), 202(2)(a)(v)
+  act_1961_section: Section 24(b)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 47
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 48
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=48
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: 30000
+  max_tax_savings_top_slab_inr: 9360
+  amount_label: Up to ₹30,000
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The ₹2 lakh acquisition or construction ceiling does not apply to ordinary repairs or to some other ineligible loans.
+  how_to_claim:
+  - Identify the loan purpose and obtain the lender’s interest certificate.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  itr_forms:
+  - ITR-2
+- id: pre-construction-interest-on-your-own-home
+  slug: pre-construction-interest-on-your-own-home
+  title: Pre-construction interest on your own home
+  summary: Part of eligible pre-construction interest may be claimed each year after completion.
+  plain_english: Part of eligible pre-construction interest may be claimed each year after completion. Applies under Section 22(1)(c), pre-acquisition interest (earlier Sec. 24(b) of 1961 Act).
+  status: active
+  regime: old
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  topics:
+  - Home & rent
+  personas:
+  - Homeowner
+  act_2025_section: Section 22(1)(c) & Section 22(2)
+  act_1961_section: Section 24(b)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 47
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 48
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=48
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_24B_HOME_200K
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Five instalments within applicable cap
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Eligible interest is spread over five tax years starting with the year of acquisition or completion. The ₹30,000 or ₹2 lakh self-occupied ceiling applies to pre-construction and current interest combined. Section 202 expressly excludes current interest under Section 22(1)(b) in the new regime. Confirm the treatment of the separate pre-construction provision before claiming in that regime. A house-property loss cannot reduce other income in the new regime.
+  how_to_claim:
+  - Keep the build completion and loan statements and compute one-fifth per eligible year.
+  watch_out_for:
+  - Finance Act 2026 Section 38 combines current-year and 5-instalment pre-construction self-occupied interest under one ₹2,00,000 Old Regime cap.
+  - Disallowed for self-occupied property in the New Tax Regime (Sec 202(2)(a)(v)); let-out interest remains deductible only against rental income.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  - ITR-3
+- id: defer-capital-gains-under-a-qualifying-development-agreement
+  slug: defer-capital-gains-under-a-qualifying-development-agreement
+  title: Defer capital gains under a qualifying development agreement
+  summary: Qualifying landowners under a registered development agreement may recognise capital gains in the completion year.
+  plain_english: Qualifying landowners under a registered development agreement may recognise capital gains in the completion year. Applies under Sections 67(14)–(16), 73 (earlier Sec. 45(5A) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Salaried
+  act_2025_section: Sections 67(14)–(16), 73
+  act_1961_section: Section 45(5A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=108
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 108
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=108
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 122
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=122
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Generally completion-certificate year
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The owner must be an individual or HUF with a specified agreement. Premature transfer of their share can change the result.
+  how_to_claim:
+  - Keep the registered agreement, completion certificate, stamp value and cash consideration records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: stamp-duty-tolerance-when-selling-a-capital-property
+  slug: stamp-duty-tolerance-when-selling-a-capital-property
+  title: Stamp duty tolerance when selling a capital property
+  summary: Actual consideration can be used when stamp value is within the seller-side statutory tolerance.
+  plain_english: Actual consideration can be used when stamp value is within the seller-side statutory tolerance. Applies under Section 78(1), stamp-value tolerance (earlier Sec. 50C of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Homeowner
+  act_2025_section: Section 78(1), stamp-value tolerance
+  act_1961_section: Section 50C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=125
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 125
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=125
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to 110% of consideration
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The transfer must involve a qualifying land or building capital asset. Business inventory uses a separate provision.
+  how_to_claim:
+  - Compare and retain the registered consideration and stamp valuation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: earlier-stamp-value-when-selling-a-property
+  slug: earlier-stamp-value-when-selling-a-property
+  title: Earlier stamp value when selling a property
+  summary: A seller may use the agreement-date stamp valuation under statutory payment conditions.
+  plain_english: A seller may use the agreement-date stamp valuation under statutory payment conditions. Applies under Section 78(1), agreement-date provisos (earlier Sec. 50C of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Salaried
+  act_2025_section: Section 78(1), agreement-date provisos
+  act_1961_section: Section 50C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=125
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 125
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=125
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Agreement-date value if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Agreement and registration dates must differ, with qualifying part or full payment by the agreement date.
+  how_to_claim:
+  - Keep the signed agreement and qualifying bank or electronic payment proof.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: valuation-reference-when-stamp-value-overstates-sale-value
+  slug: valuation-reference-when-stamp-value-overstates-sale-value
+  title: Valuation reference when stamp value overstates sale value
+  summary: A seller may seek an official valuation reference when stamp value exceeds fair market value.
+  plain_english: A seller may seek an official valuation reference when stamp value exceeds fair market value. Applies under Section 78(2)–(3) (earlier Sec. 50C of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Salaried
+  act_2025_section: Section 78(2)–(3)
+  act_1961_section: Section 50C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=125
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 125
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=125
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Official valuation review
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The statutory objection conditions apply, including limits where the value is already disputed elsewhere.
+  how_to_claim:
+  - Present the stamp documents and reasons for the valuation difference.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: indexed-tax-comparison-for-older-land-or-buildings
+  slug: indexed-tax-comparison-for-older-land-or-buildings
+  title: Indexed tax comparison for older land or buildings
+  summary: A qualifying resident may compare 12.5% without indexation with the protected 20% indexed computation.
+  plain_english: A qualifying resident may compare 12.5% without indexation with the protected 20% indexed computation. Applies under Section 197(3) (earlier Sec. 112 of 1961 Act).
+  status: active
+  regime: either
+  kind: tax_rate
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Homeowner
+  act_2025_section: Section 197(3)
+  act_1961_section: Section 112
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=221
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 221
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=221
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 222
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=222
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Lower qualifying tax computation
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - A resident individual or HUF must have acquired the long-term land or building before 23 July 2024. The mechanism limits excess tax under the new computation.
+  how_to_claim:
+  - Preserve acquisition and improvement costs and calculate both tax amounts.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: reinvest-proceeds-from-selling-agricultural-land
+  slug: reinvest-proceeds-from-selling-agricultural-land
+  title: Reinvest proceeds from selling agricultural land
+  summary: Buying other agricultural land can exempt eligible gains on the sale of land used for agriculture.
+  plain_english: Buying other agricultural land can exempt eligible gains on the sale of land used for agriculture. Applies under Section 83 (earlier Sec. 54B of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Agriculture
+  act_2025_section: Section 83
+  act_1961_section: Section 54B
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=127
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 127
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=127
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 128
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=128
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to qualifying reinvested gain
+  deadline_code: anytime
+  when_to_act: Buy replacement agricultural land within two years of transfer, subject to the deposit deadline.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The seller must be an eligible individual or HUF. The previous agricultural use and purchase window apply.
+  how_to_claim:
+  - Keep agricultural use evidence and the replacement title. Use the prescribed deposit if required.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: reinvest-after-compulsory-acquisition-of-industrial-property
+  slug: reinvest-after-compulsory-acquisition-of-industrial-property
+  title: Reinvest after compulsory acquisition of industrial property
+  summary: Qualifying reinvestment after compulsory acquisition of industrial land or buildings can shelter capital gains.
+  plain_english: Qualifying reinvestment after compulsory acquisition of industrial land or buildings can shelter capital gains. Applies under Section 84 (earlier Sec. 54D of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Salaried
+  act_2025_section: Section 84
+  act_1961_section: Section 54D
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=128
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 128
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=128
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to eligible reinvested gain
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Prior industrial use, compulsory acquisition and the statutory replacement asset conditions apply.
+  how_to_claim:
+  - Keep the award, industrial use evidence and records for the replacement asset.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: relocate-an-industrial-undertaking-out-of-an-urban-area
+  slug: relocate-an-industrial-undertaking-out-of-an-urban-area
+  title: Relocate an industrial undertaking out of an urban area
+  summary: Eligible expenditure on moving a qualifying industrial undertaking can reduce gains on transferred assets.
+  plain_english: Eligible expenditure on moving a qualifying industrial undertaking can reduce gains on transferred assets. Applies under Section 87 (earlier Sec. 54G of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Salaried
+  act_2025_section: Section 87
+  act_1961_section: Section 54G
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=131
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 131
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=131
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible relocation reinvestment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The move and new destination must meet the statute. Only specified assets and relocation costs qualify.
+  how_to_claim:
+  - Keep the relocation approvals and evidence of each eligible expense.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: relocate-an-industrial-undertaking-to-a-special-economic-zone
+  slug: relocate-an-industrial-undertaking-to-a-special-economic-zone
+  title: Relocate an industrial undertaking to a Special Economic Zone
+  summary: A qualifying transfer while moving an undertaking into an SEZ can receive capital gains relief.
+  plain_english: A qualifying transfer while moving an undertaking into an SEZ can receive capital gains relief. Applies under Section 88 (earlier Sec. 54GA of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Salaried
+  act_2025_section: Section 88
+  act_1961_section: Section 54GA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=133
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 133
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=133
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible relocation reinvestment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The undertaking, transfer and relocation expenditure must meet the SEZ-specific provision.
+  how_to_claim:
+  - Retain the SEZ approval, qualifying expenditure ledger and relevant deadlines.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: extra-reinvestment-time-after-delayed-compensation
+  slug: extra-reinvestment-time-after-delayed-compensation
+  title: Extra reinvestment time after delayed compensation
+  summary: Certain compulsory-acquisition cases can measure the reinvestment window from receipt of compensation.
+  plain_english: Certain compulsory-acquisition cases can measure the reinvestment window from receipt of compensation. Applies under Section 89 (earlier Sec. 54H of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Salaried
+  act_2025_section: Section 89
+  act_1961_section: Section 54H
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=134
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 134
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=134
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Clock starts on qualifying receipt
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The compensation must not have been received on the transfer date and the relevant reinvestment section must be covered.
+  how_to_claim:
+  - Preserve the award, transfer date and first qualifying compensation receipt.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: capital-gains-accounts-scheme-deposits
+  slug: capital-gains-accounts-scheme-deposits
+  title: Capital Gains Accounts Scheme deposits
+  summary: A qualifying deposit can preserve reinvestment relief where an eligible sale amount remains unused by filing.
+  plain_english: A qualifying deposit can preserve reinvestment relief where an eligible sale amount remains unused by filing. Applies under Sections 82–86, qualifying deposit clauses (earlier Sec. CGAS of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Homeowner
+  act_2025_section: Sections 82–86, qualifying deposit clauses
+  act_1961_section: CGAS
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=127
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 127
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=127
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 130
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=130
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Holds eligible unused reinvestment proceeds
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The deposit scheme applies only to covered provisions. Original return deadlines and ultimate use windows still apply.
+  how_to_claim:
+  - Deposit the qualifying amount with a designated institution and retain the account and withdrawal record.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: one-time-reinvestment-of-a-qualifying-home-gain-in-two-homes
+  slug: one-time-reinvestment-of-a-qualifying-home-gain-in-two-homes
+  title: One-time reinvestment of a qualifying home gain in two homes
+  summary: An eligible taxpayer may use a one-time two-home reinvestment option instead of the usual single residence.
+  plain_english: An eligible taxpayer may use a one-time two-home reinvestment option instead of the usual single residence. Applies under Section 82, stated two-home option (earlier Sec. 54 of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Homeowner
+  act_2025_section: Section 82, stated two-home option
+  act_1961_section: Section 54
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=127
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 127
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=127
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Gain up to ₹2 crore
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The capital gain cannot exceed ₹2 crore and the option cannot be used again. Other Section 82 conditions remain.
+  how_to_claim:
+  - Check prior claims and document both homes and their purchase or construction dates.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: compensation-for-compulsory-acquisition-under-the-2013-land-law
+  slug: compensation-for-compulsory-acquisition-under-the-2013-land-law
+  title: Compensation for compulsory acquisition under the 2013 land law
+  summary: A covered land acquisition award or agreement can be exempt.
+  plain_english: A covered land acquisition award or agreement can be exempt. Applies under Schedule III, item 38C.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 38C
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=66
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 66
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=66
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible award income
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Applies to an individual or HUF under the specified land acquisition legislation, except the excluded private-purchase provision.
+  how_to_claim:
+  - Check the award’s governing provision and separate any non-qualifying payment.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: compulsory-acquisition-of-qualifying-urban-agricultural-land
+  slug: compulsory-acquisition-of-qualifying-urban-agricultural-land
+  title: Compulsory acquisition of qualifying urban agricultural land
+  summary: A gain on qualifying compulsory acquisition of urban agricultural land can be excluded.
+  plain_english: A gain on qualifying compulsory acquisition of urban agricultural land can be excluded. Applies under Schedule III, item 18 (earlier Sec. 10(37) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Agriculture
+  act_2025_section: Schedule III, item 18
+  act_1961_section: Section 10(37)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=507
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 507
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=507
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 508
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=508
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible capital gain
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Agricultural use for the preceding two years and specified acquisition or approval conditions apply.
+  how_to_claim:
+  - Keep agricultural records, compensation order and payment date.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: andhra-pradesh-capital-city-land-pooling-gains
+  slug: andhra-pradesh-capital-city-land-pooling-gains
+  title: Andhra Pradesh capital city land pooling gains
+  summary: Section-specific relief can apply to qualifying capital assets under the notified land pooling plan.
+  plain_english: Section-specific relief can apply to qualifying capital assets under the notified land pooling plan. Applies under Schedule III, item 38D (earlier Sec. 10(37A) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Home & rent
+  personas:
+  - Salaried
+  act_2025_section: Schedule III, item 38D
+  act_1961_section: Section 10(37A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=67
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 67
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=67
+    authority: Gazette of India
+    doc_type: Finance Act
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible capital gain
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Ownership on 2 June 2014 and the statutory transfer or allotted-asset conditions matter.
+  how_to_claim:
+  - Keep ownership and pool certificates, and verify the precise covered transaction.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2

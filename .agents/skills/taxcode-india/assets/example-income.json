@@ -1,0 +1,25 @@
+{
+  "ageTier": "under_60",
+  "grossSalaryInr": 1800000,
+  "hraReceivedInr": 360000,
+  "basicPlusDaInr": 900000,
+  "annualRentPaidInr": 420000,
+  "isMetroCity": true,
+  "presumptive44ADDigitalTurnoverInr": 0,
+  "presumptive44ADCashTurnoverInr": 0,
+  "presumptive44ADAGrossReceiptsInr": 0,
+  "otherIncomeInr": 10000,
+  "stcgEquity111AInr": 0,
+  "ltcgEquity112AInr": 125000,
+  "oldRegimeDeductions": {
+    "sec80C_rawInr": 150000,
+    "sec80D_selfInr": 25000,
+    "sec80D_parentsInr": 50000,
+    "parentsSeniorCitizen": true,
+    "nps80CCD1BInr": 50000,
+    "homeLoan24BInr": 200000,
+    "eduLoan80EInr": 0,
+    "savingsInterest80TTA_TTBInr": 10000
+  },
+  "employerNps80CCD2Inr": 90000
+}

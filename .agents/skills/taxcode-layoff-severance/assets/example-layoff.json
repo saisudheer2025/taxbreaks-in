@@ -1,0 +1,15 @@
+{
+  "severanceOrExGratiaInr": 400000,
+  "gratuityReceivedInr": 350000,
+  "coveredUnderGratuityAct": true,
+  "monthlySalaryBasicPlusDaInr": 100000,
+  "completedYearsOfService": 4,
+  "leaveEncashmentReceivedInr": 250000,
+  "earnedLeaveDaysUnavailed": 60,
+  "retrenchmentCompensationInr": 250000,
+  "isIndustrialDisputesWorkman": true,
+  "vrsCompensationInr": 0,
+  "epfWithdrawalInr": 320000,
+  "epfServiceFiveOrMoreYears": false,
+  "terminatedDueToLayoffOrContraction": true
+}

@@ -1,0 +1,564 @@
+- id: domestic-company-concessional-115baa
+  slug: domestic-company-concessional-115baa
+  title: Domestic company 22% concessional tax & zero MAT (115BAA)
+  summary: Domestic companies (OPC, Pvt Ltd, Public Ltd) can lock in a 22% base tax rate (25.168% effective with 10% surcharge & 4% cess) and complete exemption from Minimum Alternate Tax (MAT).
+  status: active
+  regime: special_rules
+  kind: tax_rate
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - DPIIT Startup
+  topics:
+  - Business & self-employment
+  - Equity & startups
+  personas:
+  - Startup founder
+  act_2025_section: Section 200
+  act_1961_section: Section 115BAA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=224
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 22% base rate (25.168% eff.) + 0% MAT
+  deadline_code: oct_31
+  who_qualifies:
+  - Any Indian domestic company (One Person Company, Private Limited, or Public Limited) regardless of turnover or incorporation date.
+  - Must forego profit-linked incentives (such as Sec 140 / 80-IAC or additional depreciation) once elected; block depreciation is capped at 40% u/Rule 25(2).
+  how_to_claim:
+  - Under Income-tax Rules, 2026 Rule 136, exercise the Sec 200(5) option directly inside your timely ITR-6 u/s 263(1) (legacy AY 2026-27 used electronic Form 10-IC).
+  - Once exercised, the 22% option applies irrevocably to all subsequent tax years.
+  watch_out_for:
+  - Brought-forward MAT credit and additional depreciation cannot be carried forward after opting in.
+  itr_forms:
+  - ITR-6
+  compliance_forms:
+  - 'Rule 136 in-return option (legacy AY 2026-27: Form 10-IC)'
+  worked_example: A profitable OPC / Pvt Ltd company with ₹1,00,00,000 taxable profit pays 25.168% = ₹25,16,800 under Sec 200 / 115BAA instead of 30%+surcharge+cess (up to 34.94%), saving ~₹9.77L/year.
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 224
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=224
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 225
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=225
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 46
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=46
+    authority: Gazette of India
+    doc_type: Finance Act
+  plain_english: Indian domestic companies (OPCs, Pvt Ltd, Public Ltd) can permanently elect a flat 22% base corporate rate (25.168% with surcharge & cess) with zero MAT.
+  when_to_act: Complete statutory CA audit forms by 30 September 2027 and file ITR by 31 October 2027.
+  last_verified: '2026-12-12'
+  featured_rank: 6
+  calculator_anchor: /compare#biz-115baa
+- id: msme-timely-payment-43bh
+  slug: msme-timely-payment-43bh
+  title: MSME timely payment protection & buyer deduction rule (43B(h))
+  summary: Protects Udyam-registered Micro & Small Enterprises by allowing buyer expense deductions only on actual payment if overdue beyond 15 days (or 45 days with written agreement).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: ca
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  - LLP
+  - Partnership Firm
+  - Domestic Company
+  topics:
+  - Business & self-employment
+  - Filing & deadlines
+  personas:
+  - Self-employed
+  - Startup founder
+  act_2025_section: Section 37(2)(g)
+  act_1961_section: Section 43B(h)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=63
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Deduction on actual payment (15/45-day cycle)
+  deadline_code: mar_31
+  who_qualifies:
+  - 'Suppliers: Udyam-registered Micro and Small manufacturing or service enterprises (excludes Medium enterprises and pure traders).'
+  - 'Buyers: Businesses maintaining books of account (ITR-3, ITR-5, ITR-6) who settle Micro/Small invoices within MSMED Act timelines.'
+  how_to_claim:
+  - 'Suppliers: Mention Udyam Registration Number prominently on every invoice to enforce 15/45-day payment priority.'
+  - 'Buyers: Reconcile MSME aging before March 31 and clear Micro/Small payables within 45 days (or 15 days if no written contract) to preserve year-end deduction.'
+  watch_out_for:
+  - Unlike other Section 43B items, paying a Micro/Small vendor AFTER March 31 (even before ITR due date) does NOT save the current-year deduction if the 15/45-day window expired before March 31.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+  compliance_forms:
+  - Form 3CD (Clause 22)
+  - Udyam Registration Certificate
+  worked_example: A buyer owes ₹10,00,000 to a Udyam-registered Small manufacturer since 1 Feb 2027 (45-day limit ends 18 Mar 2027). Paying on 5 Apr 2027 defers the ₹10L expense deduction to FY 2027–28, adding ₹3,12,000 extra tax in FY 2026–27.
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 63
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=63
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Buyers who delay paying Udyam-registered Micro & Small suppliers beyond 15 days (45 days with written contract) lose that expense deduction until the year they actually pay.
+  when_to_act: Complete qualifying payments, deposits, or vendor settlements on or before 31 March 2027 for Tax Year 2026–27.
+  last_verified: '2026-12-12'
+  featured_rank: 7
+  calculator_anchor: /compare#biz-43bh
+- id: additional-employment-80jjaa
+  slug: additional-employment-80jjaa
+  title: 30% additional wage deduction for new MSME/company hires (80JJAA)
+  summary: Deduct an extra 30% of additional employee cost for 3 consecutive years when adding new regular staff (salary <= ₹25,000/month)—available even under 115BAA corporate tax.
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: ca
+  entity_types:
+  - MSME / Udyam
+  - Domestic Company
+  - LLP
+  - Partnership Firm
+  - Sole Proprietorship
+  - DPIIT Startup
+  - Individual
+  topics:
+  - Business & self-employment
+  - Equity & startups
+  personas:
+  - Startup founder
+  - Self-employed
+  act_2025_section: Section 146
+  act_1961_section: Section 80JJAA
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=178
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 30% extra wage deduction × 3 years
+  deadline_code: oct_31
+  who_qualifies:
+  - Businesses subject to tax audit under Section 44AB (Companies, LLPs, MSMEs, Proprietorships) not formed by splitting/reconstruction.
+  - New regular employees paid <= ₹25,000/month via banking channels, participating in EPF, and employed >= 240 days (150 days for apparel, footwear, leather).
+  how_to_claim:
+  - Have a Chartered Accountant certify Form 10DA electronically before the tax audit report due date.
+  - Claim 30% of eligible additional wages in Year 1, Year 2, and Year 3 in Schedule VI-A (allowed alongside 22% Sec 200/115BAA).
+  watch_out_for:
+  - Employees whose total monthly emoluments exceed ₹25,000 or who are paid in cash are completely excluded.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+  compliance_forms:
+  - Form 10DA (CA Certificate)
+  worked_example: An MSME hires 10 new staff at ₹20,000/month (₹24,00,000/yr incremental payroll). Section 146 / 80JJAA gives an extra ₹7,20,000 deduction every year for 3 years (₹21.6L total extra write-off).
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 178
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=178
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 179
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=179
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Companies, LLPs, and audited MSMEs adding regular employees paid <= ₹25,000/month deduct an extra 30% of that new payroll every year for 3 years—even under 22% 115BAA.
+  when_to_act: Complete statutory CA audit forms by 30 September 2027 and file ITR by 31 October 2027.
+  last_verified: '2026-12-12'
+  featured_rank: 8
+- id: partner-remuneration-40b
+  slug: partner-remuneration-40b
+  title: LLP & partnership working-partner salary & 12% interest (40(b))
+  summary: LLPs and firms can deduct working-partner remuneration up to 90% of the first ₹6,00,000 book profit (min ₹3,00,000) and 60% of the balance, plus up to 12% partner capital interest.
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: ca
+  entity_types:
+  - LLP
+  - Partnership Firm
+  topics:
+  - Business & self-employment
+  personas:
+  - Startup founder
+  - Self-employed
+  act_2025_section: Section 35(e)(iii)–(iv)
+  act_1961_section: Section 40(b)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=60
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 90% up to ₹6L (min ₹3L) + 60% balance + 12% interest
+  deadline_code: mar_31
+  who_qualifies:
+  - Registered Partnership Firms and Limited Liability Partnerships (LLPs) whose deed/LLP agreement explicitly authorizes remuneration to working partners and interest.
+  how_to_claim:
+  - Ensure the partnership deed or supplementary LLP agreement fixes or quantifies the remuneration formula prospectively (never retrospectively).
+  - Deduct eligible partner salary and up to 12% simple interest when computing firm/LLP income in ITR-5.
+  watch_out_for:
+  - Remuneration paid to a sleeping (non-working) partner or exceeding the statutory book-profit cap is disallowed in the LLP/firm.
+  itr_forms:
+  - ITR-5
+  compliance_forms:
+  - Partnership Deed / LLP Agreement
+  - Form 3CD
+  worked_example: 'An LLP has ₹20,00,000 book profit: max working-partner salary = 90% of ₹6,00,000 (₹5,40,000) + 60% of ₹14,00,000 (₹8,40,000) = ₹13,80,000 deductible at 31.2% firm rate, shifting income to individual partner slabs.'
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 60
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=60
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf
+    authority: Gazette of India
+    doc_type: Finance Act
+  plain_english: LLPs & partnership firms deduct working-partner salary up to 90% of the first ₹6L book profit (min ₹3L) + 60% of the balance, plus up to 12% partner capital interest.
+  when_to_act: Complete qualifying payments, deposits, or vendor settlements on or before 31 March 2027 for Tax Year 2026–27.
+  last_verified: '2026-12-12'
+  featured_rank: 9
+  calculator_anchor: /compare#biz-40b-profit
+- id: partner-profit-share-10-2a
+  slug: partner-profit-share-10-2a
+  title: Tax-free share of profit from LLP or partnership firm
+  summary: Post-tax profit distributed by an LLP or partnership firm to its partners is 100% tax-free in the partner's personal ITR under BOTH regimes.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: ca
+  entity_types:
+  - Individual
+  - HUF
+  - LLP
+  - Partnership Firm
+  topics:
+  - Business & self-employment
+  - Investments
+  personas:
+  - Startup founder
+  - Self-employed
+  - Investor
+  act_2025_section: Schedule III, item 2
+  act_1961_section: Section 10(2A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% exempt in partner's hands
+  deadline_code: jul_31
+  who_qualifies:
+  - Individuals or entities who are partners in a Partnership Firm or LLP assessed as a firm.
+  how_to_claim:
+  - Disclose profit share received from the LLP/firm under Exempt Income (Schedule EI) in ITR-3 (while working-partner salary/interest is reported separately as business income).
+  watch_out_for:
+  - Does NOT apply to dividends from a Private Limited company (company dividends are taxable at individual slab rates).
+  itr_forms:
+  - ITR-3
+  compliance_forms:
+  - Schedule EI
+  worked_example: After an LLP pays 31.2% tax on ₹20,00,000 net profit, the remaining ₹13,76,000 distributed to partners incurs ₹0 extra dividend/personal tax (unlike Pvt Ltd dividends).
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 143
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=143
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 504
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=504
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Post-tax profit distributed by an LLP or partnership firm to its partners is 100% tax-free in the partner's personal ITR under BOTH regimes.
+  when_to_act: Claim directly in your ITR on or before 31 July 2027 (non-business individual due date).
+  last_verified: '2026-12-12'
+  featured_rank: 10
+- id: presumptive-transport-44ae
+  slug: presumptive-transport-44ae
+  title: Presumptive taxation for goods carriage owners (44AE)
+  summary: Small logistics & transport owners operating up to 10 goods carriages can declare fixed monthly profit per vehicle without maintaining books of account.
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Sole Proprietorship
+  - MSME / Udyam
+  - HUF
+  - Partnership Firm
+  topics:
+  - Business & self-employment
+  personas:
+  - Self-employed
+  - Hindu undivided family (HUF)
+  act_2025_section: Section 58(2), table item 2
+  act_1961_section: Section 44AE
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=89
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: ₹1,000/ton/mo (heavy) or ₹7,500/vehicle/mo
+  deadline_code: aug_31
+  who_qualifies:
+  - Any taxpayer (Individual, HUF, Firm, MSME) owning not more than 10 goods carriages at any time during the tax year.
+  how_to_claim:
+  - Report vehicle tonnage/months owned in ITR-4 (Sugam) under Section 58 / 44AE.
+  watch_out_for:
+  - Owning 11 or more goods carriages on even a single day in the year disqualifies 44AE for the entire year.
+  itr_forms:
+  - ITR-4 (Sugam)
+  compliance_forms:
+  - Vehicle RC & Gross Weight Records
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 89
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=89
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 90
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=90
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Small logistics & transport owners operating up to 10 goods carriages can declare fixed monthly profit per vehicle without maintaining books of account.
+  when_to_act: Complete qualifying payments, deposits, or vendor settlements on or before 31 March 2027 for Tax Year 2026–27.
+  last_verified: '2026-12-12'
+  featured_rank: 11
+  worked_example: A transporter owning 2 heavy goods vehicles (15 MT each) for all 12 months computes presumptive profit u/s 58(2) as 2 × 15 × ₹1,000 × 12 = ₹3,60,000 for the year without maintaining detailed P&L books.
+- id: scientific-research-rnd-35
+  slug: scientific-research-rnd-35
+  title: 100% R&D revenue & capital expenditure deduction (Sec 35 / 45)
+  summary: Businesses and startups can deduct 100% of in-house scientific R&D expenses—including lab equipment and R&D salaries (excluding land)—in the year incurred.
+  status: active
+  regime: special_rules
+  kind: deduction
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - DPIIT Startup
+  - MSME / Udyam
+  - LLP
+  topics:
+  - Business & self-employment
+  - Equity & startups
+  personas:
+  - Startup founder
+  act_2025_section: Section 45(1)(a)
+  act_1961_section: Section 35
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=74
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% upfront R&D write-off (excl. land)
+  deadline_code: mar_31
+  who_qualifies:
+  - Businesses incurring revenue or non-land capital expenditure on scientific research related to their business, or donating to approved IITs/national labs.
+  how_to_claim:
+  - Capitalize non-land R&D equipment separately and claim 100% write-off under Section 45 / 35 in ITR-5 or ITR-6.
+  watch_out_for:
+  - Capital expenditure on land is excluded; unabsorbed R&D capital loss carries forward indefinitely like unabsorbed depreciation.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+  compliance_forms:
+  - Form 3CL / DSIR Recognition (where applicable)
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 74
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=74
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Businesses and startups can deduct 100% of in-house scientific R&D expenses—including lab equipment and R&D salaries (excluding land)—in the year incurred.
+  when_to_act: Complete qualifying payments, deposits, or vendor settlements on or before 31 March 2027 for Tax Year 2026–27.
+  last_verified: '2026-12-12'
+  featured_rank: 12
+  worked_example: An engineering MSME spends ₹10,00,000 on in-house R&D testing equipment (excluding land) and salaries; 100% (₹10,00,000) is written off upfront in FY 2026–27 u/s 45(1)(a).
+- id: huf-separate-tax-unit
+  slug: huf-separate-tax-unit
+  title: Hindu Undivided Family (HUF) separate tax unit & slab shield
+  summary: An HUF is assessed as a distinct taxpayer with its own ₹4L/₹2.5L basic exemption, separate ₹1.5L Section 123 (80C), 80D, and independent ₹1.25L equity LTCG exemption.
+  status: active
+  regime: either
+  kind: tax_rate
+  done_by: ca
+  entity_types:
+  - HUF
+  topics:
+  - Family & education
+  - Investments
+  - Gifts & inheritance
+  personas:
+  - Hindu undivided family (HUF)
+  - Investor
+  - Landlord
+  act_2025_section: Section 2(77)(ii) & Schedule III, item 1
+  act_1961_section: Section 2(31) + 80C / 80D / 112A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=504
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Separate basic slab + 80C + 80D + ₹1.25L LTCG
+  deadline_code: jul_31
+  who_qualifies:
+  - Joint Hindu families (including Sikh, Jain, and Buddhist families) holding ancestral property, inherited assets, or genuine HUF capital with a separate HUF PAN and bank account.
+  how_to_claim:
+  - Execute an HUF deed, obtain a dedicated HUF PAN, invest HUF-owned capital separately, and file ITR-2 or ITR-3 for the HUF.
+  watch_out_for:
+  - Personal funds transferred by a member to the HUF attract clubbing provisions under Section 64(2)—only ancestral corpus or gifts from non-relatives/will bequests avoid clubbing.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+  compliance_forms:
+  - HUF Deed
+  - Separate HUF PAN
+  worked_example: An HUF earning ₹10,00,000 ancestral rent & mutual fund income cannot claim Section 156 (87A) rebate (resident individuals only), yet still pays only ₹41,600 under New Regime slabs (0–4L Nil, 4–8L 5%, 8–10L 10% + 4% cess) instead of ₹3,12,000 in a member's 30% bracket.
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 504
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=504
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: An HUF is assessed as a distinct taxpayer with its own ₹4L/₹2.5L basic exemption, separate ₹1.5L Section 123 (80C), 80D, and independent ₹1.25L equity LTCG exemption.
+  when_to_act: Claim directly in your ITR on or before 31 July 2027 (non-business individual due date).
+  last_verified: '2026-12-12'
+  featured_rank: 13
+- id: nri-nre-fcnr-interest-10-4
+  slug: nri-nre-fcnr-interest-10-4
+  title: Tax-free NRE & FCNR(B) bank interest for NRIs
+  summary: Interest earned by qualifying Non-Resident Indians (NRIs) on Non-Resident External (NRE) and Foreign Currency Non-Resident (FCNR) accounts is 100% tax-free in BOTH regimes.
+  status: active
+  regime: either
+  kind: exemption
+  done_by: bank_or_broker
+  entity_types:
+  - NRI
+  topics:
+  - Overseas & NRIs
+  - Investments
+  personas:
+  - NRI or overseas income
+  - Investor
+  act_2025_section: Schedule IV, items 1 & 8
+  act_1961_section: Section 10(4)(ii) & Section 10(15)(iv)(fa)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=516
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% tax-free (zero TDS)
+  deadline_code: anytime
+  who_qualifies:
+  - Individuals qualifying as 'Person Resident Outside India' under FEMA (for NRE) or Non-Resident / RNOR under the Income-tax Act (for FCNR).
+  how_to_claim:
+  - Maintain properly designated NRE/FCNR accounts with your Indian bank and report exempt interest in Schedule EI if filing ITR-2.
+  watch_out_for:
+  - NRO account interest is fully taxable (with 30%+ TDS) and NRE exemption ceases immediately upon returning permanently to India.
+  itr_forms:
+  - ITR-2
+  compliance_forms:
+  - Schedule EI
+  - FEMA Residential Status
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 516
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=516
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Interest earned by qualifying Non-Resident Indians (NRIs) on Non-Resident External (NRE) and Foreign Currency Non-Resident (FCNR) accounts is 100% tax-free in BOTH regimes.
+  when_to_act: Applies automatically upon payroll processing, asset transfer, or qualifying statutory event during Tax Year 2026–27.
+  last_verified: '2026-12-12'
+  featured_rank: 14
+  worked_example: An NRI earning ₹4,80,000 NRE fixed-deposit interest in FY 2026–27 pays ₹0 Indian tax and ₹0 bank TDS under Schedule IV (whereas NRO FD interest would face 30% + cess TDS).
+- id: rnpo-trust-15pct-accumulation
+  slug: rnpo-trust-15pct-accumulation
+  title: Registered Non-Profit (Trust / Sec 8 Co) income exemption & 15% set-aside
+  summary: Registered charities, trusts, and Section 8 companies receive full tax exemption when applying >= 85% of receipts to charitable objects, with 15% unconditional accumulation.
+  status: active
+  regime: special_rules
+  kind: exemption
+  done_by: ca
+  entity_types:
+  - Trust / RNPO
+  topics:
+  - Giving & charities
+  personas:
+  - Nonprofit
+  act_2025_section: Sections 332 & 343
+  act_1961_section: Sections 11, 12A & 12AB
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=366
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 100% exempt (85% application + 15% set-aside)
+  deadline_code: oct_31
+  who_qualifies:
+  - Charitable or religious Trusts, Societies, and Section 8 Companies holding valid Section 332 / 12AB registration.
+  how_to_claim:
+  - Apply at least 85% of annual income to approved objects (or file Form 10 / 2025 equivalent before ITR due date for 5-year capital project accumulation).
+  - File Form 10B/10BB audit report and ITR-7 before the statutory deadline.
+  watch_out_for:
+  - Anonymous donations and violations of Section 13 (benefits to trustees/relatives) face steep punitive flat-rate taxation.
+  itr_forms:
+  - ITR-7
+  compliance_forms:
+  - Form 10B / 10BB
+  - Form 10
+  - Form 10BD / 10BE (for 80G)
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 366
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=366
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Registered charities, trusts, and Section 8 companies receive full tax exemption when applying >= 85% of receipts to charitable objects, with 15% unconditional accumulation.
+  when_to_act: Complete statutory CA audit forms by 30 September 2027 and file ITR by 31 October 2027.
+  last_verified: '2026-12-12'
+  featured_rank: 15
+  worked_example: A Registered Non-Profit receives ₹1,00,00,000 grants, spends ₹86,00,000 (86%) on charitable objects, and sets aside ₹14,00,000 (within the unconditional 15% cap u/s 343) for ₹0 tax.
+- id: mat-amt-credit-carry-forward
+  slug: mat-amt-credit-carry-forward
+  title: 15-year MAT / AMT tax credit carry-forward
+  summary: Extra Minimum Alternate Tax (Companies outside 115BAA) or Alternate Minimum Tax (18.5% for LLPs/firms claiming profit deductions) becomes a 15-year credit against future normal tax.
+  status: active
+  regime: special_rules
+  kind: credit_refund
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - LLP
+  - Partnership Firm
+  - Individual
+  - HUF
+  topics:
+  - Business & self-employment
+  - Filing & deadlines
+  personas:
+  - Startup founder
+  - Self-employed
+  act_2025_section: Section 206(2)–(4)
+  act_1961_section: Sections 115JAA & 115JD
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=232
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Credit carry-forward up to 15 years
+  deadline_code: oct_31
+  who_qualifies:
+  - Companies paying MAT (15% book profit) or LLPs/Individuals/HUFs paying AMT (18.5% adjusted total income, where ATI > ₹20L for individuals/HUFs).
+  how_to_claim:
+  - Track credit balances in Schedule MATC / Schedule AMTC of ITR-5 / ITR-6 and obtain Form 29B / 29C CA certification.
+  watch_out_for:
+  - Opting into Section 200 / 115BAA (companies) or New Tax Regime (individuals/HUFs) forfeits unutilised MAT/AMT credits.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+  compliance_forms:
+  - Form 29B / 29C
+  sources:
+  - title: Income-tax Act, 2025 · Section 206 (p. 232)
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=232
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf
+    authority: Gazette of India
+    doc_type: Finance Act
+  plain_english: Extra Minimum Alternate Tax (Companies outside 115BAA) or Alternate Minimum Tax (18.5% for LLPs/firms claiming profit deductions) becomes a 15-year credit against future normal tax.
+  when_to_act: Complete statutory CA audit forms by 30 September 2027 and file ITR by 31 October 2027.
+  last_verified: '2026-12-12'
+  featured_rank: 16
+  worked_example: A firm holding ₹2,40,000 brought-forward AMT credit from FY 2024–25 sees normal tax of ₹9,00,000 vs AMT of ₹6,20,000 in FY 2026–27; it sets off full ₹2,40,000 credit to pay ₹6,60,000.

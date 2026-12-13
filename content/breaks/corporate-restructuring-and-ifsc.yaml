@@ -1,0 +1,1092 @@
+- id: defer-tax-payment-on-eligible-startup-esops
+  slug: defer-tax-payment-on-eligible-startup-esops
+  title: Defer tax payment on eligible startup ESOPs
+  summary: Certain startup employees can defer payment of perquisite tax after share
+    allotment.
+  plain_english: Certain startup employees can defer payment of perquisite tax after
+    share allotment. Applies under Sections 289(3), 391(2) and 392(3) (earlier Sec.
+    192(1C), 191 of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: employer
+  entity_types:
+  - DPIIT Startup
+  - Individual
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Equity & startups
+  personas:
+  - Salaried
+  - Startup founder
+  - Employee shares
+  - Changing jobs
+  act_2025_section: Sections 289(3), 391(2) and 392(3)
+  act_1961_section: Section 192(1C), 191
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=329
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 329
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=329
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 396
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=396
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Within 14 days of the earliest trigger
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The current employer must be an eligible startup and the perquisite must arise
+    from specified securities or sweat equity shares. Pay tax within 14 days of the
+    earliest of the sale, leaving that employer, or 60 months after the end of the
+    relevant tax year.
+  how_to_claim:
+  - Keep the allotment, payroll and departure or sale dates and check when tax becomes
+    due.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+- id: esop-capital-gains-basis-after-salary-taxation
+  slug: esop-capital-gains-basis-after-salary-taxation
+  title: ESOP capital gains basis after salary taxation
+  summary: Fair market value already used for a qualifying taxable ESOP perquisite
+    can be the share’s cost for later capital gains.
+  plain_english: Fair market value already used for a qualifying taxable ESOP perquisite
+    can be the share’s cost for later capital gains. Applies under Section 73, securities
+    taxed as a salary perquisite (earlier Sec. 49(2AA) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: employer
+  entity_types:
+  - Individual
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Equity & startups
+  personas:
+  - Salaried
+  - Employee shares
+  act_2025_section: Section 73, securities taxed as a salary perquisite
+  act_1961_section: Section 49(2AA)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=118
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 118
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=118
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 15
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=15
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Perquisite fair market value
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The share or security must be covered by the salary perquisite and statutory cost
+    rules.
+  how_to_claim:
+  - Keep the exercise date, valuation, payroll statement and eventual sale records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+- id: share-buyback-under-the-2026-capital-gains-rules
+  slug: share-buyback-under-the-2026-capital-gains-rules
+  title: Share buyback under the 2026 capital gains rules
+  summary: Covered buybacks now use a capital gains computation. Specified promoter
+    shareholders may face an additional charge.
+  plain_english: Covered buybacks now use a capital gains computation. Specified promoter
+    shareholders may face an additional charge. Applies under Section 69, as substituted
+    by Finance Act 2026.
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Equity & startups
+  personas:
+  - Investor
+  act_2025_section: Section 69, as substituted by Finance Act 2026
+  official_source_url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=42
+  sources:
+  - title: Finance Act, 2026 · Gazette of India, p. 42
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=42
+    authority: Gazette of India
+    doc_type: Finance Act
+  - title: Finance Act, 2026 · Gazette of India, p. 43
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=43
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Net gain after eligible cost
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The purchase and securities must be covered. Distinguish promoter status and the
+    relevant short- or long-term rate.
+  how_to_claim:
+  - Check buyback dates and status and retain share acquisition and consideration
+    records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+- id: transfer-capital-assets-between-a-parent-and-wholly-owned-subsidiary
+  slug: transfer-capital-assets-between-a-parent-and-wholly-owned-subsidiary
+  title: Transfer capital assets between a parent and wholly owned subsidiary
+  summary: Certain parent-to-subsidiary and reverse capital-asset transfers are outside
+    the immediate capital gains charge.
+  plain_english: Certain parent-to-subsidiary and reverse capital-asset transfers
+    are outside the immediate capital gains charge. Applies under Section 70(1)(c)–(d)
+    (earlier Sec. 47(iv), 47(v) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Section 70(1)(c)–(d)
+  act_1961_section: Section 47(iv), 47(v)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 109
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Complete ownership and Indian-company conditions apply. Stock-in-trade and later
+    withdrawal of relief require separate checks.
+  how_to_claim:
+  - Keep control and asset records and monitor the statutory clawback period.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: transfer-capital-assets-in-a-qualifying-amalgamation
+  slug: transfer-capital-assets-in-a-qualifying-amalgamation
+  title: Transfer capital assets in a qualifying amalgamation
+  summary: A qualifying amalgamating company can transfer capital assets without an
+    immediate capital gains charge.
+  plain_english: A qualifying amalgamating company can transfer capital assets without
+    an immediate capital gains charge. Applies under Section 70(1)(e) (earlier Sec.
+    47(vi) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Section 70(1)(e)
+  act_1961_section: Section 47(vi)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 109
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The amalgamated company must be an Indian company and the amalgamation must meet
+    the definition.
+  how_to_claim:
+  - Retain the scheme, approvals and carryover asset schedules.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: share-exchange-in-a-qualifying-amalgamation
+  slug: share-exchange-in-a-qualifying-amalgamation
+  title: Share exchange in a qualifying amalgamation
+  summary: A shareholder who receives qualifying shares in exchange can preserve basis
+    instead of realising a gain at that stage.
+  plain_english: A shareholder who receives qualifying shares in exchange can preserve
+    basis instead of realising a gain at that stage. Applies under Sections 70(1)(f),
+    73 (earlier Sec. 47(vii) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Sections 70(1)(f), 73
+  act_1961_section: Section 47(vii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 109
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 118
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=118
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The amalgamated company must be Indian and the consideration and share allotment
+    must qualify.
+  how_to_claim:
+  - Keep exchange and original share cost and acquisition dates.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: indian-shares-transferred-in-a-qualifying-foreign-amalgamation
+  slug: indian-shares-transferred-in-a-qualifying-foreign-amalgamation
+  title: Indian shares transferred in a qualifying foreign amalgamation
+  summary: Certain foreign amalgamations transferring interests connected with India
+    can avoid immediate Indian capital gains.
+  plain_english: Certain foreign amalgamations transferring interests connected with
+    India can avoid immediate Indian capital gains. Applies under Section 70(1)(g)–(h)
+    (earlier Sec. 47(via), 47(viab) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Section 70(1)(g)–(h)
+  act_1961_section: Section 47(via), 47(viab)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 109
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=109
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 110
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=110
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Ownership continuity and foreign-country non-taxation conditions differ by clause
+    and asset.
+  how_to_claim:
+  - Document shareholder continuity and foreign treatment against the applicable clause.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-6
+- id: transfer-an-undertaking-in-a-qualifying-demerger
+  slug: transfer-an-undertaking-in-a-qualifying-demerger
+  title: Transfer an undertaking in a qualifying demerger
+  summary: Qualifying demerger assets and share issuance can pass without immediate
+    capital gains.
+  plain_english: Qualifying demerger assets and share issuance can pass without immediate
+    capital gains. Applies under Sections 70(1)(j)–(k), 73 (earlier Sec. 47(vib),
+    47(vid) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Sections 70(1)(j)–(k), 73
+  act_1961_section: Section 47(vib), 47(vid)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=110
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 110
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=110
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - An Indian resulting company and compliance with statutory demerger conditions
+    are generally required.
+  how_to_claim:
+  - Keep asset allocation, scheme approvals and both companies’ tax records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: allocate-your-share-cost-after-a-demerger
+  slug: allocate-your-share-cost-after-a-demerger
+  title: Allocate your share cost after a demerger
+  summary: Shareholders divide the original cost between resulting and continuing
+    company shares using the statutory ratio.
+  plain_english: Shareholders divide the original cost between resulting and continuing
+    company shares using the statutory ratio. Applies under Section 73, demerger share
+    cost table (earlier Sec. 49(2C), 49(2D) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - Individual
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Equity & startups
+  personas:
+  - Investor
+  act_2025_section: Section 73, demerger share cost table
+  act_1961_section: Section 49(2C), 49(2D)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=120
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 120
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=120
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 121
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=121
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Statutory net-book-value ratio
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Applies to a qualifying demerger and requires the relevant book-value information.
+  how_to_claim:
+  - Use the company’s demerger tax allocation and keep the original lot costs.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: indian-linked-interests-in-a-qualifying-foreign-demerger
+  slug: indian-linked-interests-in-a-qualifying-foreign-demerger
+  title: Indian-linked interests in a qualifying foreign demerger
+  summary: Select foreign demergers can transfer qualifying Indian-linked shares without
+    realising immediate Indian gains.
+  plain_english: Select foreign demergers can transfer qualifying Indian-linked shares
+    without realising immediate Indian gains. Applies under Section 70(1)(l)–(m) (earlier
+    Sec. 47(vic), 47(vicc) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Section 70(1)(l)–(m)
+  act_1961_section: Section 47(vic), 47(vicc)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=110
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 110
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=110
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Statutory shareholder continuity and no gains charge in the foreign jurisdiction
+    apply.
+  how_to_claim:
+  - Keep the approved scheme, ownership data and foreign tax support.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-6
+- id: incorporate-a-partnership-without-immediate-capital-gains
+  slug: incorporate-a-partnership-without-immediate-capital-gains
+  title: Incorporate a partnership without immediate capital gains
+  summary: Eligible succession from a partnership to an Indian company can preserve
+    capital gains basis.
+  plain_english: Eligible succession from a partnership to an Indian company can preserve
+    capital gains basis. Applies under Section 70(1)(zd) (earlier Sec. 47(xiii) of
+    1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - DPIIT Startup
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Partnership Firm
+  topics:
+  - Equity & startups
+  personas:
+  - Startup founder
+  act_2025_section: Section 70(1)(zd)
+  act_1961_section: Section 47(xiii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=112
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 112
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=112
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Assets and liabilities, proportionate shareholding, consideration and continuity
+    conditions apply.
+  how_to_claim:
+  - Review the restructuring documents and track post-transfer ownership.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: convert-a-qualifying-company-to-an-llp
+  slug: convert-a-qualifying-company-to-an-llp
+  title: Convert a qualifying company to an LLP
+  summary: A qualifying private or unlisted public company to LLP conversion can receive
+    transfer relief.
+  plain_english: A qualifying private or unlisted public company to LLP conversion
+    can receive transfer relief. Applies under Section 70(1)(ze) (earlier Sec. 47(xiiib)
+    of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: ca
+  entity_types:
+  - DPIIT Startup
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Partnership Firm
+  topics:
+  - Equity & startups
+  personas:
+  - Startup founder
+  act_2025_section: Section 70(1)(ze)
+  act_1961_section: Section 47(xiiib)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=112
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 112
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=112
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 113
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Entity size, partner continuity, consideration and accumulated-profit conditions
+    are strict.
+  how_to_claim:
+  - Track asset, partner and profit records before conversion and through the holding
+    period.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: incorporate-a-sole-proprietorship-without-immediate-capital-gains
+  slug: incorporate-a-sole-proprietorship-without-immediate-capital-gains
+  title: Incorporate a sole proprietorship without immediate capital gains
+  summary: A sole proprietor moving a business into a company may defer the transfer
+    charge.
+  plain_english: A sole proprietor moving a business into a company may defer the
+    transfer charge. Applies under Section 70(1)(zf) (earlier Sec. 47(xiv) of 1961
+    Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - DPIIT Startup
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Equity & startups
+  personas:
+  - Startup founder
+  act_2025_section: Section 70(1)(zf)
+  act_1961_section: Section 47(xiv)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 113
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Qualifying assets and liabilities must move, shareholding must be maintained and
+    only permitted consideration is allowed.
+  how_to_claim:
+  - Keep the succession agreement, shares issued and ownership history.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: convert-eligible-bonds-or-debentures-into-shares
+  slug: convert-eligible-bonds-or-debentures-into-shares
+  title: Convert eligible bonds or debentures into shares
+  summary: Covered bond or debenture conversion can be excluded from immediate capital
+    gains.
+  plain_english: Covered bond or debenture conversion can be excluded from immediate
+    capital gains. Applies under Section 70(1)(z)–(za) (earlier Sec. 47(x), 47(xa)
+    of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Section 70(1)(z)–(za)
+  act_1961_section: Section 47(x), 47(xa)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 111
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain on conversion
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The instrument and conversion must match the relevant clause. Later share sale
+    uses its own cost rules.
+  how_to_claim:
+  - Save the original allotment, conversion ratio and cost history.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: convert-preference-shares-into-equity-shares
+  slug: convert-preference-shares-into-equity-shares
+  title: Convert preference shares into equity shares
+  summary: Qualifying preference share conversion by the same company is outside immediate
+    capital gains.
+  plain_english: Qualifying preference share conversion by the same company is outside
+    immediate capital gains. Applies under Section 70(1)(zb) (earlier Sec. 47(xb)
+    of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Section 70(1)(zb)
+  act_1961_section: Section 47(xb)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 111
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain on conversion
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The conversion must be into that company’s equity under the specified rule.
+  how_to_claim:
+  - Record cost, conversion ratio and dates for the eventual sale.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: securities-lending-under-a-qualifying-scheme
+  slug: securities-lending-under-a-qualifying-scheme
+  title: Securities lending under a qualifying scheme
+  summary: A covered securities lending transaction is treated as outside the immediate
+    transfer charge.
+  plain_english: A covered securities lending transaction is treated as outside the
+    immediate transfer charge. Applies under Section 70(1)(zg) (earlier Sec. 47(xv)
+    of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Section 70(1)(zg)
+  act_1961_section: Section 47(xv)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 113
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain on lending transfer
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The agreement and lending scheme must satisfy the statutory SEBI or RBI conditions.
+    Lending fees are separate.
+  how_to_claim:
+  - Preserve the lending and return confirmations and original lots.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: exchange-qualifying-spv-shares-for-business-trust-units
+  slug: exchange-qualifying-spv-shares-for-business-trust-units
+  title: Exchange qualifying SPV shares for business trust units
+  summary: A qualifying exchange of special-purpose vehicle shares for units may avoid
+    immediate capital gains.
+  plain_english: A qualifying exchange of special-purpose vehicle shares for units
+    may avoid immediate capital gains. Applies under Section 70(1)(zi) (earlier Sec.
+    47(xvii) of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  - Trust / RNPO
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Section 70(1)(zi)
+  act_1961_section: Section 47(xvii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 113
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The trust and consideration must fit the statute. A subsequent unit sale can trigger
+    tax.
+  how_to_claim:
+  - Keep the share exchange agreement and basis allocated to your units.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+  - ITR-7
+- id: exchange-units-in-a-qualifying-mutual-fund-scheme-merger
+  slug: exchange-units-in-a-qualifying-mutual-fund-scheme-merger
+  title: Exchange units in a qualifying mutual fund scheme merger
+  summary: A covered scheme consolidation may exchange units without realising capital
+    gains.
+  plain_english: A covered scheme consolidation may exchange units without realising
+    capital gains. Applies under Section 70(1)(zj) (earlier Sec. 47(xviii) of 1961
+    Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Equity & startups
+  personas:
+  - Investor
+  act_2025_section: Section 70(1)(zj)
+  act_1961_section: Section 47(xviii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 113
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The consolidating and consolidated scheme types and consideration must meet the
+    statute.
+  how_to_claim:
+  - Keep the scheme announcement, unit conversion ratio and original cost records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+- id: consolidation-of-plans-in-a-mutual-fund-scheme
+  slug: consolidation-of-plans-in-a-mutual-fund-scheme
+  title: Consolidation of plans in a mutual fund scheme
+  summary: Qualifying plan consolidation within a mutual fund scheme can preserve
+    tax basis.
+  plain_english: Qualifying plan consolidation within a mutual fund scheme can preserve
+    tax basis. Applies under Section 70(1)(zk) (earlier Sec. 47(xix) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Equity & startups
+  personas:
+  - Investor
+  act_2025_section: Section 70(1)(zk)
+  act_1961_section: Section 47(xix)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 113
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=113
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate gain if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - This rule covers the statutory consolidation of plans. A voluntary redemption
+    or switch can be a separate transaction.
+  how_to_claim:
+  - Keep the fund notice and establish the original lot holding dates.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+  - ITR-3
+- id: startup-ownership-exception-for-eligible-losses
+  slug: startup-ownership-exception-for-eligible-losses
+  title: Startup ownership exception for eligible losses
+  summary: A qualifying startup can retain eligible losses despite some shareholding
+    changes.
+  plain_english: A qualifying startup can retain eligible losses despite some shareholding
+    changes. Applies under Section 120(3)(b) (earlier Sec. 79 of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - DPIIT Startup
+  - MSME / Udyam
+  - Sole Proprietorship
+  topics:
+  - Equity & startups
+  personas:
+  - Startup founder
+  act_2025_section: Section 120(3)(b)
+  act_1961_section: Section 79
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=157
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 157
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=157
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 158
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=158
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Preserves eligible business losses
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The eligible startup loss must arise within ten tax years beginning in the incorporation
+    year. All shareholders who held voting shares on the last day of the loss year
+    must still hold those shares on the last day of the year of set-off.
+  how_to_claim:
+  - Reconcile shareholder registers for each loss and claim year.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+- id: preserve-eligible-losses-in-a-qualifying-amalgamation
+  slug: preserve-eligible-losses-in-a-qualifying-amalgamation
+  title: Preserve eligible losses in a qualifying amalgamation
+  summary: Some amalgamations carry tax losses and unabsorbed depreciation to the
+    resulting company.
+  plain_english: Some amalgamations carry tax losses and unabsorbed depreciation to
+    the resulting company. Applies under Section 116 (earlier Sec. 72A of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Section 116
+  act_1961_section: Section 72A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=150
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 150
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=150
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 153
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=153
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Specified loss and depreciation balance
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Eligible business, asset holding, continuing business and prescribed conditions
+    can apply.
+  how_to_claim:
+  - Keep loss history and track compliance after amalgamation.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6
+- id: allocate-losses-and-depreciation-in-a-demerger
+  slug: allocate-losses-and-depreciation-in-a-demerger
+  title: Allocate losses and depreciation in a demerger
+  summary: Eligible demergers can move losses to the resulting company or allocate
+    a qualifying shared balance.
+  plain_english: Eligible demergers can move losses to the resulting company or allocate
+    a qualifying shared balance. Applies under Section 116, demerger allocation (earlier
+    Sec. 72A of 1961 Act).
+  status: active
+  regime: special_rules
+  kind: timing_deferral
+  done_by: ca
+  entity_types:
+  - Domestic Company
+  - LLP
+  - MSME / Udyam
+  topics:
+  - Equity & startups
+  personas:
+  - Self-employed
+  act_2025_section: Section 116, demerger allocation
+  act_1961_section: Section 72A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=150
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 150
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=150
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 153
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=153
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Attributable or proportionate losses
+  deadline_code: oct_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Directly attributable amounts and shared losses use different statutory treatments.
+  how_to_claim:
+  - Reconcile undertaking balances and the statutory allocation basis.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-3
+  - ITR-5
+  - ITR-6

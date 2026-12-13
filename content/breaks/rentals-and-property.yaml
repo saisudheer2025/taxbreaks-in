@@ -1,0 +1,557 @@
+- id: rental-loan-interest
+  slug: rental-loan-interest
+  title: Interest on a let-out property
+  summary: Eligible borrowing interest may be deducted when calculating rental-property
+    income.
+  plain_english: Eligible borrowing interest may be deducted when calculating rental-property
+    income. Applies under Section 22(1)(b) (earlier Sec. 24(b) of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Landlord
+  act_2025_section: Section 22(1)(b)
+  act_1961_section: Section 24(b)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  sources:
+  - title: Income-tax Act, 2025 · Section 22(1)(b)
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible interest (Subject to loss rules)
+  deadline_code: jul_31
+  when_to_act: Claim on your return for tax year 2026–27. Check the filing due date
+    for your case.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Interest on qualifying borrowed capital for a let-out property is allowed in computing
+    house-property income. The regimes have different rules for house-property losses
+    and their use against other income.
+  how_to_claim:
+  - Keep the lender’s interest certificate and calculate each property separately
+    before applying loss rules.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: municipal-taxes-paid-on-a-let-out-property
+  slug: municipal-taxes-paid-on-a-let-out-property
+  title: Municipal taxes paid on a let-out property
+  summary: Qualifying local authority property taxes paid by the owner reduce the
+    rental annual value before the 30% deduction.
+  plain_english: Qualifying local authority property taxes paid by the owner reduce
+    the rental annual value before the 30% deduction. Applies under Section 21(3)
+    (earlier Sec. 23 of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Landlord
+  act_2025_section: Section 21(3)
+  act_1961_section: Section 23
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 47
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Actual eligible amount
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The owner must actually pay the relevant amount in the tax year and meet the annual-value
+    provisions.
+  how_to_claim:
+  - Keep the local tax bill and dated receipt.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: rental-vacancy-adjustment
+  slug: rental-vacancy-adjustment
+  title: Rental vacancy adjustment
+  summary: A vacancy can reduce annual value below the normal rent expectation when
+    the statutory conditions apply.
+  plain_english: A vacancy can reduce annual value below the normal rent expectation
+    when the statutory conditions apply. Applies under Section 21(2), vacancy rule
+    (earlier Sec. 23(1)(c) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Landlord
+  act_2025_section: Section 21(2), vacancy rule
+  act_1961_section: Section 23(1)(c)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 47
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Actual rent if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The property must be let and the lower rent must result from qualifying vacancy.
+  how_to_claim:
+  - Keep tenancy, vacancy and actual collection records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: exclude-qualifying-unrealised-rent
+  slug: exclude-qualifying-unrealised-rent
+  title: Exclude qualifying unrealised rent
+  summary: Rent you could not recover may be excluded from actual rent for annual-value
+    computation.
+  plain_english: Rent you could not recover may be excluded from actual rent for annual-value
+    computation. Applies under Section 21(4); Rule 21 (earlier Sec. 23(1), Rule 4
+    of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Landlord
+  act_2025_section: Section 21(4); Rule 21
+  act_1961_section: Section 23(1), Rule 4
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 47
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Rules, 2026 · CBDT, p. 19
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=19
+    authority: CBDT / ITD
+    doc_type: Rules
+  - title: Notified Income-tax Rules, 2026 · CBDT
+    url: https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf
+    authority: CBDT / ITD
+    doc_type: Rules
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible unpaid rent
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The tenancy must be genuine, and the tenant must have vacated or face steps to
+    evict them. They cannot occupy another property of yours. Take reasonable legal
+    recovery steps or show the Assessing Officer they would be futile. Later recovery
+    may become taxable.
+  how_to_claim:
+  - Retain the rent ledger, notices and recovery history.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: deduction-on-rent-arrears-or-recovered-unrealised-rent
+  slug: deduction-on-rent-arrears-or-recovered-unrealised-rent
+  title: Deduction on rent arrears or recovered unrealised rent
+  summary: When covered arrears or unrealised rent are later received, a flat deduction
+    applies.
+  plain_english: When covered arrears or unrealised rent are later received, a flat
+    deduction applies. Applies under Section 23 (earlier Sec. 25A of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Landlord
+  act_2025_section: Section 23
+  act_1961_section: Section 25A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=48
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 48
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=48
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: 30% of qualifying receipt
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The deduction can apply even if the recipient no longer owns the property in the
+    receipt year.
+  how_to_claim:
+  - Report eligible rent recovery in the year received and claim the 30% deduction
+    once.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: rental-income-for-owners-with-definite-shares
+  slug: rental-income-for-owners-with-definite-shares
+  title: Rental income for owners with definite shares
+  summary: Co-owners with definite and ascertainable shares report their shares separately.
+  plain_english: Co-owners with definite and ascertainable shares report their shares
+    separately. Applies under Section 24 (earlier Sec. 26 of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Landlord
+  act_2025_section: Section 24
+  act_1961_section: Section 26
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=48
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 48
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=48
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Owner’s share separately assessed
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Ownership shares must be ascertainable. Income from the property is calculated
+    under the house-property rules before allocation.
+  how_to_claim:
+  - Keep the title deed and divide the income and deductions consistently.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: pre-construction-interest-on-a-let-out-property
+  slug: pre-construction-interest-on-a-let-out-property
+  title: Pre-construction interest on a let-out property
+  summary: Qualifying interest from before the acquisition or construction year can
+    be spread from the completion or acquisition year.
+  plain_english: Qualifying interest from before the acquisition or construction year
+    can be spread from the completion or acquisition year. Applies under Section 22(1)(c),
+    prior interest (earlier Sec. 24(b) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Landlord
+  act_2025_section: Section 22(1)(c), prior interest
+  act_1961_section: Section 24(b)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 47
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Five yearly instalments
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Apply the formula, timing and interest limits relevant to the property and regime.
+  how_to_claim:
+  - Get year-by-year loan interest and retain the completion or acquisition date.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: offset-house-property-loss-against-other-income
+  slug: offset-house-property-loss-against-other-income
+  title: Offset house-property loss against other income
+  summary: The old regime permits a limited cross-head set-off for qualifying house-property
+    loss.
+  plain_english: The old regime permits a limited cross-head set-off for qualifying
+    house-property loss. Applies under Sections 109(1)(b), 202(2)(b)(ii) (earlier
+    Sec. 71(3A) of 1961 Act).
+  status: active
+  regime: old
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Landlord
+  act_2025_section: Sections 109(1)(b), 202(2)(b)(ii)
+  act_1961_section: Section 71(3A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=148
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 148
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=148
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to ₹2,00,000
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Compute all property income and loss first. The new regime disallows the cross-head
+    set-off.
+  how_to_claim:
+  - Complete the property and current-year set-off schedules.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-2
+- id: carry-forward-old-regime-house-property-loss
+  slug: carry-forward-old-regime-house-property-loss
+  title: Carry forward old-regime house-property loss
+  summary: Eligible unused property loss may be carried forward to offset future house-property
+    income.
+  plain_english: Eligible unused property loss may be carried forward to offset future
+    house-property income. Applies under Section 110 (earlier Sec. 71B of 1961 Act).
+  status: active
+  regime: old
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Landlord
+  act_2025_section: Section 110
+  act_1961_section: Section 71B
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=148
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 148
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=148
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 227
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to eight tax years
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The unused loss can offset house-property income for up to eight following tax
+    years. If switching regimes, check Section 202 for losses attributable to deductions
+    the new regime disallows.
+  how_to_claim:
+  - Record the unabsorbed amount and track its use year by year.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default
+    New Tax Regime.
+  itr_forms:
+  - ITR-2
+- id: property-you-occupy-for-your-own-business
+  slug: property-you-occupy-for-your-own-business
+  title: Property you occupy for your own business
+  summary: The deemed annual value rules exclude the portion you occupy for a taxable
+    business or profession.
+  plain_english: The deemed annual value rules exclude the portion you occupy for
+    a taxable business or profession. Applies under Section 20(2) (earlier Sec. 22
+    of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Salaried
+  act_2025_section: Section 20(2)
+  act_1961_section: Section 22
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 47
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Outside the house-property charge
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The owner must actually occupy the relevant part for a business or profession
+    whose profits are chargeable to tax.
+  how_to_claim:
+  - Keep evidence of occupied floor area and use and treat business costs separately.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: unsold-property-inventory-before-deemed-rent-applies
+  slug: unsold-property-inventory-before-deemed-rent-applies
+  title: Unsold property inventory before deemed rent applies
+  summary: Qualifying real estate inventory can have nil annual value for a limited
+    period while unlet.
+  plain_english: Qualifying real estate inventory can have nil annual value for a
+    limited period while unlet. Applies under Section 21(5) (earlier Sec. 23(5) of
+    1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Salaried
+  act_2025_section: Section 21(5)
+  act_1961_section: Section 23(5)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 47
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=47
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 41
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=41
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Up to two tax years after completion year
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The property must be held as stock-in-trade and remain unlet. The period runs
+    from the end of the financial year in which the competent authority grants a completion
+    certificate.
+  how_to_claim:
+  - Keep the completion certificate and unit-by-unit inventory and rental records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: expenses-on-taxable-letting-of-plant-or-equipment
+  slug: expenses-on-taxable-letting-of-plant-or-equipment
+  title: Expenses on taxable letting of plant or equipment
+  summary: Certain lets taxed under other sources can qualify for specific asset expense
+    deductions.
+  plain_english: Certain lets taxed under other sources can qualify for specific asset
+    expense deductions. Applies under Section 93(1)(c) (earlier Sec. 57(ii) of 1961
+    Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Rental property
+  personas:
+  - Salaried
+  act_2025_section: Section 93(1)(c)
+  act_1961_section: Section 57(ii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=141
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 141
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=141
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 142
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=142
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Gazette of India, p. 43
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=43
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible repairs, insurance and depreciation
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
+    return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Covers qualifying plant, machinery or furniture letting and some inseparable composite
+    leases. Different rules apply to pure house rent.
+  how_to_claim:
+  - Identify the income head first, then match supported expenses to the statutory
+    cross-references.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates
+    match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2

@@ -1,0 +1,99 @@
+- id: myth-80c-stacking
+  claim: Investing ₹1.5L in PPF and ₹1.5L in ELSS gives a ₹3,00,000 deduction.
+  verdict: 'False'
+  reality: PPF, ELSS, EPF employee contributions, LIC premiums, Sukanya Samriddhi,
+    children's tuition fees, and home loan principal all share a single combined ₹1,50,000
+    cap under Section 123 (earlier 80C).
+  citation: Income-tax Act, 2025 Sec. 123 & Schedule XV (1961 Act Sec. 80C)
+  topics:
+  - Investments
+  - Salary & benefits
+- id: myth-new-regime-80c
+  claim: ELSS, PPF, and LIC still reduce taxable income under the New Tax Regime.
+  verdict: 'False'
+  reality: The New Tax Regime disallows Chapter VIII deductions like 80C/Sec 123,
+    80D/Sec 126, and HRA. Salaried taxpayers still receive the ₹75,000 Standard Deduction
+    (Sec 19(1)), Employer NPS (14% u/s 124(1)-(2)), Central Govt Agniveer contribution
+    (Sec 125(2)), and eligible gratuity/leave encashment exemptions (Sec 19).
+  citation: Income-tax Act, 2025 Sec. 202 (1961 Act Sec. 115BAC)
+  topics:
+  - Investments
+  - Salary & benefits
+- id: myth-rebate-ltcg
+  claim: Under ₹12 lakh total income, Section 156 (87A) makes equity LTCG tax ₹0 too.
+  verdict: 'False'
+  reality: The ₹60,000 rebate under Section 156(2) (earlier 87A) applies strictly
+    to normal slab-rate tax under Section 202(1) and does NOT wipe out special-rate
+    taxes on listed equity STCG (20% u/s 196), equity LTCG above ₹1,25,000 (12.5%
+    u/s 198), or crypto/VDA gains (30% u/s 194).
+  citation: Income-tax Act, 2025 Sec. 156 & Sec. 198 (1961 Act Sec. 87A & 112A)
+  topics:
+  - Investments
+  - Equity & startups
+- id: myth-fake-hra-cash
+  claim: Paying cash rent to parents without actual bank transfers or reporting PAN
+    is safe.
+  verdict: 'False'
+  reality: The Income Tax Department cross-checks AIS/Form 26AS and landlord PANs
+    above ₹1,00,000/year. Parents must actually receive the rent and disclose it as
+    rental income in their ITR.
+  citation: CBDT AIS Cross-Verification & Sec. 11 Schedule III (1961 Act Sec. 10(13A))
+  topics:
+  - Home & rent
+  - Salary & benefits
+- id: myth-44ada-books
+  claim: Freelancers using 44ADA (50% presumptive) can also deduct laptop, rent, and
+    travel separately.
+  verdict: 'False'
+  reality: The 50% presumptive deduction already deems all business expenses (depreciation,
+    rent, software, travel) as allowed—you cannot claim extra business expenses on
+    top.
+  citation: Income-tax Act, 2025 Sec. 58 (1961 Act Sec. 44ADA)
+  topics:
+  - Business & self-employment
+- id: myth-home-loan-combined
+  claim: Home loan principal and home loan interest share one ₹2,00,000 limit.
+  verdict: 'False'
+  reality: 'They are separate in the Old Regime: principal falls inside the ₹1,50,000
+    Section 123 (80C) basket, while self-occupied interest up to ₹2,00,000 falls under
+    Section 22(1)(b) (24(b)). Neither applies to self-occupied homes in the New Regime.'
+  citation: Income-tax Act, 2025 Sec. 22 & Sec. 123 (1961 Act Sec. 24(b) & 80C)
+  topics:
+  - Home & rent
+- id: myth-gift-friends
+  claim: Cash or bank gifts from friends over ₹50,000 are tax-free as personal gifts.
+  verdict: 'False'
+  reality: Gifts from non-relatives exceeding ₹50,000 in aggregate per financial year
+    (outside marriage or inheritance exemptions) are fully taxable as Income from
+    Other Sources.
+  citation: Income-tax Act, 2025 Sec. 92(2)(m) & 92(3) (1961 Act Sec. 56(2)(x))
+  topics:
+  - Gifts & inheritance
+- id: myth-crypto-offset
+  claim: Crypto / VDA losses can offset stock market capital gains or salary income.
+  verdict: 'False'
+  reality: Virtual Digital Asset (VDA) gains are taxed at a flat 30% with zero deductions
+    except cost of acquisition, and VDA losses cannot be set off against any other
+    income or carried forward.
+  citation: Income-tax Act, 2025 Sec. 194 Table Sl. No. 4 (1961 Act Sec. 115BBH)
+  topics:
+  - Investments
+- id: myth-80d-preventive-extra
+  claim: The ₹5,000 preventive health checkup is on top of the ₹25,000 Section 80D
+    limit.
+  verdict: 'False'
+  reality: The ₹5,000 preventive health checkup allowance is subsumed within—not in
+    addition to—the ₹25,000 (or ₹50,000 senior) overall Section 126 / 80D cap.
+  citation: Income-tax Act, 2025 Sec. 126 (1961 Act Sec. 80D)
+  topics:
+  - Health & disability
+- id: myth-zero-tax-no-itr
+  claim: If your TDS was deducted or tax payable is ₹0 after rebate, you never need
+    to file an ITR.
+  verdict: Misleading
+  reality: ITR filing is still mandatory if gross total income before deductions/exemptions
+    exceeds the basic exemption limit, or if you hold foreign assets, paid >₹1L electricity,
+    or want to claim a TDS refund or carry forward capital losses.
+  citation: Income-tax Act, 2025 Sec. 263(1) (1961 Act Sec. 139(1))
+  topics:
+  - Filing & deadlines

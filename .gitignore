@@ -1,0 +1,28 @@
+# Dependencies & Build
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Vercel & Local OS
+.vercel/
+.DS_Store
+Thumbs.db
+
+# Generated Public Artifacts (rebuilt via npm run build:index)
+public/breaks.json
+public/updates.json
+public/skills.json
+public/skills/
+public/breaks.md
+public/llms.txt
+public/tax-calendar-2026-27.ics

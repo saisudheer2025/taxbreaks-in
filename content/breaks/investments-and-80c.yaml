@@ -1,0 +1,1635 @@
+- id: ppf-public-provident-fund
+  slug: ppf-public-provident-fund
+  title: Public Provident Fund (PPF) deposit & tax-free interest
+  summary: Claim up to ₹1,50,000 deduction under Section 123 (80C) in the Old Regime, plus completely tax-free compounding interest and maturity in BOTH regimes.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  topics:
+  - Investments
+  - Retirement & pensions
+  personas:
+  - Salaried
+  - Self-employed
+  - Investor
+  - Retired or 60+
+  act_2025_section: Section 123 + Schedule XV
+  act_1961_section: Section 80C + Section 10(11)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Up to ₹1,50,000 (shared 80C cap) + EEE maturity
+  deadline_code: mar_31
+  who_qualifies:
+  - Resident individuals contributing to their own, spouse's, or child's PPF account (Old Regime for upfront deduction; EEE maturity tax-free in both regimes).
+  how_to_claim:
+  - Deposit before March 31 (ideally before the 5th of the month to maximise monthly interest) and report in Schedule VI-A.
+  watch_out_for:
+  - Shares the single ₹1,50,000 Section 123 (80C) cap with EPF, ELSS, LIC, and home loan principal.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+  - ITR-3
+  - ITR-4
+  compliance_forms:
+  - Rule 205 (Form 12BB)
+  - Schedule VI-A
+  worked_example: If EPF employee deduction is ₹90,000 and tuition fees are ₹60,000, your ₹1,50,000 Sec 123/80C cap is already full—extra PPF gives ₹0 additional deduction.
+  sources:
+  - title: Income-tax Act, 2025 · Section 123 & Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Shared Section 123 limit
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: 'Invest up to ₹1.5L/year in PPF: Old Regime gets the upfront Sec 123 (80C) deduction, while interest and maturity remain tax-free across both regimes.'
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  featured_rank: 30
+  entity_types:
+  - Individual
+  - HUF
+- id: elss-tax-saver-funds
+  slug: elss-tax-saver-funds
+  title: ELSS equity tax-saver mutual funds
+  summary: Equity mutual funds with the shortest 80C lock-in (3 years), offering up to ₹1,50,000 Old Regime deduction under Section 123.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  topics:
+  - Investments
+  personas:
+  - Salaried
+  - Self-employed
+  - Investor
+  act_2025_section: Section 123 + Schedule XV
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Up to ₹1,50,000 (shared 80C cap)
+  deadline_code: mar_31
+  who_qualifies:
+  - Individuals and HUFs opting for the Old Tax Regime.
+  how_to_claim:
+  - Invest in an ELSS fund before March 31 (ensure unit allotment date falls on or before March 31) and claim under Section 123 / 80C.
+  watch_out_for:
+  - Redemption gains after 3 years are taxed as equity LTCG (12.5% above the ₹1,25,000 annual exemption).
+  sources:
+  - title: Income-tax Act, 2025 · Section 123 & Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Shared Section 123 limit
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Equity mutual funds with a 3-year lock-in qualify inside the ₹1,50,000 Old Regime Sec 123 (80C) limit—offering the shortest lock-in in the 80C basket.
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  featured_rank: 31
+  worked_example: Investing ₹1,50,000 in an ELSS mutual fund (3-year lock-in) uses the ₹1,50,000 Section 123 basket in Old Regime, saving ₹46,800 in the 30% + cess bracket.
+- id: epf-employee-contribution-80c
+  slug: epf-employee-contribution-80c
+  title: Employee Provident Fund (EPF / VPF) contribution
+  summary: Your 12% salary contribution to EPF (and VPF) qualifies up to ₹1,50,000 under Section 123 (80C) in the Old Regime; interest up to ₹2.5L/year is exempt.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: employer
+  topics:
+  - Salary & benefits
+  - Retirement & pensions
+  personas:
+  - Salaried
+  act_2025_section: Section 123 + Schedule XV
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Up to ₹1,50,000 (shared 80C cap)
+  deadline_code: mar_31
+  who_qualifies:
+  - Salaried employees contributing to a recognised Provident Fund (EPF/VPF).
+  how_to_claim:
+  - Automatically reflected by your employer in Form 16 under Section 80C / 123.
+  watch_out_for:
+  - Interest on employee EPF+VPF contributions exceeding ₹2,50,000 per year is taxable.
+  sources:
+  - title: Income-tax Act, 2025 · Section 123 & Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Shared Section 123 limit
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Your monthly PF salary deduction counts toward the ₹1.5L Old Regime 80C basket, while interest on annual employee contributions up to ₹2.5L stays exempt after 5 years of service.
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  featured_rank: 32
+  entity_types:
+  - Individual
+  - HUF
+  worked_example: An employee with ₹1,08,000 annual EPF contribution via payroll claims ₹1,08,000 u/s 123 first (Old Regime), leaving ₹42,000 remaining room for PPF or ELSS under the ₹1,50,000 shared cap.
+- id: sukanya-samriddhi-yojana
+  slug: sukanya-samriddhi-yojana
+  title: Sukanya Samriddhi Yojana (SSY) for girl child
+  summary: High-yield government-backed EEE savings account for a girl child below age 10, qualifying for up to ₹1,50,000 under Section 123 (80C).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  topics:
+  - Family & education
+  - Investments
+  personas:
+  - Parent or guardian
+  - Investor
+  act_2025_section: Section 123 + Schedule XV
+  act_1961_section: Section 80C + Section 10(11A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Up to ₹1,50,000 (shared 80C cap) + EEE
+  deadline_code: mar_31
+  who_qualifies:
+  - Parents or legal guardians of up to two girl children under age 10 (Old Regime for deduction; interest & maturity exempt in both).
+  how_to_claim:
+  - Open SSY at a bank or India Post and deposit up to ₹1,50,000 before March 31.
+  watch_out_for:
+  - Shares the ₹1,50,000 Section 123 (80C) cap; lock-in runs until the girl reaches age 21 (or marriage after 18).
+  sources:
+  - title: Income-tax Act, 2025 · Section 123 & Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Shared Section 123 limit
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: 'Save up to ₹1.5L/year for a daughter under age 10 with sovereign EEE status: Old Regime 80C deduction upfront and 100% tax-free interest & maturity across both regimes.'
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  featured_rank: 33
+  entity_types:
+  - Individual
+  worked_example: Depositing ₹1,50,000 into a daughter’s Sukanya Samriddhi Account claims ₹1,50,000 u/s 123 (Old Regime) while keeping annual interest and final maturity 100% tax-free (EEE) across both regimes.
+- id: life-insurance-premium-80c
+  slug: life-insurance-premium-80c
+  title: Term & life insurance premium deduction
+  summary: Deduct premiums paid for pure term or life insurance policies for self, spouse, or children up to ₹1,50,000 in the Old Regime.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  - HUF
+  topics:
+  - Investments
+  - Family & education
+  personas:
+  - Salaried
+  - Self-employed
+  - Parent or guardian
+  act_2025_section: Section 123 + Schedule XV
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Up to ₹1,50,000 (10% sum assured cap)
+  deadline_code: mar_31
+  who_qualifies:
+  - Individuals and HUFs in the Old Tax Regime paying life/term premiums for self, spouse, or children.
+  how_to_claim:
+  - Retain insurer premium receipts and verify annual premium does not exceed 10% of sum assured.
+  watch_out_for:
+  - High-premium non-ULIP policies (>₹5L/year) and ULIPs (>₹2.5L/year) lose maturity tax exemption.
+  sources:
+  - title: Income-tax Act, 2025 · Section 123 & Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Shared Section 123 limit
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Term and traditional life policy premiums for you, your spouse, or children count inside the Old Regime ₹1.5L 80C cap (subject to sum-assured rules).
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  featured_rank: 34
+  worked_example: Paying ₹1,20,000 premium on a policy with ₹10,00,000 sum assured caps the Old-Regime Section 123 deduction at 10% of sum assured = ₹1,00,000 (₹20,000 disallowed).
+- id: nps-additional-80ccd1b
+  slug: nps-additional-80ccd1b
+  title: Additional NPS Tier-I deduction (₹50,000 extra)
+  summary: Exclusive ₹50,000 Old Regime deduction for voluntary NPS Tier-I contributions over and above the ₹1,50,000 Section 123 (80C) limit.
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  topics:
+  - Retirement & pensions
+  - Investments
+  personas:
+  - Salaried
+  - Self-employed
+  - Investor
+  act_2025_section: Section 124(3)–(4)
+  act_1961_section: Section 80CCD(1B)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=160
+  cap_group_id: IN_NPS_80CCD1B_50K
+  max_claim_amount_inr: 50000
+  max_tax_savings_top_slab_inr: 15600
+  amount_label: Up to ₹50,000 above 80C
+  deadline_code: mar_31
+  who_qualifies:
+  - Any individual subscriber (salaried or self-employed) contributing to NPS Tier-I under the Old Tax Regime.
+  how_to_claim:
+  - Contribute via eNPS/POP before March 31 and keep the Tier-I transaction receipt for ITR Schedule VI-A.
+  watch_out_for:
+  - Not allowed in the New Tax Regime (only employer NPS under 80CCD(2) is allowed in New Regime).
+  sources:
+  - title: Income-tax Act, 2025 · Section 124(3)–(4)
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=160
+    authority: Gazette of India
+    doc_type: Bare Act
+  plain_english: Extra ₹50,000 deduction solely for your own Tier-I NPS (or NPS Vatsalya) contributions in the Old Regime—sitting completely above the ₹1.5L 80C ceiling.
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  featured_rank: 35
+  entity_types:
+  - Individual
+  - HUF
+  worked_example: An Old-Regime salaried filer who already exhausted ₹1,50,000 u/s 123 contributes ₹50,000 extra to Tier-I NPS u/s 124(3), cutting taxable income by ₹50,000 and saving ₹15,600 at 30% + cess.
+- id: section-80c
+  slug: section-80c
+  title: Investments under 80C
+  summary: EPF, PPF, ELSS, eligible tuition fees and some life insurance premiums share one annual limit.
+  plain_english: EPF, PPF, ELSS, eligible tuition fees and some life insurance premiums share one annual limit. Applies under Section 123 & Schedule XV (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - HUF
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  - Hindu undivided family (HUF)
+  act_2025_section: Section 123 & Schedule XV
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+  sources:
+  - title: Income-tax Act, 2025 · Section 123 & Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: ₹1,50,000 (Shared annual deduction)
+  deadline_code: mar_31
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Individuals and HUFs may deduct qualifying payments and deposits, subject to the conditions for each instrument. You can claim only one combined annual limit, even if you use several products.
+  how_to_claim:
+  - Check Schedule XV for qualifying payments, collect statements or receipts and add up the eligible amounts once.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: tax-saver-deposits
+  slug: tax-saver-deposits
+  title: Five-year tax-saver deposits
+  summary: Specified bank or post-office term deposits can qualify for the shared deduction.
+  plain_english: Specified bank or post-office term deposits can qualify for the shared deduction. Applies under Section 123 & Schedule XV (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Section 123 & Schedule XV
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+  sources:
+  - title: Income-tax Act, 2025 · Section 123 & Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Shared Section 123 limit
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Within ₹1,50,000 (Part of the shared 80C limit)
+  deadline_code: mar_31
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The product must be an eligible five-year deposit under the relevant scheme. Ordinary fixed deposits do not qualify. Interest follows its own tax treatment. This counts toward the shared ₹1,50,000 limit under Section 123.
+  how_to_claim:
+  - Confirm the deposit is designated as tax-saving and retain the deposit receipt.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: national-savings-certificate
+  slug: national-savings-certificate
+  title: National Savings Certificate (NSC)
+  summary: Eligible purchases of notified savings certificates can reduce taxable income.
+  plain_english: Eligible purchases of notified savings certificates can reduce taxable income. Applies under Section 123 & Schedule XV (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Section 123 & Schedule XV
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+  sources:
+  - title: Income-tax Act, 2025 · Section 123 & Schedule XV
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Gazette of India · Shared Section 123 limit
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Within ₹1,50,000 (Part of the shared 80C limit)
+  deadline_code: mar_31
+  when_to_act: Make eligible payments by 31 March 2027 for this tax year.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The certificate must fall under a notified scheme. Accrued interest can have separate reporting and reinvestment treatment. This counts toward the shared ₹1,50,000 limit under Section 123.
+  how_to_claim:
+  - Keep the certificate and reconcile purchases and interest with your post-office records.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: sovereign-gold-bond-maturity
+  slug: sovereign-gold-bond-maturity
+  title: Sovereign Gold Bonds at maturity
+  summary: Eligible Sovereign Gold Bond redemption at maturity is outside the capital gains charge.
+  plain_english: Eligible Sovereign Gold Bond redemption at maturity is outside the capital gains charge. Applies under Section 70(1)(x) (earlier Sec. 47(viic) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Section 70(1)(x)
+  act_1961_section: Section 47(viic)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+  sources:
+  - title: Income-tax Act, 2025 · Section 70(1)(x)
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Finance Act, 2026 · Original issue and maturity requirement
+    url: https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=43
+    authority: Gazette of India
+    doc_type: Finance Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible capital gain (Original issue held to maturity)
+  deadline_code: anytime
+  when_to_act: Check eligibility on redemption at maturity.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Individuals must subscribe at original issue and continuously hold the bond to maturity. Secondary-market purchases and premature redemption fall outside this exemption. Periodic interest is separate.
+  how_to_claim:
+  - Keep your original subscription and maturity redemption records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: public-provident-fund-interest-and-withdrawals
+  slug: public-provident-fund-interest-and-withdrawals
+  title: Public Provident Fund interest and withdrawals
+  summary: Qualifying payments from a statutory or notified provident fund can be excluded.
+  plain_english: Qualifying payments from a statutory or notified provident fund can be excluded. Applies under Schedule II, item 3 (earlier Sec. 10(11) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule II, item 3
+  act_1961_section: Section 10(11)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 500
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=500
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible scheme receipts
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Apply the eligible scheme conditions and distinguish the deposit deduction from maturity or withdrawal treatment.
+  how_to_claim:
+  - Save the account statements and final payout record.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: gold-deposit-bond-and-gold-monetisation-interest
+  slug: gold-deposit-bond-and-gold-monetisation-interest
+  title: Gold Deposit Bond and Gold Monetisation interest
+  summary: Interest on specified Gold Deposit Bonds and Gold Monetisation certificates is excluded.
+  plain_english: Interest on specified Gold Deposit Bonds and Gold Monetisation certificates is excluded. Applies under Schedule II, item 12 (earlier Sec. 10(15)(vi) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: bank_or_broker
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule II, item 12
+  act_1961_section: Section 10(15)(vi)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=502
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 502
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=502
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible interest
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Only the named schemes and eligible deposit certificates qualify. Ordinary gold investment and Sovereign Gold Bond interest are different.
+  how_to_claim:
+  - Check the scheme name and the bank’s interest certificate.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: interest-on-notified-municipal-bonds
+  slug: interest-on-notified-municipal-bonds
+  title: Interest on notified municipal bonds
+  summary: Interest from certain covered local-authority and pooled finance bonds can be tax-free.
+  plain_english: Interest from certain covered local-authority and pooled finance bonds can be tax-free. Applies under Schedule II, item 13 (earlier Sec. 10(15)(vii) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule II, item 13
+  act_1961_section: Section 10(15)(vii)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=502
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 502
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=502
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Notified eligible interest
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The exact bond and conditions must be specified in a government notification.
+  how_to_claim:
+  - Verify the issue notification and retain the broker or issuer statement.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: interest-or-redemption-on-notified-government-savings-instruments
+  slug: interest-or-redemption-on-notified-government-savings-instruments
+  title: Interest or redemption on notified government savings instruments
+  summary: Certain notified government securities, bonds and deposits pay excluded interest, premium or another specified amount.
+  plain_english: Certain notified government securities, bonds and deposits pay excluded interest, premium or another specified amount. Applies under Schedule II, item 11 (earlier Sec. 10(15)(i) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule II, item 11
+  act_1961_section: Section 10(15)(i)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 501
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=501
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Notified eligible payment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The instrument must be covered by a notification and meet its specific conditions or limits.
+  how_to_claim:
+  - Verify the exact issue and notification, then keep the issuer statement.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: legacy-unit-scheme-1964-transfer-gains
+  slug: legacy-unit-scheme-1964-transfer-gains
+  title: Legacy Unit Scheme 1964 transfer gains
+  summary: Transfers of specifically covered Unit Scheme 1964 assets can qualify for the legacy exclusion.
+  plain_english: Transfers of specifically covered Unit Scheme 1964 assets can qualify for the legacy exclusion. Applies under Schedule II, item 14 (earlier Sec. 10(33) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule II, item 14
+  act_1961_section: Section 10(33)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=502
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 502
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=502
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible transfer gain
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The asset must be one of the covered US-64 units and the transfer must meet statutory timing.
+  how_to_claim:
+  - Retain proof of the original units and the transfer record.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: deferred-annuity-contributions
+  slug: deferred-annuity-contributions
+  title: Deferred annuity contributions
+  summary: Eligible deferred annuity payments and certain government salary deductions can count toward the main savings deduction.
+  plain_english: Eligible deferred annuity payments and certain government salary deductions can count toward the main savings deduction. Applies under Schedule XV, para 1(b)–(c) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: employer
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule XV, para 1(b)–(c)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 561
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The contract or salary arrangement must qualify. The government deduction has a specific salary-share limit.
+  how_to_claim:
+  - Keep the contract or certified payroll deduction and verify the qualifying share.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: contributions-to-specified-legacy-unit-linked-plans
+  slug: contributions-to-specified-legacy-unit-linked-plans
+  title: Contributions to specified legacy unit-linked plans
+  summary: Separate legacy UTI and LIC Mutual Fund unit-linked plans are listed as eligible savings payments.
+  plain_english: Separate legacy UTI and LIC Mutual Fund unit-linked plans are listed as eligible savings payments. Applies under Schedule XV, para 1(j)–(k) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule XV, para 1(j)–(k)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 561
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=561
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 562
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The specific named plan and covered individual or HUF member conditions apply.
+  how_to_claim:
+  - Check the precise plan name and keep contribution receipts.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: notified-housing-savings-deposits
+  slug: notified-housing-savings-deposits
+  title: Notified housing savings deposits
+  summary: A qualifying National Housing Bank or other notified housing deposit can count toward the savings deduction.
+  plain_english: A qualifying National Housing Bank or other notified housing deposit can count toward the savings deduction. Applies under Schedule XV, para 1(o)–(p) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule XV, para 1(o)–(p)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 562
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The scheme must be notified and the institution and deposit must meet the statutory description.
+  how_to_claim:
+  - Verify the notification and retain deposit evidence.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: notified-nabard-bonds
+  slug: notified-nabard-bonds
+  title: Notified NABARD bonds
+  summary: Subscription to a qualifying notified NABARD bond can count toward the eligible savings deduction.
+  plain_english: Subscription to a qualifying notified NABARD bond can count toward the eligible savings deduction. Applies under Schedule XV, para 1(t) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule XV, para 1(t)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 562
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The issue must be notified. Holding or redemption conditions may affect the treatment of a later receipt.
+  how_to_claim:
+  - Match the issue to the relevant notification and keep the subscription statement.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: five-year-post-office-time-deposit
+  slug: five-year-post-office-time-deposit
+  title: Five-year Post Office Time Deposit
+  summary: The five-year post-office time deposit is a separately listed qualifying savings scheme.
+  plain_english: The five-year post-office time deposit is a separately listed qualifying savings scheme. Applies under Schedule XV, para 1(v) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule XV, para 1(v)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 562
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=562
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 563
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=563
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The deposit must be under the covered Post Office Time Deposit rules. Early withdrawal can affect prior deductions.
+  how_to_claim:
+  - Keep the opening statement and holding records.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: specified-central-government-employee-pension-account
+  slug: specified-central-government-employee-pension-account
+  title: Specified Central Government employee pension account
+  summary: Contributions to a specifically notified employee pension account may be eligible.
+  plain_english: Contributions to a specifically notified employee pension account may be eligible. Applies under Schedule XV, para 1(w) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule XV, para 1(w)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=563
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 563
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=563
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The account must satisfy the notification and minimum term requirements.
+  how_to_claim:
+  - Verify the notification and claim using official pension statements.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: notified-pension-fund-contribution-outside-personal-nps
+  slug: notified-pension-fund-contribution-outside-personal-nps
+  title: Notified pension fund contribution outside personal NPS
+  summary: Contributions under a separately notified eligible pension fund arrangement can qualify for the savings deduction.
+  plain_english: Contributions under a separately notified eligible pension fund arrangement can qualify for the savings deduction. Applies under Schedule XV, para 1(x) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule XV, para 1(x)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=563
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 563
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=563
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The statutory notification and use of income chargeable to tax must be satisfied.
+  how_to_claim:
+  - Check the fund identifier and do not duplicate the contribution in another deduction.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: subscription-to-an-approved-eligible-capital-issue
+  slug: subscription-to-an-approved-eligible-capital-issue
+  title: Subscription to an approved eligible capital issue
+  summary: Specified equity or debenture subscriptions, or units in an eligible issue, may be deductible.
+  plain_english: Specified equity or debenture subscriptions, or units in an eligible issue, may be deductible. Applies under Schedule XV, para 1(z) (earlier Sec. 80C of 1961 Act).
+  status: active
+  regime: old
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Domestic Company
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule XV, para 1(z)
+  act_1961_section: Section 80C
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=563
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 563
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=563
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 159
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=159
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: IN_80C_150K
+  max_claim_amount_inr: 150000
+  max_tax_savings_top_slab_inr: 46800
+  amount_label: Shared ₹1,50,000 cap
+  deadline_code: mar_31
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The public company, financial institution or mutual-fund issue must be officially approved and meet the statutory conditions.
+  how_to_claim:
+  - Verify approval of the exact issue and retain allotment and holding records.
+  watch_out_for:
+  - Available ONLY under the Old Tax Regime—disallowed if you file under the default New Tax Regime.
+  - Shares the single combined ₹1,50,000 annual Section 123 (80C) cap—does not stack above ₹1.5L across other 80C instruments.
+  itr_forms:
+  - ITR-2
+  - ITR-6
+- id: life-insurance-death-benefit
+  slug: life-insurance-death-benefit
+  title: Life insurance death benefit
+  summary: Most qualifying life policy amounts paid on death are excluded from income.
+  plain_english: Most qualifying life policy amounts paid on death are excluded from income. Applies under Schedule II, item 2 (earlier Sec. 10(10D) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule II, item 2
+  act_1961_section: Section 10(10D)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=498
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 498
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=498
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 499
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=499
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible death payment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The death exception generally overrides the premium thresholds. Keyman policies and specified disability-scheme amounts are excluded from this rule.
+  how_to_claim:
+  - Keep a claim settlement identifying the policy and reason for payment.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: non-linked-life-policy-maturity-proceeds
+  slug: non-linked-life-policy-maturity-proceeds
+  title: Non-linked life policy maturity proceeds
+  summary: A qualifying life policy maturity or surrender payment can be exempt.
+  plain_english: A qualifying life policy maturity or surrender payment can be exempt. Applies under Schedule II, item 2, non-ULIP rules (earlier Sec. 10(10D) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule II, item 2, non-ULIP rules
+  act_1961_section: Section 10(10D)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=498
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 498
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=498
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 499
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=499
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible maturity amount
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Issue date, minimum sum assured ratio and—for newer non-linked contracts—the applicable aggregate ₹5 lakh premium condition matter.
+  how_to_claim:
+  - Collect the policy schedule and aggregate premiums before determining the exemption.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: unit-linked-insurance-maturity-proceeds
+  slug: unit-linked-insurance-maturity-proceeds
+  title: Unit-linked insurance maturity proceeds
+  summary: Qualified ULIP payments can be exempt while some higher-premium policies follow capital gains treatment.
+  plain_english: Qualified ULIP payments can be exempt while some higher-premium policies follow capital gains treatment. Applies under Schedule II, item 2, ULIP rules (earlier Sec. 10(10D) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule II, item 2, ULIP rules
+  act_1961_section: Section 10(10D)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=498
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 498
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=498
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 499
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=499
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible maturity amount
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Issue date, premium-to-cover ratio and—for applicable recent ULIPs—aggregate premiums up to ₹2.5 lakh matter.
+  how_to_claim:
+  - Verify issue dates and payments across relevant policies.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: premium-ceiling-exception-for-ifsc-issued-life-policies
+  slug: premium-ceiling-exception-for-ifsc-issued-life-policies
+  title: Premium ceiling exception for IFSC-issued life policies
+  summary: The two aggregate premium ceilings do not apply to a covered IFSC Insurance Office policy.
+  plain_english: The two aggregate premium ceilings do not apply to a covered IFSC Insurance Office policy. Applies under Schedule II, item 2(b) (earlier Sec. 10(10D) of 1961 Act).
+  status: active
+  regime: either
+  kind: exemption
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Schedule II, item 2(b)
+  act_1961_section: Section 10(10D)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=499
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 499
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=499
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible policy payment
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The policy must have been issued on or after 1 April 2025 by an eligible IFSC Insurance Office. Other life policy conditions still apply.
+  how_to_claim:
+  - Confirm the issuing office, policy date and other eligibility criteria.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: use-unused-basic-exemption-against-eligible-capital-gains
+  slug: use-unused-basic-exemption-against-eligible-capital-gains
+  title: Use unused basic exemption against eligible capital gains
+  summary: Residents with low other income can reduce specified gains by the unused basic exemption.
+  plain_english: Residents with low other income can reduce specified gains by the unused basic exemption. Applies under Sections 196(2), 197(2), 198 (earlier Sec. 111A, 112, 112A of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - HUF
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  - Hindu undivided family (HUF)
+  act_2025_section: Sections 196(2), 197(2), 198
+  act_1961_section: Section 111A, 112, 112A
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=220
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 220
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=220
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 221
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=221
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 223
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=223
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Unused basic exemption band
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Resident individuals or HUFs must qualify and use the calculation applicable to that type of gain.
+  how_to_claim:
+  - Compute other taxable income first and apply the available shortfall only once.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: base-rate-on-other-long-term-capital-gains
+  slug: base-rate-on-other-long-term-capital-gains
+  title: Base rate on other long-term capital gains
+  summary: General long-term gains are subject to a separate base rate.
+  plain_english: General long-term gains are subject to a separate base rate. Applies under Section 197(1) (earlier Sec. 112 of 1961 Act).
+  status: active
+  regime: either
+  kind: tax_rate
+  done_by: you
+  entity_types:
+  - Individual
+  - NRI
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Section 197(1)
+  act_1961_section: Section 112
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=221
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 221
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=221
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Generally 12.5%
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Special categories such as Section 198 equity gains, property grandfathering and certain non-resident gains can change the computation.
+  how_to_claim:
+  - Verify asset class and holding period before applying the rate.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: long-term-classification-for-listed-securities
+  slug: long-term-classification-for-listed-securities
+  title: Long-term classification for listed securities
+  summary: Listed securities can qualify for long-term treatment at a shorter holding period than many other assets.
+  plain_english: Listed securities can qualify for long-term treatment at a shorter holding period than many other assets. Applies under Sections 2(101), 197 (earlier Sec. 2(42A) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Sections 2(101), 197
+  act_1961_section: Section 2(42A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=22
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 22
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=22
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 221
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=221
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Ordinarily over 12 months if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Use the definition for the exact asset and check exclusions such as specified mutual funds or covered debt.
+  how_to_claim:
+  - Keep purchase and sale dates, listing status and product classification.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: long-term-classification-for-gold-and-other-assets
+  slug: long-term-classification-for-gold-and-other-assets
+  title: Long-term classification for gold and other assets
+  summary: The ordinary holding test for many other capital assets is 24 months.
+  plain_english: The ordinary holding test for many other capital assets is 24 months. Applies under Sections 2(101), 197 (earlier Sec. 2(42A) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Sections 2(101), 197
+  act_1961_section: Section 2(42A)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=22
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 22
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=22
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 221
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=221
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Ordinarily over 24 months if eligible
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Special rules can apply to certain securities, debt investments and assets whose gains are deemed short-term.
+  how_to_claim:
+  - Verify the asset’s legal classification and use documented holding dates.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: deduct-transfer-expenses-from-capital-gains
+  slug: deduct-transfer-expenses-from-capital-gains
+  title: Deduct transfer expenses from capital gains
+  summary: Specified expenditure wholly and exclusively connected to a transfer can reduce the gain.
+  plain_english: Specified expenditure wholly and exclusively connected to a transfer can reduce the gain. Applies under Section 72(1)(a) (earlier Sec. 48 of 1961 Act).
+  status: active
+  regime: either
+  kind: deduction
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Section 72(1)(a)
+  act_1961_section: Section 48
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=117
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 117
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=117
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible direct sale costs
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Distinguish selling costs from income-tax, securities transaction tax and expenses claimed elsewhere.
+  how_to_claim:
+  - Keep broker, legal and other transfer-related invoices.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: capital-improvements-in-the-assets-cost-base
+  slug: capital-improvements-in-the-assets-cost-base
+  title: Capital improvements in the asset’s cost base
+  summary: Certain capital improvements may increase cost and reduce a gain on sale.
+  plain_english: Certain capital improvements may increase cost and reduce a gain on sale. Applies under Sections 72(1)(b), 90 (earlier Sec. 48, 55 of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Sections 72(1)(b), 90
+  act_1961_section: Section 48, 55
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=117
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 117
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=117
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 135
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=135
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible improvement cost
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Ordinary maintenance and costs already deducted elsewhere do not qualify. Historic acquisition dates can change allowable cost.
+  how_to_claim:
+  - Keep itemised capital works invoices, payment evidence and chronology.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: fair-market-value-basis-for-qualifying-older-assets
+  slug: fair-market-value-basis-for-qualifying-older-assets
+  title: Fair market value basis for qualifying older assets
+  summary: Some assets acquired before April 2001 may elect an eligible market value basis rather than original cost.
+  plain_english: Some assets acquired before April 2001 may elect an eligible market value basis rather than original cost. Applies under Section 90, pre-April 2001 assets (earlier Sec. 55 of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Section 90, pre-April 2001 assets
+  act_1961_section: Section 55
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=135
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 135
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=135
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Eligible 1 April 2001 valuation
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The option and stamp-value limits depend on asset type, including land and buildings.
+  how_to_claim:
+  - Obtain the qualifying date valuation and keep original cost and stamp evidence.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: grandfathered-cost-for-eligible-pre-2018-listed-equity
+  slug: grandfathered-cost-for-eligible-pre-2018-listed-equity
+  title: Grandfathered cost for eligible pre-2018 listed equity
+  summary: Eligible equity gains can use the protected cost formula for holdings acquired before February 2018.
+  plain_english: Eligible equity gains can use the protected cost formula for holdings acquired before February 2018. Applies under Sections 73, 90 (earlier Sec. 55(2)(ac) of 1961 Act).
+  status: active
+  regime: either
+  kind: income_calc
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Sections 73, 90
+  act_1961_section: Section 55(2)(ac)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=119
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 119
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=119
+    authority: Gazette of India
+    doc_type: Bare Act
+  - title: Income-tax Act, 2025 · Gazette of India, p. 135
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=135
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Statutory January 2018 formula
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The asset and transaction must fall within the protected listed-equity regime. The formula caps deemed cost with reference to sale price.
+  how_to_claim:
+  - Save historical price data and original purchase and sale records.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2
+- id: set-off-current-year-short-term-capital-losses
+  slug: set-off-current-year-short-term-capital-losses
+  title: Set off current-year short-term capital losses
+  summary: Current short-term capital losses can offset qualifying gains in either duration category.
+  plain_english: Current short-term capital losses can offset qualifying gains in either duration category. Applies under Section 108 (earlier Sec. 70(2) of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Section 108
+  act_1961_section: Section 70(2)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=147
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 147
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=147
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Against eligible short- or long-term gains
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Apply the capital gains set-off priorities and treat restricted asset classes separately.
+  how_to_claim:
+  - Aggregate eligible trades and reconcile current-year offsets in your return.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: set-off-current-year-long-term-capital-losses
+  slug: set-off-current-year-long-term-capital-losses
+  title: Set off current-year long-term capital losses
+  summary: Current long-term losses can reduce qualifying long-term gains.
+  plain_english: Current long-term losses can reduce qualifying long-term gains. Applies under Section 108 (earlier Sec. 70(3) of 1961 Act).
+  status: active
+  regime: either
+  kind: credit_refund
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Section 108
+  act_1961_section: Section 70(3)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=147
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 147
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=147
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: Against eligible long-term gains
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - Long-term loss cannot absorb ordinary income or short-term gains. Some asset classes are restricted.
+  how_to_claim:
+  - Calculate gain and loss by asset and tax classification.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-2
+- id: convert-gold-into-an-electronic-gold-receipt
+  slug: convert-gold-into-an-electronic-gold-receipt
+  title: Convert gold into an Electronic Gold Receipt
+  summary: A qualifying conversion between gold and an Electronic Gold Receipt is outside the immediate transfer charge.
+  plain_english: A qualifying conversion between gold and an Electronic Gold Receipt is outside the immediate transfer charge. Applies under Section 70(1)(y) (earlier Sec. 47(viid) of 1961 Act).
+  status: active
+  regime: either
+  kind: timing_deferral
+  done_by: you
+  entity_types:
+  - Individual
+  topics:
+  - Investments
+  personas:
+  - Investor
+  act_2025_section: Section 70(1)(y)
+  act_1961_section: Section 47(viid)
+  official_source_url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+  sources:
+  - title: Income-tax Act, 2025 · Gazette of India, p. 111
+    url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=111
+    authority: Gazette of India
+    doc_type: Bare Act
+  cap_group_id: null
+  max_claim_amount_inr: null
+  max_tax_savings_top_slab_inr: null
+  amount_label: No immediate capital gains on eligible conversion
+  deadline_code: anytime
+  when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
+  last_verified: '2026-12-12'
+  who_qualifies:
+  - The conversion must use the covered vault certificate mechanism. Later sale uses statutory basis and holding rules.
+  how_to_claim:
+  - Keep the vault conversion and basis records for the asset you receive.
+  watch_out_for:
+  - Verify Form 130 / Form 16, AIS (Form 168), and supporting receipts/certificates match your chosen ITR schedule before submission.
+  itr_forms:
+  - ITR-1
+  - ITR-2

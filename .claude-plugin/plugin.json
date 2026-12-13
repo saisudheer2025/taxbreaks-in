@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "taxcode-india",
+  "displayName": "TaxCode India",
+  "version": "2.0.0",
+  "description": "Indian Tax Year 2026-27 (Income-tax Act, 2025, Finance Act, 2026 & Rules 2026) skills pack + deterministic TypeScript engine CLI covering individuals, layoffs, MSMEs, OPCs, LLPs, startups, and NRIs.",
+  "skills": "./.agents/skills",
+  "license": "MIT",
+  "keywords": [
+    "india-income-tax",
+    "income-tax-act-2025",
+    "itr",
+    "old-vs-new-regime",
+    "layoff-severance",
+    "opc-startup",
+    "msme-43bh",
+    "nri-tax"
+  ]
+}
