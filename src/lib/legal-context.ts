@@ -76,8 +76,8 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     );
     tools.push({
       label: "Calculate HRA Exemption (8 Metros)",
-      href: "/compare#salary-inputs",
-      description: "Test 50% Rule 279 metro vs 40% cap against New Regime.",
+      href: "/tools/rent-80gg",
+      description: "Test 50% Rule 279 metro vs 40% cap against Sec 134 (80GG).",
     });
     recommendedSkillSlug = "taxcode-salary-hra-nps";
     recommendedSkillTitle = "Salary, Rule 279 HRA & Employer NPS Skill";
@@ -111,9 +111,9 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
       "CBDT Sec 10(10AA) non-government leave encashment enhancement notification keeps the ₹25,00,000 lifetime cap across employers."
     );
     tools.push({
-      label: "Compare Full-Year Layoff Exit Impact",
-      href: "/compare#salary-inputs",
-      description: "Model remaining salary, Sec 80GG rent during job search & presumptive consulting.",
+      label: "Layoff Severance, Gratuity & EPF Calculator",
+      href: "/tools/layoff-gratuity",
+      description: "Split taxable severance vs ₹20L gratuity, ₹25L leave & retrenchment caps.",
     });
     recommendedSkillSlug = "taxcode-layoff-severance";
     recommendedSkillTitle = "Layoff, Severance, Gratuity & EPF Exit Skill";
@@ -166,6 +166,13 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     circularGuidance.push(
       "Check shared-cap overlap warnings in the Saved List tool before buying additional Sec 123 policies if EPF employee share already fills ₹1,50,000."
     );
+    if (key.includes("80g") || hasExactSection(key, "133")) {
+      tools.push({
+        label: "80G Donation Deduction Calculator",
+        href: "/tools/donations-80g",
+        description: "Compute 10% AGTI cap, ₹2,000 cash ban & 100%/50% tiers u/s 133.",
+      });
+    }
     tools.push({
       label: "Check Shared Cap Overlaps",
       href: "/saved",
@@ -200,7 +207,7 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     const is80gg = hasExactSection(key, "134") || key.includes("80gg");
     tools.push({
       label: is80gg ? "Calculate Sec 134 (80GG) Non-HRA Rent" : "Estimate Home Loan Interest Impact",
-      href: is80gg ? "/compare#sec80gg-calc" : "/compare#cmp-24b",
+      href: is80gg ? "/tools/rent-80gg" : "/compare#cmp-24b",
       description: is80gg
         ? "Compute least of rent minus 10% income, 25% total income, or ₹5,000/mo."
         : "Compare Old Regime housing loss offset vs New Regime slabs.",
@@ -243,9 +250,9 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
       "Match Broker Tax P&L scrip-wise statement against AIS Form 168 securities reporting; carry forward capital losses only via a timely original return filed on or before the s.263(1) deadline."
     );
     tools.push({
-      label: "Calculate Equity STCG / LTCG & Exemption",
-      href: "/compare#cg-inputs",
-      description: "Test ₹1.25L LTCG exemption, 20% STCG, and surcharge caps.",
+      label: "Calculate Equity STCG / LTCG & Loss Offset",
+      href: "/tools/capital-loss",
+      description: "Test ₹1.25L LTCG exemption, 20% STCG, and 8-year loss carry-forward.",
     });
     recommendedSkillSlug = "taxcode-capital-gains-rollovers";
     recommendedSkillTitle = "Capital Gains (Sec 196–198) & Rollovers Skill";
@@ -277,7 +284,7 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     );
     tools.push({
       label: "Check ROR / RNOR / NRI Residency (Sec 6)",
-      href: "/compare#residency-sec6",
+      href: "/tools/residency",
       description: "Run 182 / 120-day & RNOR lookback test locally.",
     });
     recommendedSkillSlug = "taxcode-nri-rnor-dtaa";
@@ -319,9 +326,9 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
       "Presumptive professionals (IT, technical consulting, legal, medical u/s 62(4)) enjoy an extended 31 Aug 2027 non-audit ITR-4/ITR-3 due date and single 15 March advance-tax instalment under Sec 408(2) / 425(3)."
     );
     tools.push({
-      label: "Run OPC / Startup / 44ADA Calculators",
-      href: "/compare#biz-115baa",
-      description: "Compare Sec 58 presumptive, LLP Sec 35(e), MSME 43B(h), and OPC 22%.",
+      label: "Run OPC / Startup / MSME / LLP Calculators",
+      href: "/tools/business",
+      description: "Compare LLP Sec 35(e), MSME 43B(h), and Domestic Company 22%.",
     });
     recommendedSkillSlug = "taxcode-freelancer-opc-startup";
     recommendedSkillTitle = "Freelancer, MSME, OPC, Pvt Ltd & DPIIT Startup Skill";
@@ -355,7 +362,7 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     );
     tools.push({
       label: "Split Advance Tax + Check Interest",
-      href: "/compare#advance-tax-calc",
+      href: "/tools/advance-tax",
       description: "Calculate 15/45/75/100% quarterly dues & check 234A/B/C/F.",
     });
     recommendedSkillSlug = "taxcode-advance-tax-interest";

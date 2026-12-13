@@ -8,7 +8,8 @@ import { useSavedSlugs } from "@/lib/storage";
 
 const NAV_ITEMS = [
   { href: "/", label: "Tax breaks" },
-  { href: "/compare", label: "Calculator" },
+  { href: "/compare", label: "Old vs. New" },
+  { href: "/tools", label: "Tools" },
   { href: "/crosswalk", label: "1961 ↔ 2025" },
   { href: "/updates", label: "Updates" },
   { href: "/calendar", label: "Deadlines" },

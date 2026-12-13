@@ -52,7 +52,7 @@
   when_to_act: Complete statutory CA audit forms by 30 September 2027 and file ITR by 31 October 2027.
   last_verified: '2026-12-12'
   featured_rank: 6
-  calculator_anchor: /compare#biz-115baa
+  calculator_anchor: /tools/business#biz-115baa
 - id: msme-timely-payment-43bh
   slug: msme-timely-payment-43bh
   title: MSME timely payment protection & buyer deduction rule (43B(h))
@@ -106,7 +106,7 @@
   when_to_act: Complete qualifying payments, deposits, or vendor settlements on or before 31 March 2027 for Tax Year 2026–27.
   last_verified: '2026-12-12'
   featured_rank: 7
-  calculator_anchor: /compare#biz-43bh
+  calculator_anchor: /tools/business#biz-43bh
 - id: additional-employment-80jjaa
   slug: additional-employment-80jjaa
   title: 30% additional wage deduction for new MSME/company hires (80JJAA)
@@ -219,7 +219,7 @@
   when_to_act: Complete qualifying payments, deposits, or vendor settlements on or before 31 March 2027 for Tax Year 2026–27.
   last_verified: '2026-12-12'
   featured_rank: 9
-  calculator_anchor: /compare#biz-40b-profit
+  calculator_anchor: /tools/business#biz-40b-profit
 - id: partner-profit-share-10-2a
   slug: partner-profit-share-10-2a
   title: Tax-free share of profit from LLP or partnership firm

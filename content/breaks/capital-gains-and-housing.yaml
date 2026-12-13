@@ -45,7 +45,7 @@
   when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
   last_verified: '2026-12-12'
   featured_rank: 17
-  calculator_anchor: /compare#cg-inputs
+  calculator_anchor: /tools/capital-loss
 - id: stcg-equity-special-rate-111a
   slug: stcg-equity-special-rate-111a
   title: Lower 20% flat rate on short-term listed equity gains
@@ -81,7 +81,7 @@
   when_to_act: Complete qualifying payments, deposits, or vendor settlements on or before 31 March 2027 for Tax Year 2026–27.
   last_verified: '2026-12-12'
   featured_rank: 18
-  calculator_anchor: /compare#cg-inputs
+  calculator_anchor: /tools/capital-loss
   entity_types:
   - Individual
   - HUF
@@ -384,7 +384,7 @@
   deadline_code: jul_31
   when_to_act: Claim for eligible months of rented occupation on your return.
   last_verified: '2026-12-12'
-  calculator_anchor: /compare#sec80gg-calc
+  calculator_anchor: /tools/rent-80gg
   who_qualifies:
   - Ownership restrictions apply. The deduction is the least of ₹5,000 per eligible month, 25% of adjusted total income and eligible rent less 10% of adjusted total income, subject to the prescribed conditions.
   how_to_claim:

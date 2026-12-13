@@ -165,7 +165,7 @@
   when_to_act: Calculate for the period of rented occupation and report the exemption on your return.
   last_verified: '2026-12-12'
   featured_rank: 44
-  calculator_anchor: /compare#hra-calc
+  calculator_anchor: /tools/rent-80gg
   entity_types:
   - Individual
 - id: employer-nps-80ccd2
@@ -258,7 +258,7 @@
   when_to_act: Claim on your return for tax year 2026–27. Check the filing due date for your case.
   last_verified: '2026-12-12'
   featured_rank: 46
-  calculator_anchor: /compare#gratuity-calc
+  calculator_anchor: /tools/layoff-gratuity
   entity_types:
   - Individual
   worked_example: A private employee (PG Act covered) with 18 years service and ₹1,20,000 last Basic+DA receives ₹18,00,000 gratuity; 15/26 × ₹1,20,000 × 18 = ₹12,46,154 is exempt u/s 19(1) (within ₹20L lifetime cap) and ₹5,53,846 is taxable.

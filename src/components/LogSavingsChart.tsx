@@ -23,6 +23,17 @@ function toLogPct(val: number): number {
   return Math.round(((Math.log10(clamped) - minLog) / (maxLog - minLog)) * 10000) / 100;
 }
 
+export type ChartBreakSummary = Pick<
+  TaxBreak,
+  | "slug"
+  | "title"
+  | "regime"
+  | "kind"
+  | "max_claim_amount_inr"
+  | "max_tax_savings_top_slab_inr"
+  | "featured_rank"
+>;
+
 export function LogSavingsChart({
   allBreaks,
   matchingSlugs,
@@ -30,13 +41,13 @@ export function LogSavingsChart({
   useProfileBracket = false,
   recommendedRegime = "new",
 }: {
-  allBreaks: TaxBreak[];
+  allBreaks: ChartBreakSummary[];
   matchingSlugs: Set<string>;
   bracketRatePct?: number;
   useProfileBracket?: boolean;
   recommendedRegime?: "new" | "old" | "tie";
 }) {
-  function resolveSavings(b: TaxBreak): number | null {
+  function resolveSavings(b: ChartBreakSummary): number | null {
     if (b.max_tax_savings_top_slab_inr === null) return null;
     if (useProfileBracket && typeof bracketRatePct === "number") {
       if (b.regime === "old" && recommendedRegime === "new") return null;
@@ -52,7 +63,7 @@ export function LogSavingsChart({
       allBreaks
         .map((b) => ({ item: b, savings: resolveSavings(b) }))
         .filter(
-          (x): x is { item: TaxBreak; savings: number } =>
+          (x): x is { item: ChartBreakSummary; savings: number } =>
             typeof x.savings === "number" && x.savings > 0
         ),
     // eslint-disable-next-line react-hooks/exhaustive-deps

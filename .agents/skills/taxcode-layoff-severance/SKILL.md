@@ -12,7 +12,7 @@ Use this skill whenever an employee in India is laid off, retrenched, taking a v
 
 Never calculate FnF exemption caps in prose. Execute:
 `npx tsx scripts/tax-cli.ts layoff-package --file .agents/skills/taxcode-layoff-severance/assets/example-layoff.json`
-(or pass anonymized JSON via `--json`, or direct users to `/compare`). Never accept PAN, TAN, UAN, or Aadhaar numbers.
+(or pass anonymized JSON via `--json`, or direct users to `/tools/layoff-gratuity`). Never accept PAN, TAN, UAN, or Aadhaar numbers.
 
 ## 2. Layoff Settlement Tax Breakdown (`Income-tax Act, 2025 & Related Laws`)
 
@@ -38,4 +38,4 @@ Walk through every FnF component in order:
    - Where employer deducts shortfall notice pay from FnF without netting Form 16/130 gross salary, tribunal decisions remain split—flag for employer FnF/Form 130 reconciliation or CA review rather than claiming an unverified deduction.
 8. **Lump-Sum Spread Relief (`Section 157` + `Rule 73 Form No. 39`) & Survival Deductions:**
    - Check `Section 157` (`Form 39` under 2026 Rules; `Form 10E` in legacy AY 2026–27) for taxable termination/arrears pushing income into higher brackets.
-   - During unpaid job-search / freelancing months, evaluate **Section 134 (`80GG`)** non-HRA rent deduction (`npx tsx scripts/tax-cli.ts 80gg`) and claim refunds on excess payroll TDS deducted in earlier higher-run-rate months!
+   - During unpaid job-search / freelancing months, evaluate **Section 134 (`80GG`)** non-HRA rent deduction (`npx tsx scripts/tax-cli.ts 80gg` or `/tools/rent-80gg`) and claim refunds on excess payroll TDS deducted in earlier higher-run-rate months!

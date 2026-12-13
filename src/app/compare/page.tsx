@@ -42,7 +42,7 @@ export default function ComparePage() {
           Compare Old vs. New Tax Regime
         </h1>
         <p className="text-sm sm:text-base text-[#57534e] mt-2 max-w-3xl">
-          Includes ₹75,000 vs. ₹50,000 standard deduction, Section 156 (87A) rebate & marginal relief, HRA, Section 58 (44AD/44ADA), equity STCG/LTCG, and business entity calculators.
+          Compare Old vs. New Regime with ₹75,000 vs. ₹50,000 standard deduction, Section 156 (87A) rebate &amp; marginal relief, HRA, Section 58 (44AD/44ADA), equity STCG/LTCG, and TDS/Advance Tax paid—100% inside your browser.
         </p>
       </div>
 

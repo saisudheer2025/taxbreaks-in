@@ -115,7 +115,27 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link href="/compare" className="hover:text-[#1c1917] hover:underline underline-offset-4">
-                  Old vs. New tax calculator
+                  Old vs. New regime calculator
+                </Link>
+              </li>
+              <li>
+                <Link href="/tools" className="hover:text-[#1c1917] hover:underline underline-offset-4 font-medium text-[#1c1917]">
+                  All 8 dedicated tax tools
+                </Link>
+              </li>
+              <li>
+                <Link href="/tools/layoff-gratuity" className="hover:text-[#1c1917] hover:underline underline-offset-4">
+                  Severance &amp; gratuity tool
+                </Link>
+              </li>
+              <li>
+                <Link href="/tools/advance-tax" className="hover:text-[#1c1917] hover:underline underline-offset-4">
+                  Advance tax &amp; Sec 428
+                </Link>
+              </li>
+              <li>
+                <Link href="/tools/capital-loss" className="hover:text-[#1c1917] hover:underline underline-offset-4">
+                  Capital loss &amp; STCG tool
                 </Link>
               </li>
               <li>

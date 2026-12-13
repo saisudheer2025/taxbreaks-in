@@ -115,7 +115,7 @@
   when_to_act: Make eligible payments by 31 March 2027 for this tax year.
   last_verified: '2026-12-12'
   featured_rank: 38
-  calculator_anchor: /compare#sec80g-calc
+  calculator_anchor: /tools/donations-80g
   entity_types:
   - Individual
   worked_example: With ₹15,00,000 Adjusted GTI, donating ₹2,00,000 digitally to a 50%-qualifying trust hits the 10% AGTI ceiling (₹1,50,000), allowing a ₹75,000 deduction (50% × ₹1,50,000) u/s 133 in Old Regime.
@@ -778,7 +778,7 @@
   deadline_code: jun_15
   when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27 return.
   last_verified: '2026-12-12'
-  calculator_anchor: /compare#advance-tax-calc
+  calculator_anchor: /tools/advance-tax
   who_qualifies:
   - Applies to taxpayers declaring profits under the specified items of Section 58. Goods carriage presumptive income is treated separately.
   how_to_claim:

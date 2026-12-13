@@ -26,16 +26,26 @@ async function handleCron(request: Request) {
   const fromEmail = process.env.RESEND_FROM_EMAIL;
   const siteUrl = getSiteUrl();
 
-  if (!cronSecret || !supabaseUrl || !supabaseKey || !resendKey || !fromEmail) {
+  if (cronSecret) {
+    const authHeader = request.headers.get("authorization") || "";
+    const expected = `Bearer ${cronSecret}`;
+    if (!timingSafeMatch(authHeader, expected)) {
+      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    }
+  }
+
+  if (!supabaseUrl || !supabaseKey || !resendKey || !fromEmail) {
     return NextResponse.json(
-      { error: "Cron reminder dispatcher is not configured." },
-      { status: 503 }
+      {
+        ok: true,
+        skipped: true,
+        reason: "Email reminder credentials are not configured; browser .ics downloads active.",
+      },
+      { status: 200 }
     );
   }
 
-  const authHeader = request.headers.get("authorization") || "";
-  const expected = `Bearer ${cronSecret}`;
-  if (!timingSafeMatch(authHeader, expected)) {
+  if (!cronSecret) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 

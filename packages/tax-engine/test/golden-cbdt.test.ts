@@ -18,6 +18,7 @@ import {
   determineResidencyStatusSec6,
   findOldRegimeBreakeven,
   parseItdPrefillJson,
+  parseTaxStatementInput,
   recommendItrAndForms,
   type CapGroup,
   type TaxBreak,
@@ -673,5 +674,21 @@ describe("@tax-engine/core — FY 2026-27 Golden Tests", () => {
     expect(belated.netTaxableLtcgInr).toBe(0);
     expect(belated.carryForwardLtclInr).toBe(0);
     expect(belated.forfeitedLossInr).toBe(150_000);
+
+    // 4. Broker CSV & Form 16 text importer strips PAN/Aadhaar cleanly
+    const csvRes = parseTaxStatementInput(
+      "Symbol,Short Term Gain,Long Term Gain,Dividend\nINFY,120000,250000,15000"
+    );
+    expect(csvRes.profilePatch.stcgEquity111AInr).toBe(120_000);
+    expect(csvRes.profilePatch.ltcgEquity112AInr).toBe(250_000);
+    expect(csvRes.profilePatch.otherIncomeInr).toBe(15_000);
+
+    const form16Res = parseTaxStatementInput(
+      "PAN: ABCDE1234F\nGross Salary: Rs. 21,50,000\nHouse Rent Allowance u/s 10(13A): 3,00,000\nTotal Tax Deducted: 2,40,000"
+    );
+    expect(form16Res.strippedPiiCount).toBe(1);
+    expect(form16Res.profilePatch.grossSalaryInr).toBe(2_150_000);
+    expect(form16Res.profilePatch.hraReceivedInr).toBe(300_000);
+    expect(form16Res.profilePatch.tdsAndAdvanceTaxPaidInr).toBe(240_000);
   });
 });

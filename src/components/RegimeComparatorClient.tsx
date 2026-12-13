@@ -1,9 +1,11 @@
 "use client";
 
-import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
 import {
   AlertCircle,
-  Calculator,
+  ArrowRight,
   CheckCircle2,
   ExternalLink,
   FileUp,
@@ -16,10 +18,8 @@ import {
 import {
   DEFAULT_TAXPAYER_PROFILE,
   compareRegimes,
-  compute80GWithLimit,
-  computeGratuityExemption,
   findOldRegimeBreakeven,
-  parseItdPrefillJson,
+  parseTaxStatementInput,
   type AgeTier,
   type TaxpayerProfile,
 } from "@tax-engine/core";
@@ -28,8 +28,6 @@ import {
   useStoredProfile,
   writeStoredProfile,
 } from "@/lib/storage";
-import { BusinessEntityCalculators } from "./BusinessEntityCalculators";
-import { PublicCalculatorsStrip } from "./PublicCalculatorsStrip";
 
 function NumberField({
   id,
@@ -133,106 +131,52 @@ const PRESETS: Array<{ label: string; profile: TaxpayerProfile }> = [
       },
     },
   },
+  {
+    label: "₹12.75L + ₹1L STCG (87A Trap)",
+    profile: {
+      ...DEFAULT_TAXPAYER_PROFILE,
+      grossSalaryInr: 1_275_000,
+      stcgEquity111AInr: 100_000,
+      oldRegimeDeductions: {
+        ...DEFAULT_TAXPAYER_PROFILE.oldRegimeDeductions,
+        sec80C_rawInr: 0,
+        sec80D_selfInr: 0,
+      },
+    },
+  },
 ];
 
-type ComparatorTab = "regime" | "tools" | "business";
-
-function resolveTabFromHash(hash: string): ComparatorTab {
-  const clean = hash.replace(/^#/, "");
-  if (
-    clean === "sec80gg-calc" ||
-    clean === "residency-sec6" ||
-    clean === "advance-tax-calc" ||
-    clean === "capital-loss-calc" ||
-    clean === "tds-rates-calc"
-  ) {
-    return "tools";
-  }
-  if (
-    clean === "gratuity-calc" ||
-    clean === "sec80g-calc" ||
-    clean.startsWith("biz-")
-  ) {
-    return "business";
-  }
-  return "regime";
-}
-
-function subscribeHash(callback: () => void): () => void {
-  window.addEventListener("hashchange", callback);
-  return () => window.removeEventListener("hashchange", callback);
-}
-
-const COMPARATOR_TABS: Array<{ id: ComparatorTab; label: string }> = [
-  { id: "regime", label: "Old vs. New Regime" },
-  { id: "tools", label: "TDS, Losses, 80GG & Advance Tax" },
-  { id: "business", label: "Business, Gratuity & 80G" },
-];
+const HASH_TOOL_ROUTES: Record<string, string> = {
+  "advance-tax-calc": "/tools/advance-tax",
+  "capital-loss-calc": "/tools/capital-loss",
+  "tds-rates-calc": "/tools/tds-rates",
+  "residency-sec6": "/tools/residency",
+  "sec80gg-calc": "/tools/rent-80gg",
+  "gratuity-calc": "/tools/layoff-gratuity",
+  "sec80g-calc": "/tools/donations-80g",
+  "biz-40b-profit": "/tools/business",
+  "biz-43bh": "/tools/business",
+  "biz-115baa": "/tools/business",
+};
 
 export function RegimeComparatorClient() {
+  const router = useRouter();
   const profile = useStoredProfile();
   const result = useMemo(() => compareRegimes(profile), [profile]);
   const breakeven = useMemo(() => findOldRegimeBreakeven(profile), [profile]);
 
-  const urlHash = useSyncExternalStore(
-    subscribeHash,
-    () => window.location.hash,
-    () => ""
-  );
-  const [tabOverride, setTabOverride] = useState<{
-    hash: string;
-    tab: ComparatorTab;
-  } | null>(null);
-  const activeTab: ComparatorTab =
-    tabOverride && tabOverride.hash === urlHash
-      ? tabOverride.tab
-      : resolveTabFromHash(urlHash);
-
   useEffect(() => {
-    if (!urlHash) return;
-    const id = urlHash.slice(1);
-    const raf = requestAnimationFrame(() => {
-      document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-    return () => cancelAnimationFrame(raf);
-  }, [urlHash]);
-
-  // Practitioner Sub-calculators state
-  const [gratuityReceived, setGratuityReceived] = useState(1_800_000);
-  const [gratuityBasicDa, setGratuityBasicDa] = useState(120_000);
-  const [gratuityYears, setGratuityYears] = useState(18);
-  const [isGovtGratuity, setIsGovtGratuity] = useState(false);
-  const [coveredPgAct, setCoveredPgAct] = useState(true);
+    const clean = window.location.hash.replace(/^#/, "");
+    const targetRoute = HASH_TOOL_ROUTES[clean];
+    if (targetRoute) {
+      router.replace(targetRoute);
+    }
+  }, [router]);
 
   const [clientRef, setClientRef] = useState("");
   const [importOpen, setImportOpen] = useState(false);
   const [importRaw, setImportRaw] = useState("");
   const [importMsg, setImportMsg] = useState<{ ok: boolean; text: string } | null>(null);
-  const [agti, setAgti] = useState(1_500_000);
-  const [donationAmt, setDonationAmt] = useState(200_000);
-  const [donationPct, setDonationPct] = useState<50 | 100>(50);
-
-  const gratuityResult = useMemo(
-    () =>
-      computeGratuityExemption({
-        gratuityReceivedInr: gratuityReceived,
-        lastMonthlyBasicPlusDaInr: gratuityBasicDa,
-        completedYearsOfService: gratuityYears,
-        isGovtEmployee: isGovtGratuity,
-        coveredUnderGratuityAct: coveredPgAct,
-      }),
-    [gratuityReceived, gratuityBasicDa, gratuityYears, isGovtGratuity, coveredPgAct]
-  );
-
-  const g80Result = useMemo(
-    () =>
-      compute80GWithLimit({
-        adjustedGrossTotalIncomeInr: agti,
-        qualifyingDonationInr: donationAmt,
-        deductionPct: donationPct,
-      }),
-    [agti, donationAmt, donationPct]
-  );
 
   function setProfile(patch: Partial<TaxpayerProfile>) {
     writeStoredProfile({ ...profile, ...patch });
@@ -247,11 +191,11 @@ export function RegimeComparatorClient() {
 
   function handleJsonImport() {
     try {
-      const parsed = parseItdPrefillJson(importRaw);
+      const parsed = parseTaxStatementInput(importRaw);
       if (parsed.importedFields.length === 0) {
         setImportMsg({
           ok: false,
-          text: "Valid JSON, but no salary, business, capital-gains, deduction, or TDS numeric keys matched.",
+          text: "No matching salary, capital-gains, deduction, or TDS numeric values found.",
         });
         return;
       }
@@ -268,7 +212,7 @@ export function RegimeComparatorClient() {
         ok: true,
         text: `Imported ${parsed.importedFields.join(", ")} locally${
           parsed.strippedPiiCount > 0
-            ? ` · ${parsed.strippedPiiCount} PAN/personal ID key(s) stripped`
+            ? ` · ${parsed.strippedPiiCount} PAN/Aadhaar/ID string(s) stripped`
             : ""
         }.`,
       });
@@ -276,7 +220,7 @@ export function RegimeComparatorClient() {
     } catch {
       setImportMsg({
         ok: false,
-        text: "Could not parse JSON. Paste a valid Income Tax Portal pre-fill or summary JSON object.",
+        text: "Could not parse input. Paste ITD Prefill JSON, Broker P&L CSV, or Form 16 text.",
       });
     }
   }
@@ -310,14 +254,11 @@ export function RegimeComparatorClient() {
         <div className="flex flex-wrap items-center gap-2 shrink-0">
           <button
             type="button"
-            onClick={() => {
-              setImportOpen((v) => !v);
-              setTabOverride({ hash: urlHash, tab: "regime" });
-            }}
+            onClick={() => setImportOpen((v) => !v)}
             className="inline-flex items-center gap-1 px-2.5 py-1 rounded bg-white border border-[#bbf7d0] text-[#166534] font-medium hover:bg-[#dcfce7] cursor-pointer"
           >
             <FileUp className="w-3 h-3" />
-            Import ITD Prefill JSON
+            Import JSON / CSV / Form 16
           </button>
           <button
             type="button"
@@ -343,16 +284,16 @@ export function RegimeComparatorClient() {
           <div className="flex items-center justify-between gap-2">
             <div>
               <p className="font-semibold text-[#1c1917]">
-                Import Income Tax e-Filing Prefill JSON (100% in browser)
+                Import ITD Prefill JSON, Broker Tax P&amp;L CSV, or Form 16 Text (100% in browser)
               </p>
               <p className="text-[#57534e]">
-                Extracts salary, interest, capital gains, deductions &amp; TDS/Advance Tax paid—PAN, Aadhaar, bank numbers, and emails are discarded in memory.
+                Extracts salary, equity STCG/LTCG, interest, deductions &amp; TDS/Advance Tax credits locally—PAN, Aadhaar, bank numbers, and emails are discarded in memory.
               </p>
             </div>
             <button
               type="button"
               onClick={() => setImportOpen(false)}
-              aria-label="Close JSON importer"
+              aria-label="Close statement importer"
               className="p-1 text-[#57534e] hover:text-[#1c1917] cursor-pointer"
             >
               <X className="w-4 h-4" />
@@ -362,7 +303,7 @@ export function RegimeComparatorClient() {
             rows={4}
             value={importRaw}
             onChange={(e) => setImportRaw(e.target.value)}
-            placeholder='Paste ITD portal prefill .json or {"grossSalaryInr": 1800000, "tdsAndAdvanceTaxPaidInr": 145000}'
+            placeholder='Paste ITD Prefill JSON, Zerodha/Groww P&L CSV, or Form 16 Part A/B text...'
             className="w-full p-2.5 rounded border border-[#e4dccf] bg-[#faf7f2] font-mono text-[11px]"
           />
           <div className="flex flex-wrap items-center gap-2">
@@ -375,10 +316,10 @@ export function RegimeComparatorClient() {
               Parse &amp; populate calculator
             </button>
             <label className="px-3 py-1.5 rounded border border-[#e4dccf] bg-[#faf7f2] hover:bg-[#f3ede2] font-medium cursor-pointer">
-              Load .json file
+              Load .json / .csv file
               <input
                 type="file"
-                accept=".json,application/json"
+                accept=".json,.csv,.tsv,.txt,application/json,text/csv"
                 className="hidden"
                 onChange={(e) => {
                   const file = e.target.files?.[0];
@@ -396,36 +337,7 @@ export function RegimeComparatorClient() {
         </div>
       )}
 
-      <div
-        role="tablist"
-        aria-label="Calculator sections"
-        className="no-print flex flex-wrap items-center gap-1.5 bg-[#f3ede2]/70 p-1.5 rounded-lg border border-[#e4dccf]"
-      >
-        {COMPARATOR_TABS.map((t) => {
-          const selected = activeTab === t.id;
-          return (
-            <button
-              key={t.id}
-              type="button"
-              role="tab"
-              aria-selected={selected}
-              onClick={() => setTabOverride({ hash: urlHash, tab: t.id })}
-              className={`min-h-[38px] px-3.5 py-2 text-xs sm:text-sm font-medium rounded-md transition-colors cursor-pointer ${
-                selected
-                  ? "bg-[#141413] text-white shadow-xs"
-                  : "text-[#57534e] hover:text-[#1c1917] hover:bg-white/70"
-              }`}
-            >
-              {t.label}
-            </button>
-          );
-        })}
-      </div>
-
-      <div
-        role="tabpanel"
-        className={activeTab === "regime" ? "space-y-8" : "hidden print:block space-y-8"}
-      >
+      <div className="space-y-8">
         <div className="no-print flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2">
           <span className="text-xs font-semibold uppercase tracking-wide text-[#57534e]">
@@ -991,173 +903,61 @@ export function RegimeComparatorClient() {
         </section>
       </div>
 
-      <div
-        role="tabpanel"
-        className={activeTab === "tools" ? "space-y-6" : "hidden"}
-      >
-        <PublicCalculatorsStrip estimatedNewTaxInr={result.newRegime.totalTaxPayableInr} />
-      </div>
-
-      <div
-        role="tabpanel"
-        className={activeTab === "business" ? "space-y-8" : "hidden"}
-      >
-        {/* Practitioner Quick Sub-Calculators */}
-        <section className="no-print space-y-4">
-        <div className="flex items-start sm:items-center gap-2">
-          <Calculator className="w-4 h-4 text-[#a83226] shrink-0 mt-1 sm:mt-0" />
-          <h2 className="font-serif-display text-2xl font-medium text-[#1c1917]">
-            Quick Sub-Calculators (Gratuity & Section 80G)
-          </h2>
+      {/* Dedicated Standalone Calculators Strip */}
+      <section className="no-print pt-4 border-t border-[#e4dccf] space-y-3">
+        <div className="flex items-center justify-between gap-2">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#57534e]">
+            Need a specialized standalone calculator?
+          </p>
+          <Link href="/tools" className="text-xs font-medium text-[#c23b22] hover:underline whitespace-nowrap">
+            View all tools →
+          </Link>
         </div>
-
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {/* Gratuity Exemption */}
-          <div id="gratuity-calc" className="bg-white border border-[#e4dccf] rounded-lg p-5 space-y-3">
-            <h3 className="font-medium text-base text-[#1c1917]">
-              Gratuity Exemption (Payment of Gratuity Act · ₹20L Cap)
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <NumberField
-                id="sub-grat-rec"
-                label="Gratuity received"
-                value={gratuityReceived}
-                onChange={setGratuityReceived}
-              />
-              <NumberField
-                id="sub-grat-basic"
-                label="Last monthly Basic + DA"
-                value={gratuityBasicDa}
-                onChange={setGratuityBasicDa}
-              />
-              <label htmlFor="sub-grat-yrs" className="block">
-                <span className="block text-xs font-medium text-[#1c1917]">
-                  Completed service years
-                </span>
-                <input
-                  id="sub-grat-yrs"
-                  name="gratuityYears"
-                  type="number"
-                  min={0}
-                  value={gratuityYears || ""}
-                  onChange={(e) => setGratuityYears(Math.max(0, Number(e.target.value)))}
-                  className="mt-1 w-full px-3 py-1.5 text-sm rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-                />
-              </label>
-              <label
-                htmlFor="sub-grat-govt"
-                className="min-h-[38px] flex items-center gap-2 text-xs font-medium text-[#1c1917] sm:pt-5 cursor-pointer"
-              >
-                <input
-                  id="sub-grat-govt"
-                  name="isGovtGratuity"
-                  type="checkbox"
-                  checked={isGovtGratuity}
-                  onChange={(e) => setIsGovtGratuity(e.target.checked)}
-                  className="w-4 h-4 shrink-0 rounded accent-[#141413]"
-                />
-                <span>Central / State Govt employee</span>
-              </label>
-              {!isGovtGratuity && (
-                <label
-                  htmlFor="sub-grat-pg"
-                  className="sm:col-span-2 min-h-[36px] flex items-center gap-2 text-xs text-[#57534e] cursor-pointer"
-                >
-                  <input
-                    id="sub-grat-pg"
-                    name="coveredPgAct"
-                    type="checkbox"
-                    checked={coveredPgAct}
-                    onChange={(e) => setCoveredPgAct(e.target.checked)}
-                    className="w-4 h-4 shrink-0 rounded accent-[#141413]"
-                  />
-                  <span>Covered under Payment of Gratuity Act (15/26 last drawn vs 15/30 10-mo avg)</span>
-                </label>
-              )}
-            </div>
-            <div className="bg-[#faf7f2] border border-[#e4dccf] rounded p-3 text-xs flex flex-wrap justify-between gap-2 tabular-nums">
-              <span>
-                Exempt: <strong className="text-[#166534]">{formatInr(gratuityResult.exemptInr)}</strong>
-              </span>
-              <span>
-                Taxable: <strong className="text-[#a83226]">{formatInr(gratuityResult.taxableInr)}</strong>
-              </span>
-            </div>
-          </div>
-
-          {/* 80G 10% AGTI Cap */}
-          <div id="sec80g-calc" className="bg-white border border-[#e4dccf] rounded-lg p-5 space-y-3">
-            <h3 className="font-medium text-base text-[#1c1917]">
-              Section 80G Donation Deduction (10% Adjusted GTI Cap)
-            </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <NumberField
-                id="sub-80g-agti"
-                label="Adjusted Gross Total Income"
-                value={agti}
-                onChange={setAgti}
-              />
-              <NumberField
-                id="sub-80g-don"
-                label="Donation amount (non-cash)"
-                value={donationAmt}
-                onChange={setDonationAmt}
-              />
-              <label htmlFor="sub-80g-pct" className="block sm:col-span-2">
-                <span className="block text-xs font-medium text-[#1c1917]">
-                  Category rate (with qualifying limit)
-                </span>
-                <select
-                  id="sub-80g-pct"
-                  name="donationPct"
-                  value={donationPct}
-                  onChange={(e) => setDonationPct(Number(e.target.value) as 50 | 100)}
-                  className="mt-1 w-full px-3 py-1.5 text-sm rounded-md border border-[#e4dccf] bg-[#faf7f2]"
-                >
-                  <option value={50}>50% (Most charitable trusts)</option>
-                  <option value={100}>100% (Notified institutions w/ 10% cap)</option>
-                </select>
-              </label>
-            </div>
-            <div className="bg-[#faf7f2] border border-[#e4dccf] rounded p-3 text-xs flex justify-between tabular-nums">
-              <span>
-                10% AGTI ceiling: <strong>{formatInr(g80Result.eligibleCeilingInr)}</strong>
-              </span>
-              <span>
-                Allowed deduction: <strong className="text-[#166534]">{formatInr(g80Result.deductibleInr)}</strong>
-              </span>
-            </div>
-          </div>
+        <div className="flex flex-wrap gap-2">
+          {[
+            ["/tools/advance-tax", "Advance Tax & 234B/C"],
+            ["/tools/capital-loss", "Capital Loss Set-Off"],
+            ["/tools/tds-rates", "TDS Rates (Sec 393)"],
+            ["/tools/layoff-gratuity", "Layoff, Gratuity & EPF"],
+            ["/tools/rent-80gg", "Rent 80GG & HRA"],
+            ["/tools/residency", "NRI / RNOR Residency"],
+            ["/tools/business", "MSME, LLP & 115BAA"],
+            ["/tools/donations-80g", "Donations (80G)"],
+          ].map(([href, label]) => (
+            <Link
+              key={href}
+              href={href}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-[#e3ddd3] bg-white hover:border-[#c23b22] text-xs font-medium text-[#141413]"
+            >
+              <span>{label}</span>
+              <ArrowRight className="w-3 h-3 text-[#c23b22]" />
+            </Link>
+          ))}
         </div>
       </section>
 
-        <BusinessEntityCalculators />
-      </div>
-
       {/* Pinned Mobile Verdict Bar */}
-      {activeTab === "regime" && (
-        <div className="no-print fixed bottom-0 inset-x-0 z-30 lg:hidden bg-[#141413] text-white border-t border-white/15 px-4 py-2.5 flex items-center justify-between gap-3 shadow-xl">
-          <div className="min-w-0">
-            <p className="text-[11px] text-white/75 truncate tabular-nums">
-              New {formatInr(result.newRegime.totalTaxPayableInr)} vs Old{" "}
-              {formatInr(result.oldRegime.totalTaxPayableInr)}
-            </p>
-            <p className="text-xs font-semibold text-[#fde68a] truncate tabular-nums">
-              {result.recommendedRegime === "tie"
-                ? "Both regimes equal"
-                : `${result.recommendedRegime === "new" ? "New" : "Old"} saves ${formatInr(result.annualSavingsInr)}/yr`}
-            </p>
-          </div>
-          <button
-            type="button"
-            onClick={() => window.print()}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-white text-[#141413] text-xs font-semibold shrink-0"
-          >
-            <Printer className="w-3.5 h-3.5" />
-            Print
-          </button>
+      <div className="no-print fixed bottom-0 inset-x-0 z-30 lg:hidden bg-[#141413] text-white border-t border-white/15 px-4 py-2.5 flex items-center justify-between gap-3 shadow-xl">
+        <div className="min-w-0">
+          <p className="text-[11px] text-white/75 truncate tabular-nums">
+            New {formatInr(result.newRegime.totalTaxPayableInr)} vs Old{" "}
+            {formatInr(result.oldRegime.totalTaxPayableInr)}
+          </p>
+          <p className="text-xs font-semibold text-[#fde68a] truncate tabular-nums">
+            {result.recommendedRegime === "tie"
+              ? "Both regimes equal"
+              : `${result.recommendedRegime === "new" ? "New" : "Old"} saves ${formatInr(result.annualSavingsInr)}/yr`}
+          </p>
         </div>
-      )}
+        <button
+          type="button"
+          onClick={() => window.print()}
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-white text-[#141413] text-xs font-semibold shrink-0"
+        >
+          <Printer className="w-3.5 h-3.5" />
+          Print
+        </button>
+      </div>
     </div>
   );
 }

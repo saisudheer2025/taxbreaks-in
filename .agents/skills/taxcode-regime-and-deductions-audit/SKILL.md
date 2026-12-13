@@ -21,7 +21,7 @@ Explain upfront what survives inside the **New Regime (`Section 202` of Income-t
 Ask targeted, plain-English questions across all income heads—never expect taxpayers to know section numbers:
 
 1. **Salary & Perquisites:**
-   - Do you receive **HRA** and pay rent in one of the **8 Rule 279 metros (`Mumbai, Delhi, Kolkata, Chennai, Hyderabad, Pune, Ahmedabad, Bengaluru` — 50% cap)** or any other city (`40%`)? (Old Regime only — compute deterministically via `npx tsx scripts/tax-cli.ts hra` or TaxBreaks.in `/compare`).
+   - Do you receive **HRA** and pay rent in one of the **8 Rule 279 metros (`Mumbai, Delhi, Kolkata, Chennai, Hyderabad, Pune, Ahmedabad, Bengaluru` — 50% cap)** or any other city (`40%`)? (Old Regime only — compute deterministically via `npx tsx scripts/tax-cli.ts hra` or TaxBreaks.in `/tools/rent-80gg`).
    - Did you incur **domestic family travel** (`LTA` once per block twice in 4 years) or pay state **Professional Tax (`₹2,400–2,500`)**? (Old Regime only).
    - Can your employer route **Employer NPS (`s.124(1)-(2)`)** via salary restructuring? Saves tax in **BOTH** New and Old regimes!
 2. **House Property:**
@@ -45,4 +45,4 @@ Ask targeted, plain-English questions across all income heads—never expect tax
 
 ## 3. Data Grounding Rule
 
-Fetch exact section metadata, caps, Gazette PDF citations, and plain-English rules from TaxBreaks.in endpoints (`/breaks.json`, `/breaks/<slug>.md`, `/updates.json`, `/compare`) rather than guessing static snapshots.
+Fetch exact section metadata, caps, Gazette PDF citations, and plain-English rules from TaxBreaks.in endpoints (`/breaks.json`, `/breaks/<slug>.md`, `/updates.json`, `/compare`, `/tools`) rather than guessing static snapshots.

@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Building2 } from "lucide-react";
 import {
   compareCorporateTax115baa,
   computeMsme43bhCutoff,
@@ -44,14 +43,7 @@ export function BusinessEntityCalculators() {
   );
 
   return (
-    <section className="no-print pt-4 border-t border-[#e4dccf] space-y-4">
-      <div className="flex items-start sm:items-center gap-2">
-        <Building2 className="w-4 h-4 text-[#a83226] shrink-0 mt-1 sm:mt-0" />
-        <h2 className="font-serif-display text-2xl font-medium text-[#1c1917]">
-          Business Entity Calculators (LLP, MSME &amp; OPC / Pvt Ltd)
-        </h2>
-      </div>
-
+    <div className="space-y-4">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
         {/* Card 1: LLP / Firm 40(b) */}
         <div className="bg-white border border-[#e4dccf] rounded-lg p-5 flex flex-col justify-between space-y-4">
@@ -74,7 +66,7 @@ export function BusinessEntityCalculators() {
                   id="biz-40b-profit"
                   name="bookProfit"
                   type="number"
-                  step={50000}
+                  step={1}
                   value={bookProfit}
                   onChange={(e) => setBookProfit(Number(e.target.value) || 0)}
                   className="w-full pl-7 pr-3 py-1.5 text-sm rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
@@ -195,7 +187,7 @@ export function BusinessEntityCalculators() {
                   name="corpProfit"
                   type="number"
                   min={0}
-                  step={500000}
+                  step={1}
                   value={corpProfit || ""}
                   onChange={(e) =>
                     setCorpProfit(Math.max(0, Number(e.target.value) || 0))
@@ -243,6 +235,6 @@ export function BusinessEntityCalculators() {
           </div>
         </div>
       </div>
-    </section>
+    </div>
   );
 }

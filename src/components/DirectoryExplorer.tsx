@@ -2,7 +2,6 @@
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import {
   BarChart3,
   Check,
@@ -79,56 +78,186 @@ const KIND_LABELS: Record<BreakKind, string> = {
   filing: "Filing",
 };
 
+export type DirectoryBreakSummary = Pick<
+  TaxBreak,
+  | "slug"
+  | "title"
+  | "summary"
+  | "regime"
+  | "kind"
+  | "done_by"
+  | "entity_types"
+  | "topics"
+  | "personas"
+  | "act_2025_section"
+  | "act_1961_section"
+  | "deadline_code"
+  | "cap_group_id"
+  | "max_claim_amount_inr"
+  | "max_tax_savings_top_slab_inr"
+  | "amount_label"
+  | "featured_rank"
+>;
+
+const VALID_REGIMES = ["new", "old", "either", "special_rules"] as const;
+const VALID_DEADLINES = [
+  "mar_31",
+  "jun_15",
+  "jul_31",
+  "aug_31",
+  "oct_31",
+  "anytime",
+] as const;
+const VALID_SORTS: SortMode[] = ["featured", "savings", "az", "section"];
+
+function subscribePopState(callback: () => void) {
+  if (typeof window === "undefined") return () => {};
+  window.addEventListener("popstate", callback);
+  return () => window.removeEventListener("popstate", callback);
+}
+
+function parseDirectorySearch(rawSearch: string) {
+  const sp = new URLSearchParams(rawSearch);
+  const r = sp.get("regime") as TaxRegimeLabel | null;
+  const d = sp.get("deadline") as DeadlineCode | null;
+  const s = sp.get("sort") as SortMode | null;
+  const who = sp.get("who");
+
+  return {
+    query: sp.get("q") ?? "",
+    entityType: sp.get("entity") ?? "all",
+    topic: sp.get("topic") ?? "all",
+    regime: (r && (VALID_REGIMES as readonly string[]).includes(r)
+      ? r
+      : "all") as "all" | TaxRegimeLabel,
+    deadlineFilter: (d && (VALID_DEADLINES as readonly string[]).includes(d)
+      ? d
+      : "all") as "all" | DeadlineCode,
+    doneBy: ((sp.get("done") as DoneBy | null) ?? "all") as "all" | DoneBy,
+    kindFilter: ((sp.get("kind") as BreakKind | null) ?? "all") as
+      | "all"
+      | BreakKind,
+    selectedPersonas: who ? who.split(",").filter(Boolean) : [],
+    sortBy: (s && VALID_SORTS.includes(s) ? s : "featured") as SortMode,
+    indexScope: (sp.get("scope") === "all" ? "all" : "core") as "core" | "all",
+  };
+}
+
 export function DirectoryExplorer({
   breaks,
   capGroups,
 }: {
-  breaks: TaxBreak[];
+  breaks: DirectoryBreakSummary[];
   capGroups: CapGroup[];
 }) {
-  const searchParams = useSearchParams();
   const searchRef = useRef<HTMLInputElement>(null);
+  const hasInteractedRef = useRef(false);
+  const urlSearch = useSyncExternalStore(
+    subscribePopState,
+    () => window.location.search,
+    () => ""
+  );
+  const urlDefaults = useMemo(
+    () => parseDirectorySearch(urlSearch),
+    [urlSearch]
+  );
 
-  const [query, setQuery] = useState(() => searchParams.get("q") ?? "");
-  const [entityType, setEntityType] = useState(
-    () => searchParams.get("entity") ?? "all"
+  const [queryOverride, setQueryOverride] = useState<string | null>(null);
+  const [entityOverride, setEntityOverride] = useState<string | null>(null);
+  const [topicOverride, setTopicOverride] = useState<string | null>(null);
+  const [regimeOverride, setRegimeOverride] = useState<
+    "all" | TaxRegimeLabel | null
+  >(null);
+  const [deadlineOverride, setDeadlineOverride] = useState<
+    "all" | DeadlineCode | null
+  >(null);
+  const [doneByOverride, setDoneByOverride] = useState<"all" | DoneBy | null>(
+    null
   );
-  const [topic, setTopic] = useState(() => searchParams.get("topic") ?? "all");
-  const [regime, setRegime] = useState<"all" | TaxRegimeLabel>(() => {
-    const r = searchParams.get("regime") as TaxRegimeLabel | null;
-    return r && ["new", "old", "either", "special_rules"].includes(r)
-      ? r
-      : "all";
-  });
-  const [deadlineFilter, setDeadlineFilter] = useState<"all" | DeadlineCode>(
-    () => {
-      const d = searchParams.get("deadline") as DeadlineCode | null;
-      return d && ["mar_31", "jun_15", "jul_31", "aug_31", "oct_31", "anytime"].includes(d)
-        ? d
-        : "all";
-    }
+  const [kindOverride, setKindOverride] = useState<"all" | BreakKind | null>(
+    null
   );
-  const [doneBy, setDoneBy] = useState<"all" | DoneBy>(
-    () => (searchParams.get("done") as DoneBy | null) ?? "all"
+  const [personasOverride, setPersonasOverride] = useState<string[] | null>(null);
+  const [sortOverride, setSortOverride] = useState<SortMode | null>(null);
+  const [scopeOverride, setScopeOverride] = useState<"core" | "all" | null>(
+    null
   );
-  const [kindFilter, setKindFilter] = useState<"all" | BreakKind>(
-    () => (searchParams.get("kind") as BreakKind | null) ?? "all"
-  );
-  const [selectedPersonas, setSelectedPersonas] = useState<string[]>(() => {
-    const who = searchParams.get("who");
-    return who ? who.split(",").filter(Boolean) : [];
-  });
-  const [sortBy, setSortBy] = useState<SortMode>(() => {
-    const s = searchParams.get("sort") as SortMode | null;
-    return s && ["featured", "savings", "az", "section"].includes(s)
-      ? s
-      : "featured";
-  });
 
-  const [indexScope, setIndexScope] = useState<"core" | "all">(() =>
-    searchParams.get("scope") === "all" ? "all" : "core"
-  );
-  const [visibleLimit, setVisibleLimit] = useState(24);
+  const query = queryOverride ?? urlDefaults.query;
+  const entityType = entityOverride ?? urlDefaults.entityType;
+  const topic = topicOverride ?? urlDefaults.topic;
+  const regime = regimeOverride ?? urlDefaults.regime;
+  const deadlineFilter = deadlineOverride ?? urlDefaults.deadlineFilter;
+  const doneBy = doneByOverride ?? urlDefaults.doneBy;
+  const kindFilter = kindOverride ?? urlDefaults.kindFilter;
+  const selectedPersonas = personasOverride ?? urlDefaults.selectedPersonas;
+  const sortBy = sortOverride ?? urlDefaults.sortBy;
+  const indexScope = scopeOverride ?? urlDefaults.indexScope;
+
+  const setQuery = (val: string) => {
+    hasInteractedRef.current = true;
+    setQueryOverride(val);
+  };
+  const setEntityType = (val: string) => {
+    hasInteractedRef.current = true;
+    setEntityOverride(val);
+  };
+  const setTopic = (val: string) => {
+    hasInteractedRef.current = true;
+    setTopicOverride(val);
+  };
+  const setRegime = (val: "all" | TaxRegimeLabel) => {
+    hasInteractedRef.current = true;
+    setRegimeOverride(val);
+  };
+  const setDeadlineFilter = (val: "all" | DeadlineCode) => {
+    hasInteractedRef.current = true;
+    setDeadlineOverride(val);
+  };
+  const setDoneBy = (val: "all" | DoneBy) => {
+    hasInteractedRef.current = true;
+    setDoneByOverride(val);
+  };
+  const setKindFilter = (val: "all" | BreakKind) => {
+    hasInteractedRef.current = true;
+    setKindOverride(val);
+  };
+  const setSelectedPersonas = (
+    updater: string[] | ((prev: string[]) => string[])
+  ) => {
+    hasInteractedRef.current = true;
+    setPersonasOverride((prev) => {
+      const current = prev ?? urlDefaults.selectedPersonas;
+      return typeof updater === "function" ? updater(current) : updater;
+    });
+  };
+  const setSortBy = (val: SortMode) => {
+    hasInteractedRef.current = true;
+    setSortOverride(val);
+  };
+  const setIndexScope = (val: "core" | "all") => {
+    hasInteractedRef.current = true;
+    setScopeOverride(val);
+  };
+
+  useEffect(() => {
+    const clearOverridesOnPop = () => {
+      setQueryOverride(null);
+      setEntityOverride(null);
+      setTopicOverride(null);
+      setRegimeOverride(null);
+      setDeadlineOverride(null);
+      setDoneByOverride(null);
+      setKindOverride(null);
+      setPersonasOverride(null);
+      setSortOverride(null);
+      setScopeOverride(null);
+    };
+    window.addEventListener("popstate", clearOverridesOnPop);
+    return () => window.removeEventListener("popstate", clearOverridesOnPop);
+  }, []);
+
+  const [visibleLimit, setVisibleLimit] = useState(12);
   const [copiedUrl, setCopiedUrl] = useState(false);
   const [copiedMd, setCopiedMd] = useState(false);
   const [copiedPrompt, setCopiedPrompt] = useState(false);
@@ -190,6 +319,7 @@ export function DirectoryExplorer({
   }, [breaks]);
 
   useEffect(() => {
+    if (!hasInteractedRef.current) return;
     const params = new URLSearchParams();
     if (query.trim()) params.set("q", query.trim());
     if (entityType !== "all") params.set("entity", entityType);
@@ -277,7 +407,6 @@ export function DirectoryExplorer({
         const haystack = [
           b.title,
           b.summary,
-          b.plain_english ?? "",
           b.act_2025_section,
           b.act_1961_section ?? "",
           ...b.entity_types,
@@ -335,6 +464,7 @@ export function DirectoryExplorer({
   }
 
   function resetAll() {
+    hasInteractedRef.current = true;
     setQuery("");
     setEntityType("all");
     setTopic("all");
@@ -345,10 +475,10 @@ export function DirectoryExplorer({
     setSelectedPersonas([]);
     setSortBy("featured");
     setIndexScope("core");
-    setVisibleLimit(24);
+    setVisibleLimit(12);
   }
 
-  function getRowSavings(item: TaxBreak): number | null {
+  function getRowSavings(item: DirectoryBreakSummary): number | null {
     if (item.max_tax_savings_top_slab_inr === null) return null;
     if (useProfileBracket) {
       if (item.regime === "old" && profileComparison.recommendedRegime === "new") {
@@ -369,7 +499,7 @@ export function DirectoryExplorer({
   const origin = useSyncExternalStore(
     () => () => {},
     () => window.location.origin,
-    () => "https://taxcode.in"
+    () => "https://taxbreaks.in"
   );
   const dynamicPrompt = `Audit my Indian FY 2026–27 tax profile against these ${filtered.length} matching tax breaks (references below). Check Old vs. New Regime and shared caps like Section 123 / 80C (₹1,50,000). Note: I have redacted PAN, Aadhaar, and bank account numbers.\n\n${filtered
     .slice(0, 15)
@@ -400,8 +530,6 @@ export function DirectoryExplorer({
 
   return (
     <div id="index" className="space-y-4">
-      <EligibilityItrWizard onSelectDeadline={(d) => setDeadlineFilter(d)} />
-
       {/* Primary Search, Entity & Filter Control Bar */}
       <div className="no-print bg-white border border-[#e3ddd3] rounded-lg p-4">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-2.5 items-center">
@@ -414,7 +542,7 @@ export function DirectoryExplorer({
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder='Search "80C", "MSME", "LLP", "115BAA"...'
+              placeholder='Search "80C", "retrenchment", "44ADA", "87A"...'
               aria-label="Search tax breaks"
               className="w-full pl-9 pr-10 py-2 text-sm rounded-md border border-[#e3ddd3] bg-[#f7f6f2] focus:bg-white focus:outline-none focus:border-[#141413]"
             />
@@ -432,7 +560,7 @@ export function DirectoryExplorer({
               aria-label="Filter by entity classification"
               className="w-full min-h-[38px] px-3 py-2 text-sm rounded-md border border-[#e3ddd3] bg-[#f7f6f2] focus:bg-white focus:outline-none"
             >
-              <option value="all">All entities (All 10 types)</option>
+              <option value="all">All situations & entities ({allEntityTypes.length})</option>
               {allEntityTypes.map((e) => (
                 <option key={e.name} value={e.name}>
                   {e.name} ({e.count})
@@ -468,7 +596,7 @@ export function DirectoryExplorer({
               className="w-full lg:w-auto min-h-[38px] inline-flex items-center justify-center gap-1.5 px-3 py-2 text-xs font-medium rounded-md border border-[#e3ddd3] bg-[#f7f6f2] hover:bg-[#efece4] whitespace-nowrap cursor-pointer"
             >
               <SlidersHorizontal className="w-3.5 h-3.5" />
-              <span>{moreFiltersOpen ? "Fewer filters" : "More filters"}</span>
+              <span>{moreFiltersOpen ? "Hide filters" : "Filters & ITR check"}</span>
               {activeFilterCount > 0 && (
                 <span className="px-1.5 py-0.2 rounded-full bg-[#c23b22] text-white text-[10px] tabular-nums">
                   {activeFilterCount}
@@ -478,73 +606,12 @@ export function DirectoryExplorer({
           </div>
         </div>
 
-        {/* Compact Quick Filters inside Search Card: Life Events + Due Dates */}
-        <div className="mt-3 pt-3 border-t border-[#efece4] space-y-2">
-          <div className="flex flex-wrap items-center gap-1.5">
-            <span className="text-[11px] font-semibold uppercase tracking-wide text-[#57534e] mr-1">
-              Life events:
-            </span>
-            {LIFE_EVENTS.map((ev) => {
-              const active = selectedPersonas.includes(ev.persona);
-              return (
-                <button
-                  key={ev.label}
-                  type="button"
-                  onClick={() => togglePersona(ev.persona)}
-                  aria-pressed={active}
-                  className={`min-h-[32px] inline-flex items-center px-2.5 py-1 text-xs rounded-full border transition-colors cursor-pointer ${
-                    active
-                      ? "bg-[#141413] text-white border-[#141413]"
-                      : "bg-[#f7f6f2] text-[#57534e] border-[#e3ddd3] hover:text-[#141413] hover:border-[#c23b22]"
-                  }`}
-                >
-                  {ev.label}
-                </button>
-              );
-            })}
-          </div>
-
-          <div
-            aria-label="Filter by statutory deadline"
-            className="flex flex-wrap items-center gap-1.5"
-          >
-            <span className="text-[11px] font-semibold uppercase tracking-wide text-[#57534e] mr-1">
-              Deadlines:
-            </span>
-            {TIMELINE_BUCKETS.map((b) => {
-              const active = deadlineFilter === b.code;
-              const count = deadlineCounts[b.code] ?? 0;
-              return (
-                <button
-                  key={b.code}
-                  type="button"
-                  onClick={() =>
-                    setDeadlineFilter(active && b.code !== "all" ? "all" : b.code)
-                  }
-                  aria-pressed={active}
-                  title={b.sub}
-                  className={`min-h-[32px] inline-flex items-center gap-1.5 px-2.5 py-1 text-xs rounded-full border transition-colors cursor-pointer tabular-nums ${
-                    active
-                      ? "bg-[#141413] text-white border-[#141413]"
-                      : "bg-[#f7f6f2] text-[#141413] border-[#e3ddd3] hover:border-[#c23b22]"
-                  }`}
-                >
-                  <span>{b.label}</span>
-                  <span className={active ? "text-[#fde68a]" : "text-[#c23b22]"}>
-                    {count}
-                  </span>
-                </button>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* Collapsible Filter Drawer (Inline on desktop, Clean Panel on mobile) */}
+        {/* Collapsible Filter Drawer & ITR Wizard (keeps initial view calm and focused) */}
         {moreFiltersOpen && (
           <div className="mt-4 pt-4 border-t border-[#e3ddd3] space-y-4">
             <div className="flex items-center justify-between md:hidden">
               <span className="text-xs font-semibold uppercase tracking-wider text-[#141413]">
-                Refine tax breaks
+                Refine tax breaks & ITR form
               </span>
               <button
                 type="button"
@@ -554,6 +621,68 @@ export function DirectoryExplorer({
               >
                 <X className="w-4 h-4" />
               </button>
+            </div>
+
+            <EligibilityItrWizard onSelectDeadline={(d) => setDeadlineFilter(d)} />
+
+            <div className="space-y-2">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="text-[11px] font-semibold uppercase tracking-wide text-[#57534e] mr-1">
+                  Life events:
+                </span>
+                {LIFE_EVENTS.map((ev) => {
+                  const active = selectedPersonas.includes(ev.persona);
+                  return (
+                    <button
+                      key={ev.label}
+                      type="button"
+                      onClick={() => togglePersona(ev.persona)}
+                      aria-pressed={active}
+                      className={`min-h-[32px] inline-flex items-center px-2.5 py-1 text-xs rounded-full border transition-colors cursor-pointer ${
+                        active
+                          ? "bg-[#141413] text-white border-[#141413]"
+                          : "bg-[#f7f6f2] text-[#57534e] border-[#e3ddd3] hover:text-[#141413] hover:border-[#c23b22]"
+                      }`}
+                    >
+                      {ev.label}
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div
+                aria-label="Filter by statutory deadline"
+                className="flex flex-wrap items-center gap-1.5"
+              >
+                <span className="text-[11px] font-semibold uppercase tracking-wide text-[#57534e] mr-1">
+                  Deadlines:
+                </span>
+                {TIMELINE_BUCKETS.map((b) => {
+                  const active = deadlineFilter === b.code;
+                  const count = deadlineCounts[b.code] ?? 0;
+                  return (
+                    <button
+                      key={b.code}
+                      type="button"
+                      onClick={() =>
+                        setDeadlineFilter(active && b.code !== "all" ? "all" : b.code)
+                      }
+                      aria-pressed={active}
+                      title={b.sub}
+                      className={`min-h-[32px] inline-flex items-center gap-1.5 px-2.5 py-1 text-xs rounded-full border transition-colors cursor-pointer tabular-nums ${
+                        active
+                          ? "bg-[#141413] text-white border-[#141413]"
+                          : "bg-[#f7f6f2] text-[#141413] border-[#e3ddd3] hover:border-[#c23b22]"
+                      }`}
+                    >
+                      <span>{b.label}</span>
+                      <span className={active ? "text-[#fde68a]" : "text-[#c23b22]"}>
+                        {count}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
@@ -679,7 +808,7 @@ export function DirectoryExplorer({
                 type="button"
                 onClick={() => {
                   setIndexScope("core");
-                  setVisibleLimit(24);
+                  setVisibleLimit(12);
                 }}
                 aria-pressed={indexScope === "core"}
                 className={`px-2.5 py-1 rounded font-medium cursor-pointer transition-colors ${
@@ -694,7 +823,7 @@ export function DirectoryExplorer({
                 type="button"
                 onClick={() => {
                   setIndexScope("all");
-                  setVisibleLimit(24);
+                  setVisibleLimit(12);
                 }}
                 aria-pressed={indexScope === "all"}
                 className={`px-2.5 py-1 rounded font-medium cursor-pointer transition-colors ${
@@ -727,8 +856,8 @@ export function DirectoryExplorer({
             }`}
           >
             {useProfileBracket
-              ? `Bracket: Your ${profileMarginalRatePct}% slab`
-              : "Bracket: Top 30% + cess"}
+              ? `Bracket: Your ${profileMarginalRatePct}% (${profileComparison.recommendedRegime === "new" ? "New" : "Old"})`
+              : "Top 30% slab (switch to yours)"}
           </button>
 
           {activeFilterCount > 0 && (
@@ -862,12 +991,17 @@ export function DirectoryExplorer({
                           item.regime === "old" &&
                           profileComparison.recommendedRegime === "new" ? (
                           <p className="text-[11px] font-medium text-[#92400e]">
-                            Old Regime only
+                            Old Regime only (₹0 in New)
                           </p>
                         ) : null}
                         <p className="text-xs text-[#57534e] mt-0.5 tabular-nums">
                           {item.amount_label}
                         </p>
+                        {!useProfileBracket && item.regime === "old" && (
+                          <p className="text-[11px] font-medium text-[#92400e] mt-0.5">
+                            Old Regime only · ₹0 in New
+                          </p>
+                        )}
                       </div>
                       <div className="sm:hidden no-print">
                         <SaveBreakButton slug={item.slug} compact />

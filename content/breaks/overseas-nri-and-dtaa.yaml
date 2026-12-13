@@ -32,7 +32,7 @@
   when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
     return.
   last_verified: '2026-12-12'
-  calculator_anchor: /compare#residency-sec6
+  calculator_anchor: /tools/residency
   who_qualifies:
   - Residence, deemed Indian source, first receipt and business connection all matter.
     Remittance alone is a different question from first receipt.
@@ -77,7 +77,7 @@
   when_to_act: Apply during Tax Year 2026–27 or verify while preparing your FY 2026–27
     return.
   last_verified: '2026-12-12'
-  calculator_anchor: /compare#residency-sec6
+  calculator_anchor: /tools/residency
   who_qualifies:
   - Foreign business controlled in India or a profession set up in India can change
     the result, as can Indian receipt.

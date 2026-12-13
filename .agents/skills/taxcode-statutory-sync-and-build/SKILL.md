@@ -40,4 +40,4 @@ Every YAML break and UI page serves everyday Indian taxpayers alongside tax prac
 - **No Exam Framing:** Never add student/exam study-mode copy. Keep explanations clear, practical, and citation-first.
 - **Plain-English First:** Populate `plain_english` alongside technical fields (`act_2025_section`, `act_1961_section`, `itr_forms`, `audit_or_declaration_forms`, `worked_example`, `cap_group_id`).
 - **Multiple Verifiable Sources:** Include both primary Gazette/Rule citations and e-Filing operational links inside `sources[]`.
-- **Zero-PII Rule:** All calculators (`/compare`, `EligibilityItrWizard`, `PublicCalculatorsStrip`, `BusinessEntityCalculators`, `/saved`) run 100% client-side with zero PII persistence.
+- **Zero-PII Rule:** All calculators (`/compare`, `/tools/*`, `EligibilityItrWizard`, `BusinessEntityCalculators`, `/saved`) run 100% client-side with zero PII persistence.
