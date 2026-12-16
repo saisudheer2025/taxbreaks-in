@@ -9,8 +9,8 @@ import {
   Wrench,
 } from "lucide-react";
 import {
+  getLiveCalendarDeadlines,
   loadAllBreaks,
-  loadCalendarDeadlines,
   loadCapGroups,
   loadTaxMyths,
 } from "@/lib/content";
@@ -24,7 +24,7 @@ import { FAQS, FaqSection } from "@/components/FaqSection";
 import { MythBusterSection } from "@/components/MythBusterSection";
 import { PrintLetterhead } from "@/components/PrintLetterhead";
 
-export const revalidate = 3600;
+export const revalidate = 900;
 
 export const metadata: Metadata = {
   alternates: {
@@ -32,11 +32,11 @@ export const metadata: Metadata = {
   },
 };
 
-export default function HomePage() {
+export default async function HomePage() {
   const breaks = loadAllBreaks();
   const capGroups = loadCapGroups();
   const myths = loadTaxMyths();
-  const deadlines = loadCalendarDeadlines();
+  const deadlines = await getLiveCalendarDeadlines();
 
   const siteUrl = getSiteUrl();
   const todayIso = getTodayIstIso();

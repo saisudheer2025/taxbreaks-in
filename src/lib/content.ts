@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import yaml from "js-yaml";
+import { unstable_cache } from "next/cache";
 import type {
   CalendarDeadline,
   CapGroup,
@@ -15,6 +16,13 @@ import {
   TaxBreakYamlSchema,
   TaxMythYamlSchema,
 } from "./schemas";
+import { readLiveStateRaw } from "./live-store";
+import type {
+  BreakAlertRecord,
+  ExtendedOfficialUpdateItem,
+  LiveAutomationState,
+  LiveCalendarDeadline,
+} from "./live-types";
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 const USE_PROD_CACHE = process.env.NODE_ENV === "production";
@@ -134,6 +142,60 @@ export function loadOfficialUpdates(): OfficialUpdateItem[] {
     .sort((a, b) => b.published_date.localeCompare(a.published_date));
   if (USE_PROD_CACHE) prodCache.officialUpdates = parsed;
   return parsed;
+}
+
+export function loadLastSyncDate(): string | null {
+  const filePath = path.join(CONTENT_DIR, "updates", "source-watchlist.json");
+  if (!fs.existsSync(filePath)) return null;
+  try {
+    const entries = JSON.parse(fs.readFileSync(filePath, "utf-8")) as Array<{
+      last_checked_at?: string;
+    }>;
+    const dates = entries
+      .map((e) => e.last_checked_at)
+      .filter((d): d is string => Boolean(d && /^\d{4}-\d{2}-\d{2}$/.test(d)))
+      .sort();
+    return dates.length > 0 ? dates[dates.length - 1] : null;
+  } catch {
+    return null;
+  }
+}
+
+const getCachedLiveState = unstable_cache(
+  async (): Promise<LiveAutomationState> => readLiveStateRaw(),
+  ["taxbreaks-live-automation-state"],
+  { revalidate: 900, tags: ["live-state", "live-updates", "live-calendar", "live-break-alerts", "live-changes"] }
+);
+
+export async function getLiveAutomationState(): Promise<LiveAutomationState> {
+  return getCachedLiveState();
+}
+
+export async function getLiveOfficialUpdates(): Promise<ExtendedOfficialUpdateItem[]> {
+  const state = await getCachedLiveState();
+  return state.updates;
+}
+
+export async function getLiveCalendarDeadlines(): Promise<LiveCalendarDeadline[]> {
+  const state = await getCachedLiveState();
+  return state.deadlines;
+}
+
+export async function getLiveBreakAlerts(slug: string): Promise<BreakAlertRecord[]> {
+  const state = await getCachedLiveState();
+  return state.break_alerts[slug] ?? [];
+}
+
+export async function getLiveLastSyncDate(): Promise<string | null> {
+  const state = await getCachedLiveState();
+  if (state.sync_runs[0]?.completed_at) {
+    return state.sync_runs[0].completed_at.slice(0, 10);
+  }
+  const dates = state.watchlist
+    .map((w) => w.last_checked_at)
+    .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d))
+    .sort();
+  return dates.length > 0 ? dates[dates.length - 1] : loadLastSyncDate();
 }
 
 export function getBreakBySlug(slug: string): TaxBreak | undefined {

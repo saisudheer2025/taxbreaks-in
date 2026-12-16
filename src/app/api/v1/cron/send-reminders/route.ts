@@ -1,6 +1,6 @@
 import crypto from "crypto";
 import { NextResponse } from "next/server";
-import { loadCalendarDeadlines } from "@/lib/content";
+import { getLiveCalendarDeadlines } from "@/lib/content";
 import { formatIndiaDate } from "@/lib/format";
 import { getSiteUrl, getTodayIstIso } from "@/lib/site-url";
 import { stripCrlf } from "@/lib/tokens";
@@ -50,7 +50,7 @@ async function handleCron(request: Request) {
   }
 
   const todayIst = getTodayIstIso();
-  const deadlines = loadCalendarDeadlines();
+  const deadlines = await getLiveCalendarDeadlines();
   const dueSoon = deadlines.filter((d) => {
     const diff = daysBetweenIso(todayIst, d.date);
     return diff === 14 || diff === 3;

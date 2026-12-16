@@ -21,10 +21,18 @@ function nextDayIcsDate(dateStr: string): string {
   return `${yy}${mm}${dd}`;
 }
 
+function formatDtstampUtc(isoOrDate?: string): string {
+  const dt = isoOrDate ? new Date(isoOrDate) : new Date();
+  const safe = Number.isNaN(dt.getTime()) ? new Date() : dt;
+  return safe.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
+}
+
 export function generateIcsCalendar(
   deadlines: CalendarDeadline[],
-  calName = "TaxBreaks.in FY 2026-27 Statutory Deadlines"
+  calName = "TaxBreaks.in Statutory Tax Deadlines",
+  dtstampIso?: string
 ): string {
+  const dtstamp = formatDtstampUtc(dtstampIso);
   const lines: string[] = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
@@ -32,6 +40,8 @@ export function generateIcsCalendar(
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     `X-WR-CALNAME:${escapeIcsText(calName)}`,
+    "X-PUBLISHED-TTL:PT12H",
+    "REFRESH-INTERVAL;VALUE=DURATION:PT12H",
   ];
 
   for (const item of deadlines) {
@@ -40,7 +50,7 @@ export function generateIcsCalendar(
     lines.push(
       "BEGIN:VEVENT",
       `UID:${item.id}@taxcode-india`,
-      `DTSTAMP:20261212T000000Z`,
+      `DTSTAMP:${dtstamp}`,
       `DTSTART;VALUE=DATE:${start}`,
       `DTEND;VALUE=DATE:${end}`,
       `SUMMARY:${escapeIcsText(item.title)}`,

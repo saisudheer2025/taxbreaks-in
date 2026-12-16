@@ -5,7 +5,7 @@
     "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
     "last_status": 200,
     "content_sha256": "5bd59a1caea70ab1",
-    "last_checked_at": "2026-12-13"
+    "last_checked_at": "2026-12-16"
   },
   {
     "id": "finance-act-2026-gazette",
@@ -13,23 +13,23 @@
     "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf",
     "last_status": 200,
     "content_sha256": "e6a4136fbb3ccb65",
-    "last_checked_at": "2026-12-13"
+    "last_checked_at": "2026-12-16"
   },
   {
     "id": "it-rules-2026-cbdt",
     "name": "Notified Income-tax Rules, 2026 (CBDT PDF)",
     "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf",
     "last_status": 200,
-    "content_sha256": "9b9ad6c13766c4ee",
-    "last_checked_at": "2026-12-13"
+    "content_sha256": "06d710bab61c3dd3",
+    "last_checked_at": "2026-12-16"
   },
   {
     "id": "incometax-efiling-news",
     "name": "Income Tax e-Filing Latest News",
     "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
     "last_status": 200,
-    "content_sha256": "c15fa37400447097",
-    "last_checked_at": "2026-12-13"
+    "content_sha256": "e6f435b9139ec575",
+    "last_checked_at": "2026-12-16"
   },
   {
     "id": "budget-explanatory-memo",
@@ -37,6 +37,6 @@
     "url": "https://www.indiabudget.gov.in/doc/memo.pdf",
     "last_status": 200,
     "content_sha256": "dec1794bc47d09ce",
-    "last_checked_at": "2026-12-13"
+    "last_checked_at": "2026-12-16"
   }
 ]

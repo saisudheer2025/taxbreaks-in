@@ -1,4 +1,6 @@
 import type { DeadlineCode, TaxBreak } from "@tax-engine/core";
+import { formatIndiaDate } from "./format";
+import type { LiveCalendarDeadline } from "./live-types";
 
 export function slugifyLabel(label: string): string {
   return label
@@ -65,6 +67,32 @@ export const DEADLINE_DEFINITIONS: Array<{
       "Statutory exemptions and rates triggered upon employment separation, property sale (54EC 6-month window), or automatic payroll treatment.",
   },
 ];
+
+export function resolveLiveDeadlineDateLabel(
+  code: DeadlineCode,
+  fallbackLabel: string,
+  liveDeadlines: LiveCalendarDeadline[]
+): { dateLabel: string; extendedNote?: string } {
+  const idMap: Partial<Record<DeadlineCode, string>> = {
+    mar_31: "fy-close-mar31",
+    jun_15: "adv-tax-q1",
+    jul_31: "itr-fy2627-salaried",
+    aug_31: "itr-fy2627-non-audit-biz",
+    oct_31: "itr-fy2627-audit",
+  };
+  const targetId = idMap[code];
+  if (!targetId) return { dateLabel: fallbackLabel };
+  const match = liveDeadlines.find((d) => d.id === targetId);
+  if (!match) return { dateLabel: fallbackLabel };
+  const label =
+    code === "jun_15" ? `${formatIndiaDate(match.date)} onwards` : formatIndiaDate(match.date);
+  const extendedNote = match.previous_date
+    ? `Extended from ${formatIndiaDate(match.previous_date)}${
+        match.extended_by_ref ? ` via ${match.extended_by_ref}` : ""
+      }`
+    : undefined;
+  return { dateLabel: label, extendedNote };
+}
 
 export function getAllTopicEntries(breaks: TaxBreak[]): Array<{
   name: string;

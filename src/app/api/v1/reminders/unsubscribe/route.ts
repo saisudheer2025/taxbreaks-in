@@ -1,10 +1,11 @@
 import { NextResponse } from "next/server";
 
-async function handleUnsubscribe(token: string) {
+async function handleUnsubscribe(rawToken: string) {
+  const token = rawToken.trim();
   const supabaseUrl = process.env.SUPABASE_URL;
   const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
 
-  if (!token || !supabaseUrl || !supabaseKey) {
+  if (!/^[a-zA-Z0-9_-]{16,128}$/.test(token) || !supabaseUrl || !supabaseKey) {
     return new NextResponse("Invalid unsubscribe request.", { status: 400 });
   }
 

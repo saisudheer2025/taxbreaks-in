@@ -1,5 +1,65 @@
 [
   {
+    "id": "gov-478ee13136184757",
+    "fingerprint": "478ee13136184757",
+    "category": "Notification",
+    "reference_no": "Notification No. 167/2026",
+    "published_date": "2026-12-15",
+    "title": "Notification No. 167/2026 [F. No.370142/38/2026-TPL] / G.S.R. 1064(E) : Income tax (Twelfth Amendment) Rules, 2026",
+    "summary": "In the Income-tax Rules, 2026 (hereinafter referred to as the said rules), after rule 281B, the following rules shall be inserted, namely: — “281C.",
+    "source_url": "https://www.incometaxindia.gov.in/w/notification-no.-167/2026-f.-no.370142/38/2026-tpl-/-g.s.r.-1064-e-income-tax-twelfth-amendment-rules-2026?redirect=%2Fnotification-rss-feed%2F-%2Fasset_publisher%2Fbxhj%2Frss",
+    "impacted_slugs": [
+      "rnpo-trust-15pct-accumulation",
+      "ltcg-equity-exemption-112a",
+      "house-rent-allowance-hra",
+      "specified-central-government-employee-pension-account",
+      "august-deadline-for-eligible-non-audit-business-returns",
+      "employer-provided-transport-between-home-and-work",
+      "indian-government-allowances-for-service-abroad",
+      "qualifying-nonprofit-expenditure-as-application-of-income",
+      "training-pay-for-qualifying-foreign-government-employees",
+      "transfer-capital-assets-between-a-parent-and-wholly-owned-subsidiary"
+    ],
+    "requires_rule_review": true,
+    "verbatim_quote": "In the Income-tax Rules, 2026 (hereinafter referred to as the said rules), after rule 281B, the following rules shall be inserted, namely: — “281C.",
+    "extracted_sections": [
+      "Section 533",
+      "Section 11",
+      "Section 263(1)(c)",
+      "Section 3(i)",
+      "Section 162",
+      "Section 3"
+    ],
+    "extracted_rules": [
+      "Rule 281B",
+      "Rule 281C",
+      "Rule 281D"
+    ],
+    "analysis_engine": "deterministic-pdf",
+    "corroborated_by": [],
+    "severity": "rate_or_cap_change",
+    "pdf_url": "https://www.incometaxindia.gov.in/documents/81799/15509036/Notification-no-167-2026.pdf/411e73e2-2443-0e71-129b-c150aea9755e?t=1797325653886"
+  },
+  {
+    "id": "gov-60f5cf85fdd8f12d",
+    "fingerprint": "60f5cf85fdd8f12d",
+    "category": "Press Release",
+    "reference_no": "prid=64199",
+    "published_date": "2026-12-15",
+    "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2020-21 Series III due on December 16, 2026",
+    "summary": "In terms of GOI notification F.No. 4(4)-B(W&M)/2020 dated April 13, 2020 (SGB 2020-21 Series III - Issue date June 16, 2020) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable. Accordingly, ",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
+    "impacted_slugs": [
+      "sovereign-gold-bond-maturity"
+    ],
+    "requires_rule_review": true,
+    "extracted_sections": [],
+    "extracted_rules": [],
+    "analysis_engine": "title-only",
+    "corroborated_by": [],
+    "severity": "amendment"
+  },
+  {
     "id": "gov-6eaa5fb07e952a2c",
     "fingerprint": "6eaa5fb07e952a2c",
     "category": "Notification",
@@ -279,6 +339,103 @@
     "requires_rule_review": false
   },
   {
+    "id": "gov-6594110d497d7a6b",
+    "fingerprint": "6594110d497d7a6b",
+    "category": "Press Release",
+    "reference_no": "PIB / ITD Release",
+    "published_date": "2025-12-26",
+    "title": "Initiative to encourage taxpayers to voluntarily review deduction/exemption claims identified as potentially ineligible through risk analytics",
+    "summary": "Identified taxpayers are being requested through SMS and email under the “Non- intrusive Usage of Data to Guide and Enable (NUDGE)” campaign to correct such errors, in view of the due date for filing revised ITRs by 31st December 2025.",
+    "source_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/initiative-to-encourage-taxpayers-to-voluntarily-review-deduction-exemption-claims-identified-as-potentially-ineligible-through-risk-analytics?p_r_p_assetEntryId=13036943&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=initiative-to-encourage-taxpayers-to-voluntarily-review-deduction-exemption-claims-identified-as-potentially-ineligible-through-risk-analytics&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D13036943%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+    "impacted_slugs": [
+      "specified-central-government-employee-pension-account",
+      "donations-to-named-national-sports-culture-and-technology-funds",
+      "revised-return-to-correct-an-eligible-omission"
+    ],
+    "requires_rule_review": true,
+    "verbatim_quote": "Identified taxpayers are being requested through SMS and email under the “Non- intrusive Usage of Data to Guide and Enable (NUDGE)” campaign to correct such errors, in view of the due date for filing revised ITRs by 31st December 2025.",
+    "extracted_sections": [],
+    "extracted_rules": [],
+    "analysis_engine": "deterministic-pdf",
+    "corroborated_by": [],
+    "severity": "amendment",
+    "pdf_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Initiative-to-encourage-taxpayers-to-voluntarily-review-deduction-exemption-claims-identified-PressRelease-23-12-25.pdf/ed3286e0-19a0-1d5d-66d2-457f8bfabdc1?t=1766728295383"
+  },
+  {
+    "id": "gov-cfe386eca25274b8",
+    "fingerprint": "cfe386eca25274b8",
+    "category": "Press Release",
+    "reference_no": "PIB / ITD Release",
+    "published_date": "2025-12-24",
+    "title": "CBDT launches 2nd NUDGE initiative to strengthen voluntary compliance in respect of Foreign Assets",
+    "summary": "The “Non- intrusive Usage of Data to Guide and Enable (NUDGE)” initiative reflects CBDT’s commitment to a forward-looking, technology-enabled and trust-based tax administration focused on promoting accurate reporting and enhancing revenue mobilization.",
+    "source_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-launches-2nd-nudge-initiative-to-strengthen-voluntary-compliance-in-respect-of-foreign-assets?p_r_p_assetEntryId=12751620&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-launches-2nd-nudge-initiative-to-strengthen-voluntary-compliance-in-respect-of-foreign-assets&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D12751620%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+    "impacted_slugs": [
+      "specified-central-government-employee-pension-account",
+      "advance-tax-minimum-liability-threshold",
+      "continue-specified-foreign-exchange-asset-treatment-after-returning",
+      "donations-to-named-national-sports-culture-and-technology-funds",
+      "foreign-income-exclusion-for-residents-not-ordinarily-resident",
+      "foreign-tax-credit-for-residents",
+      "reinvest-an-nri-foreign-exchange-asset-gain",
+      "special-rate-on-nri-long-term-foreign-exchange-assets",
+      "training-pay-for-qualifying-foreign-government-employees"
+    ],
+    "requires_rule_review": true,
+    "verbatim_quote": "The “Non- intrusive Usage of Data to Guide and Enable (NUDGE)” initiative reflects CBDT’s commitment to a forward-looking, technology-enabled and trust-based tax administration focused on promoting accurate reporting and enhancing revenue mobilization.",
+    "extracted_sections": [],
+    "extracted_rules": [],
+    "analysis_engine": "deterministic-pdf",
+    "corroborated_by": [],
+    "severity": "amendment",
+    "pdf_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PressRelease-CBDT-launches-2nd-NUDGE-initiative-to-strengthen-voluntary-compliance-in-respect-of-Foreign-Assets.pdf/4e3bf889-e027-daf6-7b22-ca6deec57da2?t=1766576835181"
+  },
+  {
+    "id": "gov-685a81cdc68d52e4",
+    "fingerprint": "685a81cdc68d52e4",
+    "category": "Press Release",
+    "reference_no": "PIB / ITD Release",
+    "published_date": "2025-12-24",
+    "title": "CBDT Chairman Shri Ravi Agrawal inaugurates Taxpayers’ Lounge at the India International Trade Fair (IITF), 2025, highlighting taxpayers as partners in nation-building",
+    "summary": "Shri Ravi Agrawal, Chairman, Central Board of Direct Taxes (CBDT), inaugurated the Taxpayers’ Lounge today at Hall No. 4, Pragati Maidan, New Delhi, in the august presence of the Members of the CBDT and senior officers of the Income Tax Department.",
+    "source_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-chairman-shri-ravi-agrawal-inaugurates-taxpayers-lounge-at-the-india-international-trade-fair-iitf-2025-highlighting-taxpayers-as-partners-in-nation-building?p_r_p_assetEntryId=12751597&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-chairman-shri-ravi-agrawal-inaugurates-taxpayers-lounge-at-the-india-international-trade-fair-iitf-2025-highlighting-taxpayers-as-partners-in-nation-building&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D12751597%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+    "impacted_slugs": [
+      "specified-central-government-employee-pension-account",
+      "donations-to-named-national-sports-culture-and-technology-funds",
+      "indian-government-allowances-for-service-abroad"
+    ],
+    "requires_rule_review": true,
+    "verbatim_quote": "Shri Ravi Agrawal, Chairman, Central Board of Direct Taxes (CBDT), inaugurated the Taxpayers’ Lounge today at Hall No. 4, Pragati Maidan, New Delhi, in the august presence of the Members of the CBDT and senior officers of the Income Tax Department.",
+    "extracted_sections": [],
+    "extracted_rules": [],
+    "analysis_engine": "deterministic-pdf",
+    "corroborated_by": [],
+    "severity": "amendment",
+    "pdf_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/PressRelease-CBDT-Chairman-Shri-Ravi-Agrawal-inaugurates-Taxpayers-Lounge-17-11-25.pdf/df1d631f-a11e-fe70-f170-a9aecdf4fca3?t=1766576667668"
+  },
+  {
+    "id": "gov-7d287d491ba34384",
+    "fingerprint": "7d287d491ba34384",
+    "category": "Press Release",
+    "reference_no": "PIB / ITD Release",
+    "published_date": "2025-12-23",
+    "title": "CBDT extends the due date of filing of ITRs which were due for filing by 31st July 2025",
+    "summary": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 27th May, 2025 Press Release CBDT extends the due date of filing of ITRs which were due for filing by 31st July 2025.",
+    "source_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-extends-the-due-date-of-filing-of-itrs-which-were-due-for-filing-by-31st-july-2025?p_r_p_assetEntryId=12612795&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-extends-the-due-date-of-filing-of-itrs-which-were-due-for-filing-by-31st-july-2025&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D12612795%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+    "impacted_slugs": [
+      "specified-central-government-employee-pension-account",
+      "approved-agricultural-extension-or-skill-development-spending"
+    ],
+    "requires_rule_review": true,
+    "verbatim_quote": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 27th May, 2025 Press Release CBDT extends the due date of filing of ITRs which were due for filing by 31st July 2025.",
+    "extracted_sections": [],
+    "extracted_rules": [],
+    "analysis_engine": "deterministic-pdf",
+    "corroborated_by": [],
+    "severity": "amendment",
+    "pdf_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/CBDT-extends-the-due-date-of-filing-of-ITRs-which-were-due-for-filing-by-31st-July-2025.pdf/e7b2639b-33e9-7967-015f-18233a1c1774?t=1762867771039"
+  },
+  {
     "id": "gov-6a1ff6ff3716e9f1",
     "fingerprint": "6a1ff6ff3716e9f1",
     "category": "Circular",
@@ -313,5 +470,147 @@
     "source_url": "https://www.incometaxindia.gov.in/w/circular-no.-13-/2025-order-under-section-119-of-tbe-income-tax-act-1961-for-waiver-of-interest-payable-under-section-220-2-due-to-late-payment-of-demand-in-certain-cases?redirect=%2Fcircular-rss-feed%2F-%2Fasset_publisher%2Fbxhj%2Frss",
     "impacted_slugs": [],
     "requires_rule_review": true
+  },
+  {
+    "id": "gov-0fee346ba5edff6f",
+    "fingerprint": "0fee346ba5edff6f",
+    "category": "Press Release",
+    "reference_no": "PIB / ITD Release",
+    "published_date": "2025-11-29",
+    "title": "CBDT extends due date for furnishing Return of Income for the Assessment Year 2025-26 under the Income-tax Act, 1961 (the Act)",
+    "summary": "The Central Board of Direct Taxes has decided to further extend the said ‘specified date’ from 31st October, 2025 to 10th November, 2025.",
+    "source_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-extends-due-date-for-furnishing-return-of-income-for-the-assessment-year-2025-26-under-the-income-tax-act-1961-the-act-?p_r_p_assetEntryId=8463663&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-extends-due-date-for-furnishing-return-of-income-for-the-assessment-year-2025-26-under-the-income-tax-act-1961-the-act-&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D8463663%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+    "impacted_slugs": [
+      "specified-central-government-employee-pension-account",
+      "legacy-profit-deduction-for-a-special-economic-zone-developer"
+    ],
+    "requires_rule_review": true,
+    "verbatim_quote": "The Central Board of Direct Taxes has decided to further extend the said ‘specified date’ from 31st October, 2025 to 10th November, 2025.",
+    "extracted_sections": [
+      "Section 139"
+    ],
+    "extracted_rules": [],
+    "analysis_engine": "deterministic-pdf",
+    "corroborated_by": [],
+    "severity": "amendment",
+    "pdf_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-CBDT-extends-due-date-for-furnishing-Return-of-Income-for-the-Assessment-Year-2025-26-dated-29-10-2025.pdf/79d4ee54-ab1f-a763-818c-64d7f287ab3c?t=1764404823621"
+  },
+  {
+    "id": "gov-4641df94855e8fbc",
+    "fingerprint": "4641df94855e8fbc",
+    "category": "Press Release",
+    "reference_no": "PIB / ITD Release",
+    "published_date": "2025-11-29",
+    "title": "CBDT extends specified date for filing of various reports of audit for the Assessment Year 2025-26",
+    "summary": "The Board has received representations from various professional associations, including Chartered Accountant bodies, highlighting certain difficulties being faced by taxpayers and practitioners in timely completion of audit report.",
+    "source_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-extends-specified-date-for-filing-of-various-reports-of-audit-for-the-assessment-year-2025-26?p_r_p_assetEntryId=8463617&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-extends-specified-date-for-filing-of-various-reports-of-audit-for-the-assessment-year-2025-26&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D8463617%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+    "impacted_slugs": [
+      "specified-central-government-employee-pension-account",
+      "legacy-profit-deduction-for-a-special-economic-zone-developer"
+    ],
+    "requires_rule_review": true,
+    "verbatim_quote": "The Board has received representations from various professional associations, including Chartered Accountant bodies, highlighting certain difficulties being faced by taxpayers and practitioners in timely completion of audit report.",
+    "extracted_sections": [
+      "Section 139"
+    ],
+    "extracted_rules": [],
+    "analysis_engine": "deterministic-pdf",
+    "corroborated_by": [],
+    "severity": "amendment",
+    "pdf_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-CBDT-extends-specified-date-for-filing-report.pdf/9d5f84da-f027-8c48-37f2-3889a71c27d8?t=1764404820048"
+  },
+  {
+    "id": "gov-77babf8f6bade5d4",
+    "fingerprint": "77babf8f6bade5d4",
+    "category": "Press Release",
+    "reference_no": "PIB / ITD Release",
+    "published_date": "2025-11-29",
+    "title": "CBDT further extends the due date of filing of ITRs which were due for filing by 31st July 2025 (already extended to 15th September 2025)",
+    "summary": "The Central Board of Direct Taxes has decided to further extend the due date for filing these ITRs for AY 2025-26 from 15th September, 2025 to 16th September, 2025.",
+    "source_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-further-extends-the-due-date-of-filing-of-itrs-which-were-due-for-filing-by-31st-july-2025-already-extended-to-15th-september-2025-?p_r_p_assetEntryId=8463570&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-further-extends-the-due-date-of-filing-of-itrs-which-were-due-for-filing-by-31st-july-2025-already-extended-to-15th-september-2025-&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D8463570%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+    "impacted_slugs": [
+      "specified-central-government-employee-pension-account"
+    ],
+    "requires_rule_review": true,
+    "verbatim_quote": "The Central Board of Direct Taxes has decided to further extend the due date for filing these ITRs for AY 2025-26 from 15th September, 2025 to 16th September, 2025.",
+    "extracted_sections": [],
+    "extracted_rules": [],
+    "analysis_engine": "deterministic-pdf",
+    "corroborated_by": [],
+    "severity": "amendment",
+    "pdf_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-CBDT-further-extends-the-due-date-of-filing-of-ITRs-which-were-due-for-filing-by-31-July-2025.pdf/33f88165-3e2c-713b-1ab5-7d2bbb5f54cb?t=1764404816648"
+  },
+  {
+    "id": "gov-ca59c4853ef9da2c",
+    "fingerprint": "ca59c4853ef9da2c",
+    "category": "Press Release",
+    "reference_no": "PIB / ITD Release",
+    "published_date": "2025-11-11",
+    "title": "Income Tax Department Cracks Down on Bogus Claims of Deductions & Exemptions",
+    "summary": "This action follows a detailed analysis of the misuse of tax benefits under the Income-tax Act, 1961, often in collusion with professional intermediaries.",
+    "source_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/income-tax-department-cracks-down-on-bogus-claims-of-deductions-exemptions?p_r_p_assetEntryId=6561240&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=income-tax-department-cracks-down-on-bogus-claims-of-deductions-exemptions&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D6561240%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+    "impacted_slugs": [
+      "health-insurance-self-80d",
+      "health-insurance-parents-80d",
+      "education-loan-interest-80e",
+      "donations-80g",
+      "house-rent-allowance-hra",
+      "electric-vehicle-interest",
+      "specified-central-government-employee-pension-account",
+      "specified-disease-treatment",
+      "first-home-interest",
+      "uninsured-senior-medical",
+      "specified-disease-treatment-for-an-eligible-dependant",
+      "health-insurance-for-huf-members"
+    ],
+    "requires_rule_review": true,
+    "verbatim_quote": "This action follows a detailed analysis of the misuse of tax benefits under the Income-tax Act, 1961, often in collusion with professional intermediaries.",
+    "extracted_sections": [],
+    "extracted_rules": [],
+    "analysis_engine": "deterministic-pdf",
+    "corroborated_by": [],
+    "severity": "amendment",
+    "pdf_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-release-ITD-Cracks-Down-on-Bogus-Claims-of-Deductions-Exemptions-dated-14-07-2025.pdf/632d64f9-5b42-b9d0-a2d7-4788a9b68c3f?t=1762867789847"
+  },
+  {
+    "id": "gov-2ae7af9d676f6024",
+    "fingerprint": "2ae7af9d676f6024",
+    "category": "Press Release",
+    "reference_no": "PIB / ITD Release",
+    "published_date": "2025-11-11",
+    "title": "CBDT Signs 174 Advance Pricing Agreements in FY 2024-25",
+    "summary": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 31st March, 2025 PRESS RELEASE CBDT Signs 174 Advance Pricing Agreements in FY 2024-25 The Central Board of Direct Taxes (CBDT) entered into a record 174 Advance Pricing ",
+    "source_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-signs-174-advance-pricing-agreements-in-fy-2024-25?p_r_p_assetEntryId=6557534&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-signs-174-advance-pricing-agreements-in-fy-2024-25&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D6557534%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+    "impacted_slugs": [
+      "specified-central-government-employee-pension-account",
+      "claim-withholding-credit-in-the-year-income-is-assessed",
+      "optional-corporate-rate-for-eligible-manufacturing-companies",
+      "protection-against-paying-tax-already-deducted"
+    ],
+    "requires_rule_review": true,
+    "verbatim_quote": "Government of India Ministry of Finance Department of Revenue Central Board of Direct Taxes ****** New Delhi, 31st March, 2025 PRESS RELEASE CBDT Signs 174 Advance Pricing Agreements in FY 2024-25 The Central Board of Direct Taxes (CBDT) entered into a record 174 Advance Pricing Agreements (APAs) with Indian taxpayers in FY 2024-25.",
+    "extracted_sections": [],
+    "extracted_rules": [],
+    "analysis_engine": "deterministic-pdf",
+    "corroborated_by": [],
+    "severity": "amendment",
+    "pdf_url": "https://www.incometaxindia.gov.in/documents/20117/6490657/Press-Release-CBDT-Signs-174-Advance-Pricing-Agreements-in-FY-2024-25-dated-01-04-2025.pdf/20ddf3dd-5089-2699-e0d8-8e85777f3bf1?t=1762867556841"
+  },
+  {
+    "id": "gov-e9d9da1a1d450c1c",
+    "fingerprint": "e9d9da1a1d450c1c",
+    "category": "Press Release",
+    "reference_no": "PIB / ITD Release",
+    "published_date": "2025-11-11",
+    "title": "CBDT notifies amendments in Income-tax Rules, 1962 to expand the scope of safe harbour rules",
+    "summary": "Official press release published on primary Government of India source.",
+    "source_url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/content/cbdt-notifies-amendments-in-income-tax-rules-1962-to-expand-the-scope-of-safe-harbour-rules?p_r_p_assetEntryId=6557174&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_type=content&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_urlTitle=cbdt-notifies-amendments-in-income-tax-rules-1962-to-expand-the-scope-of-safe-harbour-rules&_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_redirect=https%3A%2F%2Fwww.incometaxindia.gov.in%2Fpress-release-rss-feed%3Fp_p_id%3Dcom_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_r_p_assetEntryId%3D6557174%26_com_liferay_asset_publisher_web_portlet_AssetPublisherPortlet_INSTANCE_bxhj_cur%3D0%26p_r_p_resetCur%3Dfalse",
+    "impacted_slugs": [],
+    "requires_rule_review": false,
+    "extracted_sections": [],
+    "extracted_rules": [],
+    "analysis_engine": "title-only",
+    "corroborated_by": [],
+    "severity": "info"
   }
 ]

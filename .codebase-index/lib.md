@@ -1,7 +1,25 @@
 ## Library Exports & Utilities
 
 ### src/lib/content.ts
-  fn loadAllBreaks, fn loadCapGroups, fn loadTaxMyths, fn loadCalendarDeadlines, fn loadOfficialUpdates, fn getBreakBySlug, fn formatBreakAsMarkdown
+  fn loadAllBreaks, fn loadCapGroups, fn loadTaxMyths, fn loadCalendarDeadlines, fn loadOfficialUpdates, fn loadLastSyncDate, fn getBreakBySlug, fn formatBreakAsMarkdown, fn getLiveAutomationState, fn getLiveOfficialUpdates, fn getLiveCalendarDeadlines, fn getLiveBreakAlerts, fn getLiveLastSyncDate
+
+### src/lib/calendar-sync.ts
+  fn detectDeadlineExtension, fn ensureNextFyCalendarDeadlines
+
+### src/lib/doc-extractor.ts
+  fn extractOfficialDocumentText
+
+### src/lib/legal-analyzer.ts
+  fn analyzeOfficialNotice
+
+### src/lib/live-store.ts
+  fn loadSeedStateFromRepo, fn readLiveStateRaw, fn writeLiveState, fn invalidateLiveCaches
+
+### src/lib/live-sync-orchestrator.ts
+  fn runLiveStatutorySync
+
+### src/lib/notifications.ts
+  fn dispatchUrgentOwnerAlerts, fn dispatchWeeklyOwnerDigest
 
 ### src/lib/format.ts
   fn formatInr, fn formatIndiaDate (Formats an ISO YYYY-MM-DD date into Indian standard "DD MMM YYYY")

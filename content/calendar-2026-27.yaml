@@ -1,118 +1,129 @@
 - id: adv-tax-q1
   date: '2026-06-15'
   title: First advance tax instalment (15%)
-  description: Pay at least 15% of estimated FY 2026-27 net tax liability if net tax
-    after TDS/TCS exceeds ₹10,000 (Sec 58 / 44AD & 44ADA presumptive filers pay 100%
-    by 15 Mar u/s 408(2); mixed-income filers with capital gains/salary should verify
-    quarterly dues).
+  description: >-
+    Pay at least 15% of estimated FY 2026-27 net tax liability if net tax after TDS/TCS
+    exceeds ₹10,000 (Sec 58 / 44AD & 44ADA presumptive filers pay 100% by 15 Mar u/s
+    408(2); mixed-income filers with capital gains/salary should verify quarterly dues).
   personas:
-  - Self-employed
-  - Investor
-  - Landlord
+    - Self-employed
+    - Investor
+    - Landlord
 - id: itr-ay2627-non-audit
   date: '2026-07-31'
   title: Non-audit ITR deadline (prior year FY 2025-26)
-  description: Last date for salaried individuals, freelancers, and non-audit taxpayers
-    to file FY 2025-26 returns without late fee.
+  description: >-
+    Last date for salaried individuals, freelancers, and non-audit taxpayers to file FY
+    2025-26 returns without late fee.
   personas:
-  - Salaried
-  - Self-employed
-  - Investor
+    - Salaried
+    - Self-employed
+    - Investor
 - id: adv-tax-q2
   date: '2026-09-15'
   title: Second advance tax instalment (45% cumulative)
-  description: Reach 45% cumulative advance tax paid for FY 2026-27 to avoid Section
-    425 (earlier 234C) deferment interest.
+  description: >-
+    Reach 45% cumulative advance tax paid for FY 2026-27 to avoid Section 425 (earlier
+    234C) deferment interest.
   personas:
-  - Self-employed
-  - Investor
-  - Landlord
+    - Self-employed
+    - Investor
+    - Landlord
 - id: adv-tax-q3
   date: '2026-12-15'
   title: Third advance tax instalment (75% cumulative)
-  description: Reach 75% cumulative advance tax paid for FY 2026-27 u/s 408, accounting
-    for realised capital gains and freelance receipts.
+  description: >-
+    Reach 75% cumulative advance tax paid for FY 2026-27 u/s 408, accounting for
+    realised capital gains and freelance receipts.
   personas:
-  - Self-employed
-  - Investor
-  - Landlord
+    - Self-employed
+    - Investor
+    - Landlord
 - id: itr-fy2526-belated
   date: '2026-12-31'
   title: Belated & Revised ITR deadline (prior year FY 2025–26 / AY 2026–27)
-  description: Final statutory cutoff u/s 139(4)/139(5) (1961 Act) to file a belated
-    or revised FY 2025–26 return; ₹1,000 late fee if income <= ₹5L else ₹5,000 u/s
-    234F plus applicable 234A/B/C interest.
+  description: >-
+    Final statutory cutoff u/s 139(4)/139(5) (1961 Act) to file a belated or revised FY
+    2025–26 return; ₹1,000 late fee if income <= ₹5L else ₹5,000 u/s 234F plus
+    applicable 234A/B/C interest.
   personas:
-  - Salaried
-  - Self-employed
-  - Investor
-  - Startup founder
+    - Salaried
+    - Self-employed
+    - Investor
+    - Startup founder
 - id: employer-proof-cutoff
   date: '2027-01-31'
   title: Typical employer investment & HRA proof window
-  description: Most payroll teams lock Old Regime investment proofs (80C, 80D, HRA
-    rent receipts) in Jan-Feb; missed proofs can still be claimed directly when filing
-    ITR.
+  description: >-
+    Most payroll teams lock Old Regime investment proofs (80C, 80D, HRA rent receipts)
+    in Jan-Feb; missed proofs can still be claimed directly when filing ITR.
   personas:
-  - Salaried
-  - Renter
+    - Salaried
+    - Renter
 - id: adv-tax-q4
   date: '2027-03-15'
   title: Final advance tax instalment (100%)
-  description: Pay 100% of FY 2026-27 advance tax (and 100% single-shot advance tax
-    u/s 408(2) / 425(3) for Section 58 / 44AD & 44ADA presumptive taxpayers).
+  description: >-
+    Pay 100% of FY 2026-27 advance tax (and 100% single-shot advance tax u/s 408(2) /
+    425(3) for Section 58 / 44AD & 44ADA presumptive taxpayers).
   personas:
-  - Self-employed
-  - Investor
-  - Landlord
+    - Self-employed
+    - Investor
+    - Landlord
 - id: fy-close-mar31
   date: '2027-03-31'
   title: FY 2026-27 investment & tax-gain harvesting cutoff
-  description: Final day to make PPF, ELSS, NPS, 80D health insurance, 80G donations,
-    or LTCG ₹1.25L tax-gain harvesting transactions for Tax Year 2026-27.
+  description: >-
+    Final day to make PPF, ELSS, NPS, 80D health insurance, 80G donations, or LTCG
+    ₹1.25L tax-gain harvesting transactions for Tax Year 2026-27.
   personas:
-  - Salaried
-  - Self-employed
-  - Investor
-  - Homeowner
-  - Donor
+    - Salaried
+    - Self-employed
+    - Investor
+    - Homeowner
+    - Donor
 - id: itr-fy2627-salaried
   date: '2027-07-31'
   title: Salaried & non-business ITR filing deadline (Tax Year 2026-27)
-  description: Statutory ITR-1 / ITR-2 due date u/s 263(1) for salaried individuals
-    and taxpayers without business or professional income.
+  description: >-
+    Statutory ITR-1 / ITR-2 due date u/s 263(1) for salaried individuals and taxpayers
+    without business or professional income.
   personas:
-  - Salaried
-  - Investor
-  - Retired or 60+
+    - Salaried
+    - Investor
+    - Retired or 60+
 - id: itr-fy2627-non-audit-biz
   date: '2027-08-31'
   title: Non-audit business & professional ITR deadline (Tax Year 2026-27)
-  description: Amended statutory due date u/s 263(1) (Finance Act, 2026) for non-audit
-    businesses, 44AD/44ADA presumptive filers, and non-audit firms.
+  description: >-
+    Amended statutory due date u/s 263(1) (Finance Act, 2026) for non-audit businesses,
+    44AD/44ADA presumptive filers, and non-audit firms.
   personas:
-  - Self-employed
-  - Startup founder
+    - Self-employed
+    - Startup founder
 - id: tax-audit-report-sep30
   date: '2027-09-30'
   title: Tax Audit Report & CA Certificate deadline (Forms 3CD, 10DA, 10B)
-  description: Specified date u/s 63 to furnish tax audit reports, Form 10DA (80JJAA),
-    and Form 10B/10BB (RNPOs/trusts) electronically.
+  description: >-
+    Specified date u/s 63 to furnish tax audit reports, Form 10DA (80JJAA), and Form
+    10B/10BB (RNPOs/trusts) electronically.
   personas:
-  - Self-employed
-  - Startup founder
+    - Self-employed
+    - Startup founder
 - id: itr-fy2627-audit
   date: '2027-10-31'
   title: Companies & tax audit ITR filing deadline (Tax Year 2026-27)
-  description: Statutory ITR-3 / ITR-5 / ITR-6 filing deadline for domestic companies
-    and tax-audited businesses/professions.
+  description: >-
+    Statutory ITR-3 / ITR-5 / ITR-6 filing deadline for domestic companies and
+    tax-audited businesses/professions.
   personas:
-  - Self-employed
-  - Startup founder
+    - Self-employed
+    - Startup founder
 - id: itr-fy2627-tp
   date: '2027-11-30'
   title: Transfer pricing (Sec 172 / Form 3CEB) ITR deadline
-  description: Statutory return due date for taxpayers required to furnish an accountant's
-    report on international or specified domestic transactions u/s 172 (earlier 92E).
+  description: >-
+    Statutory return due date for taxpayers required to furnish an accountant's report
+    on international or specified domestic transactions u/s 172 (earlier 92E).
   personas:
-  - Startup founder
+    - Startup founder

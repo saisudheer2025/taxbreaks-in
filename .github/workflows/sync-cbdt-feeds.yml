@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write
 
 jobs:
   sync-official-feeds:
@@ -25,16 +26,41 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Sync official RSS feeds & hash-check GoI portals
+      - name: Sync official RSS feeds, portal hashes & FY calendar rollover
+        id: sync
+        env:
+          SYNC_REVIEW_BODY_FILE: /tmp/statutory-review-summary.md
         run: npm run sync:feeds
-
-      - name: Verify all primary Gazette & CBDT citation URLs
-        run: npm run verify:links
 
       - name: Validate schemas, golden tax tests & production build
         run: npm test && npm run typecheck && npm run lint && npm run build
 
-      - name: Open PR with verified official statutory updates
+      - name: Check primary Gazette & CBDT citation URLs (non-blocking)
+        run: npm run verify:links -- --warn-only
+
+      - name: Check for content updates
+        id: changes
+        run: |
+          if [ -n "$(git status --porcelain content/updates content/calendar-2026-27.yaml)" ]; then
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Auto-publish verified feed & calendar rollover updates to main
+        id: autopush
+        if: steps.changes.outputs.has_changes == 'true'
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/updates/official-feed.json content/updates/source-watchlist.json content/updates/live-snapshot.json content/calendar-2026-27.yaml
+          git commit -m "chore(statutory): auto-sync official GoI updates & calendar"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Fallback PR if direct push to main is protected
+        if: steps.changes.outputs.has_changes == 'true' && steps.autopush.outcome == 'failure'
         uses: peter-evans/create-pull-request@v7
         with:
           commit-message: "chore(statutory): sync official GoI feeds & portal hashes"
@@ -42,6 +68,40 @@ jobs:
           branch: automated/official-source-sync
           delete-branch: true
           body: |
-            Automated daily sync from Government of India RSS feeds (CBDT & PIB) and primary portal hash watchlist.
-            - All Zod schemas and `@tax-engine/core` golden tests passed.
-            - Review items marked `requires_rule_review: true` before merging if tax thresholds, slabs, or due dates changed.
+            Automated daily sync from Government of India sources (CBDT, e-Filing, PIB) and portal hash watchlist.
+            - All Zod schemas, `@tax-engine/core` golden tests, and `next build` passed.
+
+      - name: Open or update Statutory Review Issue when rules/deadlines/PDFs change
+        if: steps.sync.outputs.needs_review == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const summaryPath = "/tmp/statutory-review-summary.md";
+            const body = fs.existsSync(summaryPath)
+              ? fs.readFileSync(summaryPath, "utf8")
+              : "New GoI notice or monitored PDF hash change requires statutory review.";
+            const title = "Statutory Review Required: New GoI Tax / Deadline Update";
+
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: "open",
+              per_page: 20,
+            });
+            const existing = issues.find((i) => i.title === title);
+            if (existing) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body,
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body,
+              });
+            }

@@ -50,6 +50,7 @@ async function checkUrl(
 }
 
 async function main() {
+  const warnOnly = process.argv.includes("--warn-only");
   const breaks = loadAllBreaks();
   const updates = loadOfficialUpdates();
 
@@ -95,6 +96,10 @@ async function main() {
   const failures = results.filter((r) => !r.ok);
   if (failures.length > 0) {
     console.error(`\n${failures.length} external official link check(s) failed.`);
+    if (warnOnly) {
+      console.warn("Continuing because --warn-only is enabled.");
+      return;
+    }
     process.exit(1);
   }
   console.log(`\nAll ${results.length} unique primary official URLs verified cleanly.`);

@@ -1,9 +1,18 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CalendarClock, Download } from "lucide-react";
-import { loadAllBreaks, loadCapGroups } from "@/lib/content";
-import { DEADLINE_DEFINITIONS } from "@/lib/slugs";
+import {
+  getLiveCalendarDeadlines,
+  loadAllBreaks,
+  loadCapGroups,
+} from "@/lib/content";
+import {
+  DEADLINE_DEFINITIONS,
+  resolveLiveDeadlineDateLabel,
+} from "@/lib/slugs";
 import { TaxBreakListCard } from "@/components/TaxBreakListCard";
+
+export const revalidate = 900;
 
 export async function generateStaticParams() {
   return DEADLINE_DEFINITIONS.map((d) => ({ slug: d.slug }));
@@ -35,6 +44,12 @@ export default async function DeadlinePage({
 
   const breaks = loadAllBreaks();
   const capGroups = loadCapGroups();
+  const liveDeadlines = await getLiveCalendarDeadlines();
+  const { dateLabel, extendedNote } = resolveLiveDeadlineDateLabel(
+    def.code,
+    def.dateLabel,
+    liveDeadlines
+  );
   const matchingBreaks = breaks.filter((b) => b.deadline_code === def.code);
 
   return (
@@ -50,11 +65,18 @@ export default async function DeadlinePage({
               Deadlines
             </Link>
             <span>/</span>
-            <span className="text-[#1c1917] font-medium">{def.dateLabel}</span>
+            <span className="text-[#1c1917] font-medium">{dateLabel}</span>
           </nav>
-          <div className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#a83226] mb-1">
-            <CalendarClock className="w-3.5 h-3.5" />
-            <span>{def.dateLabel}</span>
+          <div className="inline-flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#a83226] mb-1">
+            <span className="inline-flex items-center gap-1.5">
+              <CalendarClock className="w-3.5 h-3.5" />
+              <span>{dateLabel}</span>
+            </span>
+            {extendedNote && (
+              <span className="px-2 py-0.5 rounded bg-[#f0fdf4] text-[#166534] border border-[#bbf7d0] normal-case tracking-normal">
+                {extendedNote}
+              </span>
+            )}
           </div>
           <h1 className="font-serif-display text-3xl sm:text-4xl font-medium text-[#1c1917]">
             {def.title}
@@ -66,8 +88,8 @@ export default async function DeadlinePage({
         </div>
 
         <a
-          href="/tax-calendar-2026-27.ics"
-          download="tax-calendar-2026-27.ics"
+          href="/calendar.ics"
+          download="taxbreaks-calendar.ics"
           className="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium rounded-md border border-[#e4dccf] bg-white hover:bg-[#f3ede2] shrink-0"
         >
           <Download className="w-4 h-4" />

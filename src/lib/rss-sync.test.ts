@@ -3,7 +3,9 @@ import { loadAllBreaks } from "./content";
 import {
   isTaxRelevantText,
   matchImpactedBreaks,
+  parseITDLatestNewsHtml,
   parseRssItems,
+  parseSecondaryRssHeadlines,
 } from "./rss-sync";
 
 describe("Official CBDT & PIB RSS Sync Parser & Impact Classifier", () => {
@@ -70,5 +72,54 @@ describe("Official CBDT & PIB RSS Sync Parser & Impact Classifier", () => {
     );
     expect(ppfRes.impactedSlugs).toContain("ppf-public-provident-fund");
     expect(ppfRes.impactedSlugs).toContain("sukanya-samriddhi-yojana");
+  });
+
+  it("extracts notice date from e-Filing Latest News HTML context", () => {
+    const breaks = loadAllBreaks();
+    const html = `
+      <div class="news-row">
+        <span>14-12-2026</span>
+        <a href="/iec/foportal/news/cbd-ext-2026">CBDT Notification regarding ITR-1 due date extension for FY 2026-27</a>
+      </div>
+    `;
+    const items = parseITDLatestNewsHtml(
+      html,
+      "https://www.incometax.gov.in",
+      "Notification",
+      breaks
+    );
+    expect(items).toHaveLength(1);
+    expect(items[0].published_date).toBe("2026-12-14");
+    expect(items[0].requires_rule_review).toBe(true);
+  });
+
+  it("avoids false positives on rough diamond circulars and detects Amendment Rules + secondary feeds", () => {
+    const breaks = loadAllBreaks();
+    const diamond = matchImpactedBreaks(
+      "Circular No. 5/2026: Clarification on the safe harbour rules for sale of rough diamonds in special notified zones",
+      breaks
+    );
+    expect(diamond.impactedSlugs).not.toContain("notified-nabard-bonds");
+    expect(diamond.impactedSlugs).not.toContain(
+      "specified-income-from-a-notified-international-sporting-event"
+    );
+
+    const rules167 = matchImpactedBreaks(
+      "Notification No. 167/2026 : Income tax (Twelfth Amendment) Rules, 2026",
+      breaks
+    );
+    expect(rules167.requiresRuleReview).toBe(true);
+
+    const secondaryXml = `<rss><channel>
+      <item>
+        <title>CBDT extends ITR filing due date for FY 2026-27</title>
+        <link>https://example.com/news/itr-ext</link>
+        <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+        <source>Economic Times</source>
+      </item>
+    </channel></rss>`;
+    const sec = parseSecondaryRssHeadlines(secondaryXml, "Google News");
+    expect(sec).toHaveLength(1);
+    expect(sec[0].source).toBe("Economic Times");
   });
 });

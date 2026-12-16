@@ -3,7 +3,8 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
-import type { OfficialUpdateItem, TaxBreak } from "@tax-engine/core";
+import type { TaxBreak } from "@tax-engine/core";
+import type { ExtendedOfficialUpdateItem } from "@/lib/live-types";
 import { formatIndiaDate } from "@/lib/format";
 
 type UpdateFilter =
@@ -18,7 +19,7 @@ export function UpdatesExplorerClient({
   updates,
   breaks,
 }: {
-  updates: OfficialUpdateItem[];
+  updates: ExtendedOfficialUpdateItem[];
   breaks: TaxBreak[];
 }) {
   const [filter, setFilter] = useState<UpdateFilter>("all");
@@ -59,7 +60,7 @@ export function UpdatesExplorerClient({
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap gap-1.5">
+      <div className="no-print flex flex-wrap gap-1.5">
         {chips.map((c) => (
           <button
             key={c.id}
@@ -88,13 +89,20 @@ export function UpdatesExplorerClient({
                 <span className="font-semibold text-[#1c1917] tabular-nums">
                   {formatIndiaDate(u.published_date)}
                 </span>
-                <span className="px-2 py-0.5 rounded bg-[#f3ede2] text-[#1c1917] font-medium">
+                <span className="px-2 py-0.5 rounded bg-[#f3ede2] text-[#1c1917] font-medium whitespace-nowrap">
                   {u.category}
                 </span>
                 <span className="text-[#57534e]">{u.reference_no}</span>
                 {u.requires_rule_review && (
-                  <span className="px-2 py-0.5 rounded bg-[#fffbeb] text-[#92400e] border border-[#fde68a] font-medium">
+                  <span className="px-2 py-0.5 rounded bg-[#fffbeb] text-[#92400e] border border-[#fde68a] font-medium whitespace-nowrap">
                     Affects tax breaks
+                  </span>
+                )}
+                {u.analysis_engine && u.analysis_engine !== "title-only" && (
+                  <span className="px-2 py-0.5 rounded bg-[#f0fdf4] text-[#166534] border border-[#bbf7d0] text-[10px] font-medium whitespace-nowrap">
+                    {u.analysis_engine === "ai-gateway"
+                      ? "AI + PDF Verified"
+                      : "PDF Extracted"}
                   </span>
                 )}
               </div>
@@ -105,6 +113,11 @@ export function UpdatesExplorerClient({
               <p className="text-sm text-[#57534e] leading-relaxed">
                 {u.summary}
               </p>
+              {u.verbatim_quote && (
+                <blockquote className="text-xs text-[#57534e] border-l-2 border-[#e4dccf] pl-3 italic">
+                  &ldquo;{u.verbatim_quote}&rdquo;
+                </blockquote>
+              )}
 
               <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
                 <div className="flex flex-wrap items-center gap-1.5">
@@ -124,12 +137,12 @@ export function UpdatesExplorerClient({
                 </div>
 
                 <a
-                  href={u.source_url}
+                  href={u.pdf_url || u.source_url}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-xs font-medium text-[#1c1917] hover:text-[#a83226] underline shrink-0"
                 >
-                  Original source
+                  {u.pdf_url ? "Official PDF" : "Original source"}
                   <ExternalLink className="w-3 h-3" />
                 </a>
               </div>

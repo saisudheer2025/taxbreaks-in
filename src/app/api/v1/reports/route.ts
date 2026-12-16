@@ -7,7 +7,13 @@ import { stripCrlf } from "@/lib/tokens";
 const MistakeReportSchema = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/),
   details: z.string().min(10).max(1000),
-  sourceUrl: z.string().url().max(300).optional().or(z.literal("")),
+  sourceUrl: z
+    .string()
+    .url()
+    .max(300)
+    .refine((v) => /^https?:\/\//i.test(v), "Source URL must use http or https.")
+    .optional()
+    .or(z.literal("")),
   website: z.string().max(100).optional(), // Silent honeypot
 });
 

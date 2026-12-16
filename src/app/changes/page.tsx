@@ -1,6 +1,10 @@
 import Link from "next/link";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, RefreshCw } from "lucide-react";
+import { getLiveAutomationState } from "@/lib/content";
+import { formatIndiaDate } from "@/lib/format";
 import { PrintLetterhead } from "@/components/PrintLetterhead";
+
+export const revalidate = 900;
 
 export const metadata = {
   title: "What Changed in FY 2026–27 (Income-tax Act, 2025, Finance Act & Rules 2026)",
@@ -125,7 +129,10 @@ const CHANGES = [
   },
 ];
 
-export default function ChangesPage() {
+export default async function ChangesPage() {
+  const liveState = await getLiveAutomationState();
+  const dynamicChanges = liveState.dynamic_changes;
+
   return (
     <div className="max-w-5xl mx-auto px-4 py-8 sm:py-12 space-y-6">
       <PrintLetterhead subtitle="Summary of Key Statutory Changes — Tax Year 2026–27" />
@@ -195,6 +202,63 @@ export default function ChangesPage() {
           </tbody>
         </table>
       </div>
+
+      {dynamicChanges.length > 0 && (
+        <section className="space-y-3 pt-2">
+          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#166534]">
+            <RefreshCw className="w-3.5 h-3.5" />
+            <span>Newly Synced Official Amendments &amp; Extensions</span>
+          </div>
+          <div className="bg-white border border-[#e3ddd3] rounded-lg overflow-x-auto">
+            <table className="w-full text-sm text-left">
+              <thead className="bg-[#f7f6f2] border-b border-[#e3ddd3] text-[11px] uppercase tracking-wider text-[#57534e]">
+                <tr>
+                  <th className="px-4 py-3 font-semibold">Notice / Provision</th>
+                  <th className="px-4 py-3 font-semibold">Earlier</th>
+                  <th className="px-4 py-3 font-semibold">Latest Official Position</th>
+                  <th className="px-4 py-3 font-semibold">Date &amp; Source</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#e3ddd3]">
+                {dynamicChanges.map((dc) => (
+                  <tr key={`${dc.reference_no}-${dc.sourceUrl}`} className="align-top">
+                    <td className="px-4 py-3.5 font-medium text-[#141413]">
+                      {dc.slug ? (
+                        <Link
+                          href={`/breaks/${dc.slug}`}
+                          className="hover:text-[#c23b22] hover:underline"
+                        >
+                          {dc.item}
+                        </Link>
+                      ) : (
+                        dc.item
+                      )}
+                    </td>
+                    <td className="px-4 py-3.5 text-xs text-[#57534e]">{dc.before}</td>
+                    <td className="px-4 py-3.5 text-xs font-medium text-[#141413]">
+                      {dc.now}
+                    </td>
+                    <td className="px-4 py-3.5 text-xs text-[#57534e] space-y-1">
+                      <span className="block tabular-nums font-medium text-[#141413]">
+                        {formatIndiaDate(dc.published_date)}
+                      </span>
+                      <a
+                        href={dc.sourceUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-[11px] text-[#c23b22] hover:underline"
+                      >
+                        {dc.sourceLabel}
+                        <ExternalLink className="w-3 h-3" />
+                      </a>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
     </div>
   );
 }

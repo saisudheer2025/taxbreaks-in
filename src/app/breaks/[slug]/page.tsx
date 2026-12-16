@@ -16,9 +16,9 @@ import {
 } from "lucide-react";
 import {
   getBreakBySlug,
+  getLiveAutomationState,
   loadAllBreaks,
   loadCapGroups,
-  loadOfficialUpdates,
 } from "@/lib/content";
 import { formatIndiaDate, formatInr } from "@/lib/format";
 import { getPublicGitHubRepo, isGitHubTriageConfigured } from "@/lib/env-status";
@@ -31,6 +31,8 @@ import { PrintLetterhead } from "@/components/PrintLetterhead";
 import { RegimeBadge } from "@/components/RegimeBadge";
 import { ReportMistakeBox } from "@/components/ReportMistakeBox";
 import { SaveBreakButton } from "@/components/SaveBreakButton";
+
+export const revalidate = 900;
 
 export async function generateStaticParams() {
   return loadAllBreaks().map((b) => ({ slug: b.slug }));
@@ -72,8 +74,13 @@ export default async function BreakDetailPage({
     ? capGroups.find((g) => g.id === item.cap_group_id)
     : undefined;
 
-  const linkedUpdates = loadOfficialUpdates().filter((u) =>
+  const liveState = await getLiveAutomationState();
+  const linkedUpdates = liveState.updates.filter((u) =>
     u.impacted_slugs.includes(item.slug)
+  );
+  const liveBreakAlerts = liveState.break_alerts[item.slug] ?? [];
+  const activeBreakClashes = liveState.clashes.filter(
+    (c) => c.status === "active" && c.impacted_slugs.includes(item.slug)
   );
   const legalContext = resolveLegalDossierContext(item);
 
@@ -191,6 +198,66 @@ export default async function BreakDetailPage({
           <p className="text-base text-[#57534e] mt-3 leading-relaxed">
             {item.summary}
           </p>
+
+          {(activeBreakClashes.length > 0 || liveBreakAlerts.length > 0) && (
+            <div className="mt-5 space-y-2.5">
+              {activeBreakClashes.map((clash) => (
+                <div
+                  key={clash.id}
+                  className="bg-[#fef2f2] border border-[#fecaca] rounded-lg p-4 space-y-1.5"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#991b1b]">
+                      <ShieldAlert className="w-3.5 h-3.5" />
+                      Active Source Clash / Rule Review ({formatIndiaDate(clash.detected_at)})
+                    </span>
+                    <Link
+                      href="/updates"
+                      className="text-[11px] font-medium text-[#991b1b] underline"
+                    >
+                      Inspect live tracker →
+                    </Link>
+                  </div>
+                  <p className="text-sm font-semibold text-[#1c1917]">{clash.title}</p>
+                  <p className="text-xs text-[#57534e] leading-relaxed">{clash.summary}</p>
+                </div>
+              ))}
+
+              {liveBreakAlerts.slice(0, 2).map((alert) => (
+                <div
+                  key={`${alert.reference_no}-${alert.published_date}`}
+                  className="bg-[#fffbeb] border border-[#fde68a] rounded-lg p-4 space-y-1.5"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#92400e]">
+                      <RefreshCw className="w-3.5 h-3.5" />
+                      Recent Official Update · {formatIndiaDate(alert.published_date)}
+                    </span>
+                    <span className="text-[10px] px-1.5 py-0.5 rounded bg-white border border-[#fde68a] text-[#78350f]">
+                      {alert.analysis_engine === "ai-gateway"
+                        ? "AI + Official PDF"
+                        : "Official PDF Extracted"}
+                    </span>
+                  </div>
+                  <p className="text-sm font-medium text-[#1c1917]">{alert.headline}</p>
+                  {alert.verbatim_quote && (
+                    <blockquote className="text-xs text-[#78350f] border-l-2 border-[#f59e0b] pl-2.5 italic">
+                      &ldquo;{alert.verbatim_quote}&rdquo;
+                    </blockquote>
+                  )}
+                  <a
+                    href={alert.source_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-xs font-medium text-[#a83226] hover:underline"
+                  >
+                    Read primary notice ({alert.reference_no})
+                    <ExternalLink className="w-3 h-3" />
+                  </a>
+                </div>
+              ))}
+            </div>
+          )}
 
           {showSimpleTakeaway && (
             <div className="mt-5 bg-[#faf7f2] border border-[#e4dccf] rounded-lg p-4">
@@ -386,19 +453,26 @@ export default async function BreakDetailPage({
                 {linkedUpdates.length > 0 && (
                   <div className="pt-2 border-t border-[#f3ede2] divide-y divide-[#f3ede2]">
                     {linkedUpdates.map((u) => (
-                      <div key={u.id} className="py-2 text-xs">
-                        <span className="font-semibold text-[#1c1917] tabular-nums">
-                          {formatIndiaDate(u.published_date)}
-                        </span>{" "}
-                        ·{" "}
-                        <a
-                          href={u.source_url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="font-medium text-[#a83226] hover:underline"
-                        >
-                          {u.title}
-                        </a>
+                      <div key={u.id} className="py-2 text-xs space-y-1">
+                        <div>
+                          <span className="font-semibold text-[#1c1917] tabular-nums">
+                            {formatIndiaDate(u.published_date)}
+                          </span>{" "}
+                          ·{" "}
+                          <a
+                            href={u.pdf_url || u.source_url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="font-medium text-[#a83226] hover:underline"
+                          >
+                            {u.title}
+                          </a>
+                        </div>
+                        {u.verbatim_quote && (
+                          <p className="text-[11px] text-[#57534e] italic">
+                            &ldquo;{u.verbatim_quote}&rdquo;
+                          </p>
+                        )}
                       </div>
                     ))}
                   </div>
