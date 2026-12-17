@@ -58,3 +58,9 @@ Parchment background, card surfaces on subtle section bands. Print-optimized wit
 - **Card:** White surface on parchment, hairline border (#e3ddd3).
 - **Button primary:** Vermilion background, white text.
 - **Badges:** Emerald for active, amber for caution.
+
+## Behavioral UX & Content Flow
+- **Everyday Plain English First:** Primary UI labels describe taxpayer outcomes ("Tax Savers", "Compare Old vs. New", "Health insurance cap") while statutory section numbers (`Sec 123 / 80C`, `Rule 279`, `1961↔2025`) remain one tap away or cleanly visible in secondary metadata.
+- **Cognitive-Load & Rule of Three:** Pages lead with at most 3 high-signal choices per row, scannable question-based subheadings, 2–3 line summary blocks, and inline `?` plain-English explainers (`TaxTooltip`).
+- **Goal-Gradient Momentum:** Multi-step calculators start with Standard Deduction / smart defaults pre-applied (~20% progress) and show visual cap meters (`80C`, `80D`, `80CCD(1B)`) + Indian Lakhs/Crores in words under inputs.
+- **Mobile Thumb Ergonomics:** Sticky bottom navigation (`MobileBottomNav`, `< lg`), minimum 44px touch targets, `inputMode="numeric"` + `step={1}`, and 0px horizontal overflow at `375px`.

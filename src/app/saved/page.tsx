@@ -9,9 +9,9 @@ import { PrintLetterhead } from "@/components/PrintLetterhead";
 import { SavedListClient } from "@/components/SavedListClient";
 
 export const metadata = {
-  title: "Saved Tax Breaks & Shared-Cap Check",
+  title: "My Tax-Saver Checklist & Cap Check",
   description:
-    "Review your locally saved Indian tax breaks, detect overlapping 80C/80D shared statutory caps, export .ics calendar reminders, or sync across devices.",
+    "Track tax breaks you plan to claim this year, check overlapping 80C/80D shared limits, share on WhatsApp, or export .ics deadline reminders.",
   alternates: { canonical: "/saved" },
 };
 
@@ -22,18 +22,18 @@ export default function SavedPage() {
 
   return (
     <div className="max-w-5xl mx-auto px-4 py-8 sm:py-12">
-      <PrintLetterhead subtitle="Saved Tax Breaks & Shared-Cap Checklist (FY 2026–27)" />
+      <PrintLetterhead subtitle="My Tax-Saver Checklist & Shared-Cap Check (FY 2026–27)" />
 
       <div className="no-print mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#c23b22] mb-1">
-            Your Checklist
+          <p className="text-xs font-semibold uppercase tracking-wider text-emerald-700 mb-1">
+            Personal Tax Plan · 100% On Your Device
           </p>
-          <h1 className="font-serif-display text-3xl sm:text-4xl font-medium text-[#141413]">
-            Saved tax breaks & cap check
+          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+            My Tax-Saver Checklist
           </h1>
-          <p className="text-sm text-[#57534e] mt-2">
-            Saved on this device with automatic overlap checks across shared statutory limits (like Section 123 / 80C).
+          <p className="text-sm text-slate-600 mt-2">
+            Keep track of breaks you want to claim this year. We warn you automatically if two items share the same statutory limit (like ₹1.5L 80C).
           </p>
         </div>
 

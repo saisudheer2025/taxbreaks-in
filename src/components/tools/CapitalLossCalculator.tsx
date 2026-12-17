@@ -1,14 +1,20 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { TrendingDown, TrendingUp } from "lucide-react";
+import { TrendingUp } from "lucide-react";
 import {
   computeCapitalLossSetOff,
   computeEquityCapitalGains,
 } from "@tax-engine/core";
 import { formatInr } from "@/lib/storage";
+import { SliderNumberInput } from "@/components/ui/SliderNumberInput";
+import { ToggleChipGroup } from "@/components/ui/ToggleChipGroup";
+import { WizardShell } from "@/components/ui/WizardShell";
 
 export function CapitalLossCalculator() {
+  const [step, setStep] = useState(1);
+  const [showAll, setShowAll] = useState(false);
+
   const [stcg, setStcg] = useState(150_000);
   const [ltcg, setLtcg] = useState(325_000);
   const [stcl, setStcl] = useState(100_000);
@@ -39,148 +45,159 @@ export function CapitalLossCalculator() {
   );
 
   const taxWithCess = Math.round(cgTax.totalCapitalGainsTaxInr * 1.04);
+  const totalGains = Math.max(1, stcg + ltcg);
+  const taxSharePct = Math.min(100, Math.round((taxWithCess / totalGains) * 100));
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-      <div className="lg:col-span-6 bg-white border border-[#e4dccf] rounded-lg p-5 space-y-4">
-        <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#c23b22]">
-          <TrendingDown className="w-4 h-4" />
-          <span>Realized Gains, Current Losses &amp; Brought-Forward Losses</span>
-        </div>
+      <div className="lg:col-span-6">
+        <WizardShell
+          step={step}
+          totalSteps={2}
+          stepLabels={["Stock Gains", "Losses & Filing"]}
+          onStepChange={setStep}
+          showAll={showAll}
+          onToggleShowAll={() => setShowAll((v) => !v)}
+          onBack={() => setStep(1)}
+          onNext={() => setStep(2)}
+          nextLabel="Next: Losses & Carry-Forward"
+        >
+          {(showAll || step === 1) && (
+            <div className="bg-white border border-slate-200 rounded-2xl p-5 space-y-4 shadow-xs">
+              <h2 className="text-base font-bold text-slate-900">
+                1. Realized stock &amp; equity MF gains
+              </h2>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-          <label htmlFor="cg-tool-stcg">
-            <span className="font-medium text-[#141413] block mb-1">
-              Equity STCG u/s 196 / 111A (₹)
-            </span>
-            <input
-              id="cg-tool-stcg"
-              type="number"
-              min={0}
-              step={1}
-              value={stcg || ""}
-              onChange={(e) => setStcg(Number(e.target.value) || 0)}
-              className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-            />
-          </label>
-          <label htmlFor="cg-tool-ltcg">
-            <span className="font-medium text-[#141413] block mb-1">
-              Equity LTCG u/s 198 / 112A (₹)
-            </span>
-            <input
-              id="cg-tool-ltcg"
-              type="number"
-              min={0}
-              step={1}
-              value={ltcg || ""}
-              onChange={(e) => setLtcg(Number(e.target.value) || 0)}
-              className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-            />
-          </label>
-          <label htmlFor="cg-tool-stcl">
-            <span className="font-medium text-[#141413] block mb-1">
-              Short-Term Loss (Current / B/F)
-            </span>
-            <input
-              id="cg-tool-stcl"
-              type="number"
-              min={0}
-              step={1}
-              value={stcl || ""}
-              onChange={(e) => setStcl(Number(e.target.value) || 0)}
-              className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-            />
-          </label>
-          <label htmlFor="cg-tool-ltcl">
-            <span className="font-medium text-[#141413] block mb-1">
-              Long-Term Loss (Current / B/F)
-            </span>
-            <input
-              id="cg-tool-ltcl"
-              type="number"
-              min={0}
-              step={1}
-              value={ltcl || ""}
-              onChange={(e) => setLtcl(Number(e.target.value) || 0)}
-              className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-            />
-          </label>
-          <label htmlFor="cg-tool-basic" className="sm:col-span-2">
-            <span className="font-medium text-[#141413] block mb-1">
-              Resident unexhausted basic exemption (optional, ₹4L New / ₹2.5L Old minus normal income)
-            </span>
-            <input
-              id="cg-tool-basic"
-              type="number"
-              min={0}
-              step={1}
-              value={unexhaustedBasic || ""}
-              placeholder="0"
-              onChange={(e) => setUnexhaustedBasic(Number(e.target.value) || 0)}
-              className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-            />
-          </label>
-        </div>
+              <SliderNumberInput
+                id="cg-tool-stcg"
+                label="Short-Term Gains (sold < 12 months, 20%)"
+                glossaryKey="STCG"
+                value={stcg}
+                max={2_000_000}
+                step={10_000}
+                onChange={setStcg}
+              />
 
-        <label htmlFor="cg-tool-timely" className="flex items-center gap-2 text-xs text-[#141413] cursor-pointer">
-          <input
-            id="cg-tool-timely"
-            type="checkbox"
-            checked={timelyFiled}
-            onChange={(e) => setTimelyFiled(e.target.checked)}
-            className="w-4 h-4 rounded accent-[#141413]"
-          />
-          <span>Filed return on or before Sec 263(1) due date (required for 8-year carry-forward)</span>
-        </label>
+              <SliderNumberInput
+                id="cg-tool-ltcg"
+                label="Long-Term Gains (sold > 12 months, 12.5%)"
+                hint="First ₹1.25 Lakh LTCG every year is 100% tax-free."
+                glossaryKey="LTCG"
+                value={ltcg}
+                max={3_000_000}
+                step={10_000}
+                onChange={setLtcg}
+              />
+            </div>
+          )}
+
+          {(showAll || step === 2) && (
+            <div className="bg-white border border-slate-200 rounded-2xl p-5 space-y-4 shadow-xs">
+              <h2 className="text-base font-bold text-slate-900">
+                2. Losses to offset &amp; filing status
+              </h2>
+
+              <SliderNumberInput
+                id="cg-tool-stcl"
+                label="Short-Term Loss (Current + Brought Forward)"
+                hint="Can offset both STCG and LTCG."
+                value={stcl}
+                max={1_500_000}
+                step={10_000}
+                onChange={setStcl}
+              />
+
+              <SliderNumberInput
+                id="cg-tool-ltcl"
+                label="Long-Term Loss (Current + Brought Forward)"
+                hint="Can only offset Long-Term Capital Gains."
+                value={ltcl}
+                max={1_500_000}
+                step={10_000}
+                onChange={setLtcl}
+              />
+
+              <SliderNumberInput
+                id="cg-tool-basic"
+                label="Unexhausted Basic Exemption (optional)"
+                hint="Only if your normal salary/other income is below ₹4L (New) or ₹2.5L (Old)."
+                value={unexhaustedBasic}
+                max={400_000}
+                step={10_000}
+                onChange={setUnexhaustedBasic}
+              />
+
+              <ToggleChipGroup
+                question="Did you file ITR on or before the due date (Sec 263)?"
+                hint="Timely filing is mandatory to carry forward unused losses for 8 years."
+                value={timelyFiled ? "yes" : "no"}
+                onChange={(v) => setTimelyFiled(v === "yes")}
+                options={[
+                  { value: "yes", label: "Yes, filed on time" },
+                  { value: "no", label: "No, belated return" },
+                ]}
+              />
+            </div>
+          )}
+        </WizardShell>
       </div>
 
-      <div className="lg:col-span-6 space-y-4">
-        <div className="bg-[#141413] text-white rounded-lg p-5 space-y-1.5">
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#fde68a]">
-            <TrendingUp className="w-4 h-4 text-[#4ade80]" />
+      <div className="lg:col-span-6 lg:sticky lg:top-20 space-y-4">
+        <div className="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 space-y-3 tabular-nums shadow-sm">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-400">
+            <TrendingUp className="w-4 h-4" />
             <span>Net Equity Capital Gains Tax (incl. 4% cess)</span>
           </div>
-          <p className="font-serif-display text-3xl font-medium tabular-nums">
+          <p className="text-3xl sm:text-4xl font-bold">
             {formatInr(taxWithCess)}
           </p>
-          <p className="text-xs text-white/75 tabular-nums">
+          <p className="text-xs text-slate-300">
             STCG tax (20%): {formatInr(cgTax.stcgTaxInr)} · LTCG tax (12.5% above ₹1.25L):{" "}
             {formatInr(cgTax.ltcgTaxInr)}
           </p>
+          <div className="h-2.5 w-full rounded-full bg-slate-800 overflow-hidden">
+            <div
+              className="h-full bg-emerald-500 transition-all duration-300"
+              style={{ width: `${Math.max(4, 100 - taxSharePct)}%` }}
+            />
+          </div>
+          <p className="text-[11px] text-slate-400">
+            Effective tax on gross gains: {taxSharePct}%
+          </p>
         </div>
 
-        <div className="bg-white border border-[#e4dccf] rounded-lg p-5 space-y-2.5 text-xs tabular-nums">
-          <p className="font-semibold uppercase tracking-wider text-[#57534e]">
+        <div className="bg-white border border-slate-200 rounded-2xl p-5 space-y-2.5 text-xs tabular-nums shadow-xs">
+          <p className="font-bold uppercase tracking-wider text-slate-500">
             Set-Off &amp; 8-Year Carry-Forward Breakdown
           </p>
-          <div className="space-y-1.5">
+          <div className="space-y-2">
             <p className="flex justify-between">
-              <span className="text-[#57534e]">Net taxable STCG after loss set-off:</span>
-              <strong className="text-[#141413]">{formatInr(lossResult.netTaxableStcgInr)}</strong>
+              <span className="text-slate-600">Net taxable STCG after loss set-off:</span>
+              <strong className="text-slate-900">{formatInr(lossResult.netTaxableStcgInr)}</strong>
             </p>
             <p className="flex justify-between">
-              <span className="text-[#57534e]">Net taxable LTCG before ₹1.25L exemption:</span>
-              <strong className="text-[#141413]">{formatInr(lossResult.netTaxableLtcgInr)}</strong>
+              <span className="text-slate-600">Net taxable LTCG before ₹1.25L exemption:</span>
+              <strong className="text-slate-900">{formatInr(lossResult.netTaxableLtcgInr)}</strong>
             </p>
             <p className="flex justify-between">
-              <span className="text-[#57534e]">Sec 198(2) ₹1,25,000 LTCG exemption used:</span>
-              <strong className="text-[#166534]">{formatInr(cgTax.ltcgExemptInr)}</strong>
+              <span className="text-slate-600">Sec 198(2) ₹1,25,000 LTCG exemption used:</span>
+              <strong className="text-emerald-700">{formatInr(cgTax.ltcgExemptInr)}</strong>
             </p>
-            <p className="flex justify-between pt-2 border-t border-[#f3ede2]">
-              <span className="text-[#57534e]">Carry-forward STCL (8 tax years):</span>
-              <strong className="text-[#166534]">{formatInr(lossResult.carryForwardStclInr)}</strong>
+            <p className="flex justify-between pt-2 border-t border-slate-100">
+              <span className="text-slate-600">Carry-forward STCL (8 tax years):</span>
+              <strong className="text-emerald-700">{formatInr(lossResult.carryForwardStclInr)}</strong>
             </p>
             <p className="flex justify-between">
-              <span className="text-[#57534e]">Carry-forward LTCL (8 tax years):</span>
-              <strong className="text-[#166534]">{formatInr(lossResult.carryForwardLtclInr)}</strong>
+              <span className="text-slate-600">Carry-forward LTCL (8 tax years):</span>
+              <strong className="text-emerald-700">{formatInr(lossResult.carryForwardLtclInr)}</strong>
             </p>
             {lossResult.forfeitedLossInr > 0 && (
-              <p className="text-[#c23b22] font-medium">
+              <p className="text-rose-600 font-semibold">
                 Carry-forward forfeited (belated ITR): {formatInr(lossResult.forfeitedLossInr)}
               </p>
             )}
           </div>
-          <p className="text-[11px] text-[#57534e] pt-1">{lossResult.explanation}</p>
+          <p className="text-[11px] text-slate-500 pt-1">{lossResult.explanation}</p>
         </div>
       </div>
     </div>

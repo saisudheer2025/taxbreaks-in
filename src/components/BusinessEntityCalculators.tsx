@@ -1,14 +1,21 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { Building2, Clock, Users } from "lucide-react";
 import {
   compareCorporateTax115baa,
   computeMsme43bhCutoff,
   computePartnerRemuneration40b,
 } from "@tax-engine/core";
 import { formatIndiaDate, formatInr } from "@/lib/format";
+import { SliderNumberInput } from "@/components/ui/SliderNumberInput";
+import { ToggleChipGroup } from "@/components/ui/ToggleChipGroup";
+
+type BizToolMode = "llp" | "msme" | "corp";
 
 export function BusinessEntityCalculators() {
+  const [mode, setMode] = useState<BizToolMode>("llp");
+
   // 1. LLP / Partnership 40(b)
   const [bookProfit, setBookProfit] = useState(2_000_000);
   const remun = useMemo(
@@ -43,65 +50,79 @@ export function BusinessEntityCalculators() {
   );
 
   return (
-    <div className="space-y-4">
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
-        {/* Card 1: LLP / Firm 40(b) */}
-        <div className="bg-white border border-[#e4dccf] rounded-lg p-5 flex flex-col justify-between space-y-4">
-          <div className="space-y-3">
-            <p className="text-[11px] font-semibold uppercase tracking-wider text-[#a83226]">
-              LLP & Partnership Firm
-            </p>
-            <h3 className="font-medium text-base text-[#1c1917]">
+    <div className="space-y-6">
+      <div className="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 shadow-xs">
+        <ToggleChipGroup
+          question="Which business check do you want to run?"
+          value={mode}
+          onChange={(v) => setMode(v as BizToolMode)}
+          columns={3}
+          options={[
+            {
+              value: "llp",
+              label: "LLP Partner Salary",
+              sub: "Sec 35(e) / 40(b) cap",
+              icon: <Users className="w-4 h-4" />,
+            },
+            {
+              value: "msme",
+              label: "MSME 43B(h) Cutoff",
+              sub: "15 / 45-day payment rule",
+              icon: <Clock className="w-4 h-4" />,
+            },
+            {
+              value: "corp",
+              label: "Pvt Ltd 22% Tax",
+              sub: "Sec 200 / 115BAA check",
+              icon: <Building2 className="w-4 h-4" />,
+            },
+          ]}
+        />
+      </div>
+
+      {mode === "llp" && (
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div className="lg:col-span-6 bg-white border border-slate-200 rounded-2xl p-5 space-y-4 shadow-xs">
+            <h2 className="text-base font-bold text-slate-900">
               Working-Partner Remuneration (Sec 35(e) / 40(b))
-            </h3>
-            <label htmlFor="biz-40b-profit" className="block">
-              <span className="block text-xs font-medium text-[#1c1917]">
-                Book profit (before partner salary)
-              </span>
-              <div className="relative mt-1">
-                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs text-[#57534e]">
-                  ₹
-                </span>
-                <input
-                  id="biz-40b-profit"
-                  name="bookProfit"
-                  type="number"
-                  step={1}
-                  value={bookProfit}
-                  onChange={(e) => setBookProfit(Number(e.target.value) || 0)}
-                  className="w-full pl-7 pr-3 py-1.5 text-sm rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-                />
-              </div>
-            </label>
+            </h2>
+            <SliderNumberInput
+              id="biz-40b-profit"
+              label="Book Profit (before partner salary)"
+              hint="First ₹6 Lakh book profit allows 90% (or ₹3L) partner salary."
+              value={bookProfit}
+              max={10_000_000}
+              step={100_000}
+              onChange={setBookProfit}
+            />
           </div>
 
-          <div className="bg-[#faf7f2] border border-[#e4dccf] rounded p-3 text-xs space-y-1 tabular-nums">
-            <p className="flex justify-between">
-              <span className="text-[#57534e]">Max deductible salary:</span>
-              <strong className="text-[#166534]">
-                {formatInr(remun.totalMaxRemunerationInr)}
-              </strong>
+          <div className="lg:col-span-6 bg-slate-900 text-white rounded-2xl p-5 sm:p-6 space-y-3 tabular-nums shadow-sm">
+            <p className="text-xs font-bold uppercase tracking-wider text-emerald-400">
+              Maximum Deductible Partner Salary
             </p>
-            <p className="flex justify-between">
-              <span className="text-[#57534e]">Firm tax shielded (31.2%):</span>
-              <strong>{formatInr(remun.firmTaxAt312PctSavedInr)}</strong>
+            <p className="text-3xl sm:text-4xl font-bold text-emerald-400">
+              {formatInr(remun.totalMaxRemunerationInr)}
+            </p>
+            <p className="text-xs text-slate-300">
+              Firm tax shielded at 31.2%:{" "}
+              <strong className="text-white">{formatInr(remun.firmTaxAt312PctSavedInr)}</strong>
             </p>
           </div>
         </div>
+      )}
 
-        {/* Card 2: MSME 43B(h) */}
-        <div id="biz-43bh" className="bg-white border border-[#e4dccf] rounded-lg p-5 flex flex-col justify-between space-y-4">
-          <div className="space-y-3">
-            <p className="text-[11px] font-semibold uppercase tracking-wider text-[#a83226]">
-              MSME / Udyam Vendor Rule
-            </p>
-            <h3 className="font-medium text-base text-[#1c1917]">
-              43B(h) / Sec 37(2)(g) Cutoff Checker
-            </h3>
-            <div className="grid grid-cols-2 gap-2">
+      {mode === "msme" && (
+        <div id="biz-43bh" className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div className="lg:col-span-6 bg-white border border-slate-200 rounded-2xl p-5 space-y-4 shadow-xs">
+            <h2 className="text-base font-bold text-slate-900">
+              MSME / Udyam 43B(h) Cutoff Checker
+            </h2>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
               <label htmlFor="biz-msme-date" className="block">
-                <span className="block text-xs font-medium text-[#1c1917]">
-                  Invoice / acceptance
+                <span className="font-semibold text-slate-800 block mb-1.5">
+                  Invoice / acceptance date
                 </span>
                 <input
                   id="biz-msme-date"
@@ -109,13 +130,13 @@ export function BusinessEntityCalculators() {
                   type="date"
                   value={invoiceDate}
                   onChange={(e) => setInvoiceDate(e.target.value)}
-                  className="mt-1 w-full px-2 py-1.5 text-xs rounded-md border border-[#e4dccf] bg-[#faf7f2]"
+                  className="w-full px-3 py-2.5 text-sm rounded-xl border border-slate-200 bg-slate-50"
                 />
               </label>
 
               <label htmlFor="biz-msme-days" className="block">
-                <span className="block text-xs font-medium text-[#1c1917]">
-                  Agreed days (max 45)
+                <span className="font-semibold text-slate-800 block mb-1.5">
+                  Agreed credit days (max 45)
                 </span>
                 <input
                   id="biz-msme-days"
@@ -130,111 +151,88 @@ export function BusinessEntityCalculators() {
                       Math.max(1, Math.min(45, Number(e.target.value) || 15))
                     )
                   }
-                  className="mt-1 w-full px-2 py-1.5 text-xs rounded-md border border-[#e4dccf] bg-[#faf7f2] disabled:opacity-60 tabular-nums"
+                  className="w-full px-3 py-2.5 text-sm rounded-xl border border-slate-200 bg-slate-50 disabled:opacity-60 tabular-nums"
                 />
               </label>
             </div>
-            <label
-              htmlFor="biz-msme-agree"
-              className="min-h-[36px] flex items-center gap-2 text-xs text-[#1c1917] py-1 cursor-pointer"
-            >
-              <input
-                id="biz-msme-agree"
-                name="hasAgreement"
-                type="checkbox"
-                checked={hasAgreement}
-                onChange={(e) => setHasAgreement(e.target.checked)}
-                className="w-4 h-4 shrink-0 rounded accent-[#141413]"
-              />
-              <span>Written payment agreement exists</span>
-            </label>
+
+            <ToggleChipGroup
+              question="Do you have a written payment agreement with this vendor?"
+              value={hasAgreement ? "yes" : "no"}
+              onChange={(v) => setHasAgreement(v === "yes")}
+              options={[
+                { value: "yes", label: "Yes (up to 45 days)" },
+                { value: "no", label: "No (15-day statutory cap)" },
+              ]}
+            />
           </div>
 
-          <div
-            className={`rounded border p-3 text-xs space-y-1 ${
-              msme.dueBeforeFyClose
-                ? "bg-[#fffbeb] border-[#fde68a] text-[#92400e]"
-                : "bg-[#f0fdf4] border-[#bbf7d0] text-[#166534]"
-            }`}
-          >
-            <p className="font-semibold tabular-nums">
-              Pay by: {formatIndiaDate(msme.dueDateIso)} ({msme.effectiveCreditDays}{" "}
-              days)
+          <div className="lg:col-span-6 bg-slate-900 text-white rounded-2xl p-5 sm:p-6 space-y-2.5 tabular-nums shadow-sm">
+            <p className="text-xs font-bold uppercase tracking-wider text-emerald-400">
+              Payment Deadline ({msme.effectiveCreditDays} days)
             </p>
-            <p className="text-[11px] leading-snug">{msme.guidance}</p>
+            <p
+              className={`text-2xl sm:text-3xl font-bold ${
+                msme.dueBeforeFyClose ? "text-amber-300" : "text-emerald-400"
+              }`}
+            >
+              Pay by {formatIndiaDate(msme.dueDateIso)}
+            </p>
+            <p className="text-xs text-slate-300 leading-relaxed">{msme.guidance}</p>
           </div>
         </div>
+      )}
 
-        {/* Card 3: Domestic Company 115BAA */}
-        <div id="biz-115baa" className="bg-white border border-[#e4dccf] rounded-lg p-5 flex flex-col justify-between space-y-4">
-          <div className="space-y-3">
-            <p className="text-[11px] font-semibold uppercase tracking-wider text-[#a83226]">
-              Domestic Company (Pvt Ltd)
-            </p>
-            <h3 className="font-medium text-base text-[#1c1917]">
-              22% Sec 200 (115BAA) vs. Normal Rate
-            </h3>
-            <label htmlFor="biz-corp-profit" className="block">
-              <span className="block text-xs font-medium text-[#1c1917]">
-                Taxable corporate profit
-              </span>
-              <div className="relative mt-1">
-                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-xs text-[#57534e]">
-                  ₹
-                </span>
-                <input
-                  id="biz-corp-profit"
-                  name="corpProfit"
-                  type="number"
-                  min={0}
-                  step={1}
-                  value={corpProfit || ""}
-                  onChange={(e) =>
-                    setCorpProfit(Math.max(0, Number(e.target.value) || 0))
-                  }
-                  className="w-full pl-7 pr-3 py-1.5 text-sm rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-                />
-              </div>
-            </label>
-            <label
-              htmlFor="biz-corp-turn"
-              className="min-h-[36px] flex items-center gap-2 text-xs text-[#1c1917] py-1 cursor-pointer"
-            >
-              <input
-                id="biz-corp-turn"
-                name="below400Cr"
-                type="checkbox"
-                checked={below400Cr}
-                onChange={(e) => setBelow400Cr(e.target.checked)}
-                className="w-4 h-4 shrink-0 rounded accent-[#141413]"
-              />
-              <span>Turnover ≤ ₹400 Cr (25% normal base rate)</span>
-            </label>
+      {mode === "corp" && (
+        <div id="biz-115baa" className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div className="lg:col-span-6 bg-white border border-slate-200 rounded-2xl p-5 space-y-4 shadow-xs">
+            <h2 className="text-base font-bold text-slate-900">
+              Domestic Company: 22% Sec 200 (115BAA) vs. Normal
+            </h2>
+            <SliderNumberInput
+              id="biz-corp-profit"
+              label="Taxable Corporate Profit"
+              value={corpProfit}
+              max={50_000_000}
+              step={500_000}
+              onChange={setCorpProfit}
+            />
+
+            <ToggleChipGroup
+              question="Is annual company turnover ≤ ₹400 Crore?"
+              value={below400Cr ? "yes" : "no"}
+              onChange={(v) => setBelow400Cr(v === "yes")}
+              options={[
+                { value: "yes", label: "Yes (≤ ₹400 Cr → 25% base)" },
+                { value: "no", label: "No (> ₹400 Cr → 30% base)" },
+              ]}
+            />
           </div>
 
-          <div className="bg-[#faf7f2] border border-[#e4dccf] rounded p-3 text-xs space-y-1 tabular-nums">
-            <p className="flex justify-between">
-              <span className="text-[#57534e]">
-                115BAA ({corp.effectiveRate115baaPct}%):
-              </span>
-              <strong>{formatInr(corp.tax115baaInr)}</strong>
+          <div className="lg:col-span-6 bg-slate-900 text-white rounded-2xl p-5 sm:p-6 space-y-3 tabular-nums shadow-sm">
+            <p className="text-xs font-bold uppercase tracking-wider text-emerald-400">
+              Corporate Tax Verdict
             </p>
-            <p className="flex justify-between">
-              <span className="text-[#57534e]">
-                Normal ({corp.effectiveRateNormalPct}%):
-              </span>
-              <strong>{formatInr(corp.normalTaxInr)}</strong>
-            </p>
-            <p className="pt-1 border-t border-[#e4dccf] font-semibold text-[#166534]">
+            <p className="text-2xl sm:text-3xl font-bold text-emerald-400">
               {corp.recommended === "115baa"
                 ? `115BAA saves ${formatInr(corp.savingsInr)} + 0% MAT`
                 : corp.recommended === "normal"
-                ? `Normal slab saves ${formatInr(corp.savingsInr)}`
-                : "Both options equal"}
+                  ? `Normal slab saves ${formatInr(corp.savingsInr)}`
+                  : "Both options equal"}
             </p>
+            <div className="space-y-1 text-xs text-slate-300 pt-1">
+              <p className="flex justify-between">
+                <span>Sec 200 / 115BAA ({corp.effectiveRate115baaPct}%):</span>
+                <strong className="text-white">{formatInr(corp.tax115baaInr)}</strong>
+              </p>
+              <p className="flex justify-between">
+                <span>Normal Rate ({corp.effectiveRateNormalPct}%):</span>
+                <strong className="text-white">{formatInr(corp.normalTaxInr)}</strong>
+              </p>
+            </div>
           </div>
         </div>
-      </div>
+      )}
     </div>
   );
 }

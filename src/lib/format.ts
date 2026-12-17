@@ -6,6 +6,41 @@ export function formatInr(amount: number): string {
   }).format(Math.round(amount));
 }
 
+function stripTrailingZeroes(raw: string): string {
+  return raw.replace(/\.0+$/, "").replace(/(\.\d*[1-9])0+$/, "$1");
+}
+
+/**
+ * Formats an INR figure into Indian conversational units
+ * (e.g. 1275000 -> "₹12.75 Lakhs", 15000000 -> "₹1.5 Crores")
+ * to reduce cognitive load on raw numbers with many zeroes.
+ */
+export function formatIndianWords(amount: number): string {
+  if (!Number.isFinite(amount) || amount <= 0) return "₹0";
+  const rounded = Math.round(amount);
+  if (rounded >= 1_00_00_000) {
+    const crores = rounded / 1_00_00_000;
+    const formatted = stripTrailingZeroes(crores.toFixed(2));
+    return `₹${formatted} ${formatted === "1" ? "Crore" : "Crores"}`;
+  }
+  if (rounded >= 1_00_000) {
+    const lakhs = rounded / 1_00_000;
+    const formatted = stripTrailingZeroes(lakhs.toFixed(2));
+    return `₹${formatted} ${formatted === "1" ? "Lakh" : "Lakhs"}`;
+  }
+  if (rounded >= 1_000) {
+    const thousands = rounded / 1_000;
+    const formatted = stripTrailingZeroes(thousands.toFixed(1));
+    return `₹${formatted} Thousand`;
+  }
+  return formatInr(rounded);
+}
+
+/** Builds a WhatsApp deep link sharing plain-text summary lines. */
+export function formatWhatsAppShareUrl(message: string): string {
+  return `https://wa.me/?text=${encodeURIComponent(message)}`;
+}
+
 const MONTHS_SHORT = [
   "Jan",
   "Feb",

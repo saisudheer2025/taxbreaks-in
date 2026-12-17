@@ -17,14 +17,11 @@ export default function CrosswalkPage() {
       <PrintLetterhead subtitle="Income-tax Act, 1961 ↔ 2025 Section Crosswalk" />
 
       <div className="no-print">
-        <p className="text-xs font-semibold uppercase tracking-wider text-[#c23b22] mb-1">
-          Statutory Crosswalk · Tax Year 2026–27
-        </p>
-        <h1 className="font-serif-display text-3xl sm:text-4xl font-medium text-[#141413]">
-          Income-tax Act 1961 ↔ 2025 Crosswalk
+        <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+          1961 ↔ 2025 Section Map
         </h1>
-        <p className="text-sm sm:text-base text-[#57534e] mt-2 max-w-3xl">
-          Search across all {breaks.length} mapped provisions by legacy 1961 sections (like <code className="px-1 bg-[#efece4] rounded text-xs">80C</code>, <code className="px-1 bg-[#efece4] rounded text-xs">44ADA</code>, <code className="px-1 bg-[#efece4] rounded text-xs">87A</code>) or renumbered 2025 Act sections—with direct primary Gazette links and optional illustrations.
+        <p className="text-sm text-slate-500 mt-1">
+          Look up any old 1961 section (like 80C, 44ADA, 87A) to see its new 2025 Act number.
         </p>
       </div>
 

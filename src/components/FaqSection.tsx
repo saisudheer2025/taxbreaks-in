@@ -1,49 +1,45 @@
 export const FAQS = [
   {
-    q: "What counts as a tax break here?",
-    a: "Every statutory deduction, exemption, rebate, lower special tax rate (like 20% STCG u/s 196 or 22% domestic company tax u/s 200), presumptive income allowance (44AD / 44ADA / 44AE), and timing deferral enacted under the Income-tax Act, 2025 and Finance Act, 2026.",
-  },
-  {
-    q: "Why doesn’t the directory add up one cumulative ₹ total?",
-    a: "Many Indian deductions share a single statutory cap—for example, PPF, ELSS, EPF, Sukanya Samriddhi, and home loan principal all compete inside the same ₹1,50,000 Section 123 (80C) basket, and you can only file under either the New or Old Regime. Our Saved List and Regime Estimator enforce those overlaps automatically.",
-  },
-  {
-    q: "How does the 1961 Act ↔ 2025 Act mapping help?",
-    a: "Prior-year ITRs, case laws, and statutory commentaries cite 1961 Act sections (like 80C, 80D, 44ADA, 87A), while Tax Year 2026–27 uses the renumbered Income-tax Act, 2025 (Sections 123, 126, 58, 156). Both numbers are indexed everywhere so searches and /crosswalk work in either direction.",
-  },
-  {
     q: "Do I need an account or to upload my PAN?",
-    a: "No. All tax calculations, HRA/44ADA estimates, and Saved bookmarks run 100% inside your browser with zero login and zero server storage of financial data.",
+    a: "No. Every calculation and Form 16 read runs 100% inside your browser—nothing leaves your device.",
   },
   {
-    q: "How are updates checked from official government sources?",
-    a: "We check official CBDT circulars, notifications, and Government of India portals (incometax.gov.in, egazette.gov.in, indiacode.nic.in, udyamregistration.gov.in, and startupindia.gov.in) daily. Every update to tax rates, limits, or due dates is cross-checked against the official text and worked statutory examples before going live.",
+    q: "Why don’t all 80C tax savers add up together?",
+    a: "PPF, ELSS, EPF, and home loan principal share one ₹1,50,000 limit in the Old Regime; our Checklist flags overlaps automatically.",
+  },
+  {
+    q: "How does the 1961 ↔ 2025 Act mapping help?",
+    a: "Search either old names (like 80C, 80D, 87A) or new 2025 Act sections (123, 126, 156) and get the exact same rule.",
+  },
+  {
+    q: "Are deadlines and limits updated from official sources?",
+    a: "Yes. We sync daily with Income Tax Dept (CBDT), e-Gazette, and RBI updates.",
   },
 ];
 
 export function FaqSection() {
   return (
-    <section className="no-print mt-14 pt-10 border-t border-[#e3ddd3]" aria-labelledby="faq-heading">
-      <p className="text-xs font-semibold uppercase tracking-wider text-[#c23b22] mb-1">
-        Questions
-      </p>
+    <section
+      className="no-print mt-10 pt-8 border-t border-slate-200"
+      aria-labelledby="faq-heading"
+    >
       <h2
         id="faq-heading"
-        className="font-serif-display text-2xl sm:text-3xl font-medium text-[#141413] mb-5"
+        className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900 mb-4"
       >
-        How TaxBreaks.in works
+        Quick answers
       </h2>
 
-      <div className="bg-white border border-[#e3ddd3] rounded-lg divide-y divide-[#e3ddd3]">
+      <div className="bg-white border border-slate-200/80 rounded-2xl divide-y divide-slate-100 shadow-xs">
         {FAQS.map((item) => (
-          <details key={item.q} className="group p-5">
-            <summary className="list-none flex items-center justify-between gap-4 cursor-pointer font-medium text-sm sm:text-base text-[#141413]">
+          <details key={item.q} className="group p-4 sm:p-5">
+            <summary className="list-none flex items-center justify-between gap-4 cursor-pointer font-semibold text-sm text-slate-900">
               <span>{item.q}</span>
-              <span className="text-[#57534e] group-open:rotate-45 transition-transform text-lg leading-none">
+              <span className="text-slate-400 group-open:rotate-45 transition-transform text-lg leading-none">
                 +
               </span>
             </summary>
-            <p className="text-sm text-[#57534e] mt-3 leading-relaxed">
+            <p className="text-sm text-slate-600 mt-2 leading-relaxed">
               {item.a}
             </p>
           </details>

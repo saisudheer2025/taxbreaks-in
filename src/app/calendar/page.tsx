@@ -51,21 +51,16 @@ export default async function CalendarPage() {
     <div className="max-w-4xl mx-auto px-4 py-8 sm:py-12 space-y-8">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#a83226] mb-1">
-            FY 2026–27 Statutory Schedule
-          </p>
-          <h1 className="font-serif-display text-3xl sm:text-4xl font-medium text-[#1c1917]">
-            Tax calendar & deadlines
+          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+            Tax Calendar (FY 2026–27)
           </h1>
-          <p className="text-sm text-[#57534e] mt-2">
-            Key advance tax instalments, employer proof windows, and ITR filing dates under the Income-tax Act, 2025.
+          <p className="text-sm text-slate-500 mt-1">
+            Advance tax, proof cutoffs &amp; ITR due dates—auto-synced with CBDT.
           </p>
           {lastSyncDate && (
-            <p className="inline-flex items-center gap-1.5 mt-2.5 px-2.5 py-1 rounded-full bg-[#f0fdf4] border border-[#bbf7d0] text-[11px] font-medium text-[#166534] whitespace-nowrap">
+            <p className="inline-flex items-center gap-1.5 mt-2.5 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-[11px] font-semibold text-emerald-700 whitespace-nowrap">
               <RefreshCw className="w-3 h-3" />
-              <span>
-                Auto-synced continuously · Last checked {formatIndiaDate(lastSyncDate)}
-              </span>
+              <span>Synced · {formatIndiaDate(lastSyncDate)}</span>
             </p>
           )}
         </div>
@@ -74,7 +69,7 @@ export default async function CalendarPage() {
           <div className="flex flex-wrap items-center gap-2">
             <a
               href={webcalUrl}
-              className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-md bg-[#1c1917] text-white hover:bg-[#332e2a]"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-semibold rounded-xl bg-emerald-600 text-white hover:bg-emerald-700"
             >
               <CalendarPlus className="w-4 h-4" />
               Subscribe live calendar
@@ -82,15 +77,12 @@ export default async function CalendarPage() {
             <a
               href="/calendar.ics"
               download="taxbreaks-calendar.ics"
-              className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-md border border-[#e4dccf] bg-white hover:bg-[#f3ede2]"
+              className="inline-flex items-center gap-2 px-4 py-2 text-xs sm:text-sm font-semibold rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-800"
             >
               <Download className="w-4 h-4" />
               Download .ics
             </a>
           </div>
-          <p className="text-[11px] text-[#57534e]">
-            Subscribe = auto-updates if dates change · Download = one-time file
-          </p>
         </div>
       </div>
 
@@ -114,7 +106,7 @@ export default async function CalendarPage() {
 
       <ReminderSignupForm emailConfigured={isReminderEmailConfigured()} />
 
-      <div className="bg-white border border-[#e4dccf] rounded-lg divide-y divide-[#e4dccf]">
+      <div className="bg-white border border-slate-200/80 rounded-2xl divide-y divide-slate-100 shadow-xs overflow-hidden">
         {deadlines.map((d) => {
           const isNext = d.id === nextId;
           const isPast = d.date < todayIso;
@@ -123,31 +115,31 @@ export default async function CalendarPage() {
               key={d.id}
               id={d.id}
               className={`p-5 flex flex-col sm:flex-row sm:items-start gap-4 ${
-                isNext ? "bg-[#fdf2f0]/60" : isPast ? "opacity-65" : ""
+                isNext ? "bg-emerald-50/60" : isPast ? "opacity-60" : ""
               }`}
             >
-              <div className="sm:w-40 shrink-0">
-                <div className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1c1917] tabular-nums">
-                  <CalendarDays className="w-4 h-4 text-[#a83226]" />
+              <div className="sm:w-44 shrink-0">
+                <div className="inline-flex items-center gap-1.5 text-sm font-bold text-slate-900 tabular-nums">
+                  <CalendarDays className="w-4 h-4 text-emerald-600" />
                   <span>{formatIndiaDate(d.date)}</span>
                 </div>
                 {isNext && (
-                  <span className="block mt-1 text-[10px] font-semibold uppercase tracking-wider text-[#a83226]">
-                    Next scheduled
+                  <span className="block mt-1 text-[10px] font-bold uppercase tracking-wider text-emerald-700">
+                    Next up
                   </span>
                 )}
                 {d.previous_date && (
-                  <span className="inline-block mt-1 text-[10px] px-1.5 py-0.5 rounded bg-[#f0fdf4] text-[#166534] border border-[#bbf7d0] font-medium whitespace-nowrap">
+                  <span className="inline-block mt-1 text-[10px] px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 font-semibold whitespace-nowrap">
                     Extended from {formatIndiaDate(d.previous_date)}
                   </span>
                 )}
               </div>
 
               <div className="flex-1">
-                <h2 className="font-medium text-[#1c1917] text-base">
+                <h2 className="font-bold text-slate-900 text-base">
                   {d.title}
                 </h2>
-                <p className="text-sm text-[#57534e] mt-1 leading-relaxed">
+                <p className="text-sm text-slate-600 mt-1 leading-relaxed">
                   {d.description}
                 </p>
                 <div className="flex flex-wrap items-center gap-1.5 mt-2">

@@ -33,30 +33,25 @@ export default async function UpdatesPage() {
     <div className="max-w-5xl mx-auto px-4 py-8 sm:py-12 space-y-8">
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#a83226] mb-1">
-            Live Official Source Tracker
-          </p>
-          <h1 className="font-serif-display text-3xl sm:text-4xl font-medium text-[#1c1917]">
-            CBDT updates, circulars & notifications
+          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+            Live Tax Updates
           </h1>
-          <p className="text-sm text-[#57534e] mt-2 max-w-2xl">
-            Continuously synced from official CBDT, PIB, RBI, and e-Gazette feeds, cross-checked against Indian tax news, and linked directly to affected tax breaks.
+          <p className="text-sm text-slate-500 mt-1">
+            Official CBDT, RBI &amp; e-Gazette notifications linked directly to impacted rules.
           </p>
           {lastSyncDate && (
-            <p className="inline-flex items-center gap-1.5 mt-2.5 px-2.5 py-1 rounded-full bg-[#f0fdf4] border border-[#bbf7d0] text-[11px] font-medium text-[#166534] whitespace-nowrap">
+            <p className="inline-flex items-center gap-1.5 mt-2.5 px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-[11px] font-semibold text-emerald-700 whitespace-nowrap">
               <RefreshCw className="w-3 h-3" />
-              <span>
-                Auto-synced continuously · Last checked {formatIndiaDate(lastSyncDate)}
-              </span>
+              <span>Synced · {formatIndiaDate(lastSyncDate)}</span>
             </p>
           )}
         </div>
 
         <a
           href="/api/v1/updates"
-          className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium rounded-md border border-[#e4dccf] bg-white hover:bg-[#f3ede2] shrink-0"
+          className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-800 shrink-0"
         >
-          <RefreshCw className="w-3.5 h-3.5 text-[#a83226]" />
+          <RefreshCw className="w-3.5 h-3.5 text-emerald-600" />
           <span>Live JSON feed</span>
         </a>
       </div>

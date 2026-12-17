@@ -34,15 +34,12 @@ export default function ComparePage() {
       />
       <PrintLetterhead subtitle="Old vs. New Tax Regime Computation (FY 2026–27)" />
 
-      <div className="no-print mb-8">
-        <p className="text-xs font-semibold uppercase tracking-wider text-[#c23b22] mb-1">
-          Personal & Business Estimator · FY 2026–27
-        </p>
-        <h1 className="font-serif-display text-3xl sm:text-4xl font-medium text-[#141413]">
-          Compare Old vs. New Tax Regime
+      <div className="no-print mb-5">
+        <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">
+          Old vs. New Regime Calculator
         </h1>
-        <p className="text-sm sm:text-base text-[#57534e] mt-2 max-w-3xl">
-          Compare Old vs. New Regime with ₹75,000 vs. ₹50,000 standard deduction, Section 156 (87A) rebate &amp; marginal relief, HRA, Section 58 (44AD/44ADA), equity STCG/LTCG, and TDS/Advance Tax paid—100% inside your browser.
+        <p className="text-sm text-slate-500 mt-1">
+          3 quick steps—or drop your Form 16 PDF. 100% private on your device.
         </p>
       </div>
 

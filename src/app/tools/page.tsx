@@ -98,22 +98,19 @@ const TOOL_GROUPS = [
 
 export default function ToolsDirectoryPage() {
   return (
-    <div className="max-w-5xl mx-auto px-4 py-8 sm:py-12 space-y-10">
-      <div className="space-y-2">
-        <p className="text-xs font-semibold uppercase tracking-wider text-[#c23b22]">
-          Dedicated Calculator Suite · Tax Year 2026–27
-        </p>
-        <h1 className="font-serif-display text-3xl sm:text-4xl font-medium text-[#141413]">
-          Pick the exact tool for your question
+    <div className="max-w-5xl mx-auto px-4 py-8 sm:py-12 space-y-8">
+      <div className="space-y-1.5">
+        <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+          Tax Calculators
         </h1>
-        <p className="text-sm sm:text-base text-[#57534e] max-w-2xl">
-          Every calculation runs 100% inside your browser with zero login or server tracking—and maps directly to the Income-tax Act, 2025.
+        <p className="text-sm text-slate-500">
+          8 quick, private tools for FY 2026–27—pick what you need.
         </p>
       </div>
 
       {TOOL_GROUPS.map((grp) => (
-        <section key={grp.group} className="space-y-4">
-          <h2 className="font-serif-display text-2xl font-medium text-[#141413]">
+        <section key={grp.group} className="space-y-3">
+          <h2 className="text-lg font-bold tracking-tight text-slate-900">
             {grp.group}
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -123,23 +120,21 @@ export default function ToolsDirectoryPage() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="bg-white border border-[#e3ddd3] rounded-lg p-5 hover:border-[#c23b22] transition-colors flex flex-col justify-between gap-4 group"
+                  className="bg-white border border-slate-200/80 rounded-2xl p-5 shadow-xs hover:border-emerald-400 hover:shadow-md transition-all flex items-center justify-between gap-4 group"
                 >
-                  <div className="space-y-2">
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#c23b22]">
-                        <Icon className="w-4 h-4" />
-                        <span>{item.badge}</span>
-                      </span>
-                      <ArrowRight className="w-4 h-4 text-[#57534e] group-hover:text-[#c23b22] group-hover:translate-x-0.5 transition-all" />
-                    </div>
-                    <h3 className="font-serif-display text-xl font-medium text-[#141413]">
+                  <div className="min-w-0 space-y-1">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-emerald-700">
+                      <Icon className="w-3.5 h-3.5" />
+                      <span>{item.badge}</span>
+                    </span>
+                    <h3 className="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">
                       {item.title}
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#57534e] leading-relaxed">
+                    <p className="text-xs text-slate-500 line-clamp-1">
                       {item.desc}
                     </p>
                   </div>
+                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-all shrink-0" />
                 </Link>
               );
             })}

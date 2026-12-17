@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
+  ArrowRight,
   BookOpen,
   Calculator,
-  CalendarClock,
   CheckCircle2,
   ChevronDown,
   ExternalLink,
@@ -33,6 +33,38 @@ import { ReportMistakeBox } from "@/components/ReportMistakeBox";
 import { SaveBreakButton } from "@/components/SaveBreakButton";
 
 export const revalidate = 900;
+
+function formatDeadlineSummary(code: string): string {
+  switch (code) {
+    case "mar_31":
+      return "Act before 31 Mar (End of Tax Year)";
+    case "jun_15":
+      return "From 15 Jun (Quarterly Advance Tax)";
+    case "jul_31":
+      return "Claim in ITR by 31 Jul";
+    case "aug_31":
+      return "Claim in ITR by 31 Jul / 31 Aug";
+    case "oct_31":
+      return "Claim by 31 Oct (Audit cases)";
+    default:
+      return "Available year-round / at filing";
+  }
+}
+
+function formatRegimeSummary(regime: string): string {
+  switch (regime) {
+    case "either":
+      return "Both Old & New Regimes";
+    case "new":
+      return "New Regime (Default)";
+    case "old":
+      return "Old Regime only (₹0 in New)";
+    case "special_rules":
+      return "Special rate / rules apply";
+    default:
+      return "Compare Old vs. New Regime";
+  }
+}
 
 export async function generateStaticParams() {
   return loadAllBreaks().map((b) => ({ slug: b.slug }));
@@ -84,12 +116,6 @@ export default async function BreakDetailPage({
   );
   const legalContext = resolveLegalDossierContext(item);
 
-  const simpleTakeawayText = legalContext.simpleTakeaway.trim();
-  const showSimpleTakeaway = Boolean(
-    simpleTakeawayText &&
-      simpleTakeawayText.toLowerCase() !== item.summary.trim().toLowerCase() &&
-      !/^applies under\b/i.test(simpleTakeawayText)
-  );
   const hasBespokeWhenToAct = Boolean(
     item.when_to_act &&
       !item.when_to_act
@@ -187,17 +213,80 @@ export default async function BreakDetailPage({
         <article className="lg:col-span-8">
           <div className="flex flex-wrap items-center gap-2 mb-3">
             <RegimeBadge regime={item.regime} />
-            <span className="text-xs px-2 py-0.5 rounded bg-[#f3ede2] border border-[#e4dccf] text-[#57534e]">
+            <span className="text-xs px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-slate-600 font-medium">
               {item.kind.replace("_", " ")}
             </span>
           </div>
 
-          <h1 className="font-serif-display text-3xl sm:text-4xl font-medium text-[#1c1917] leading-tight">
+          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 leading-tight">
             {item.title}
           </h1>
-          <p className="text-base text-[#57534e] mt-3 leading-relaxed">
+          <p className="text-base text-slate-600 mt-3 leading-relaxed">
             {item.summary}
           </p>
+
+          {/* Above-the-fold Quick Answer Card (mobile + desktop parity) */}
+          <div className="mt-6 bg-white border border-slate-200/90 rounded-2xl p-5 shadow-xs space-y-4">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 divide-y sm:divide-y-0 sm:divide-x divide-slate-100">
+              <div className="pt-1 sm:pt-0 sm:pr-3">
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                  Max limit / relief
+                </p>
+                <p className="text-sm font-bold text-slate-900 mt-1 tabular-nums">
+                  {item.amount_label}
+                </p>
+                {item.max_tax_savings_top_slab_inr !== null && (
+                  <p className="text-xs font-bold text-emerald-700 mt-0.5 tabular-nums">
+                    Saves up to {formatInr(item.max_tax_savings_top_slab_inr)}/yr
+                  </p>
+                )}
+              </div>
+
+              <div className="pt-3 sm:pt-0 sm:px-4">
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                  Works under
+                </p>
+                <p
+                  className={`text-sm font-bold mt-1 ${
+                    item.regime === "old" ? "text-amber-700" : "text-slate-900"
+                  }`}
+                >
+                  {formatRegimeSummary(item.regime)}
+                </p>
+                <p className="text-[11px] text-slate-500 mt-0.5">
+                  {item.entity_types.slice(0, 2).join(", ")}
+                </p>
+              </div>
+
+              <div className="pt-3 sm:pt-0 sm:pl-4">
+                <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                  Last date
+                </p>
+                <p className="text-sm font-bold text-slate-900 mt-1">
+                  {formatDeadlineSummary(item.deadline_code)}
+                </p>
+                <p className="text-[11px] text-slate-500 mt-0.5 capitalize">
+                  Handled by: {item.done_by.replace(/_/g, " ")}
+                </p>
+              </div>
+            </div>
+
+            <div className="no-print pt-3.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2.5">
+              <div className="flex flex-wrap items-center gap-2">
+                <SaveBreakButton slug={item.slug} />
+                <PrintButton label="Print guide" />
+              </div>
+
+              <Link
+                href={item.calculator_anchor ?? "/compare"}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700 transition-colors whitespace-nowrap shadow-xs"
+              >
+                <Calculator className="w-3.5 h-3.5 shrink-0" />
+                <span>{legalContext.tools[0]?.label ?? "Check your savings"}</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+              </Link>
+            </div>
+          </div>
 
           {(activeBreakClashes.length > 0 || liveBreakAlerts.length > 0) && (
             <div className="mt-5 space-y-2.5">
@@ -259,157 +348,123 @@ export default async function BreakDetailPage({
             </div>
           )}
 
-          {showSimpleTakeaway && (
-            <div className="mt-5 bg-[#faf7f2] border border-[#e4dccf] rounded-lg p-4">
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-[#57534e] mb-1">
-                Simple breakdown
-              </p>
-              <p className="text-sm text-[#1c1917] leading-relaxed">
-                {simpleTakeawayText}
-              </p>
-            </div>
-          )}
-
           {capGroup && (
-            <div className="mt-6 bg-[#fffbeb] border border-[#fde68a] rounded-lg p-4 flex items-start gap-3">
-              <ShieldAlert className="w-5 h-5 text-[#92400e] shrink-0 mt-0.5" />
+            <div className="mt-5 bg-amber-50 border border-amber-200 rounded-2xl p-4 flex items-start gap-3">
+              <ShieldAlert className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
               <div className="text-sm">
-                <p className="font-semibold text-[#92400e]">
-                  Shared statutory cap: {capGroup.label} (₹
+                <p className="font-semibold text-amber-900">
+                  Shared limit: {capGroup.label} (₹
                   {capGroup.shared_limit_inr.toLocaleString("en-IN")})
                 </p>
-                <p className="text-[#78350f] mt-1">{capGroup.explanation}</p>
+                <p className="text-amber-800 text-xs mt-1">{capGroup.explanation}</p>
               </div>
             </div>
           )}
 
           {item.worked_example && (
-            <section className="mt-6 bg-[#f0fdf4] border border-[#bbf7d0] rounded-lg p-4">
-              <div className="flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-[#166534] mb-1">
+            <section className="mt-5 bg-emerald-50/80 border border-emerald-200 rounded-2xl p-4">
+              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-800 mb-1">
                 <BookOpen className="w-3.5 h-3.5" />
-                <span>Worked illustration</span>
+                <span>Real ₹ example</span>
               </div>
-              <p className="text-sm text-[#1c1917] leading-relaxed">
+              <p className="text-sm text-slate-800 leading-relaxed">
                 {item.worked_example}
               </p>
             </section>
           )}
 
-          <section className="mt-8">
-            <h2 className="font-serif-display text-2xl font-medium text-[#1c1917] mb-3">
-              Who qualifies
-            </h2>
-            <ul className="list-disc pl-5 space-y-2 text-sm text-[#1c1917] leading-relaxed">
-              {item.who_qualifies.map((q) => (
-                <li key={q}>{q}</li>
+          {/* Top 3 Crisp Qualification Checkmarks */}
+          <div className="mt-6 bg-white border border-slate-200/80 rounded-2xl p-5 shadow-xs space-y-3">
+            <p className="text-xs font-bold uppercase tracking-wider text-emerald-700">
+              Can you claim this? (Quick check)
+            </p>
+            <ul className="space-y-2 text-sm text-slate-700">
+              {item.who_qualifies.slice(0, 3).map((q) => (
+                <li key={q} className="flex items-start gap-2.5">
+                  <span className="mt-1 h-2 w-2 rounded-full bg-emerald-500 shrink-0" />
+                  <span>{q}</span>
+                </li>
               ))}
             </ul>
-          </section>
+          </div>
 
-          <section className="mt-8">
-            <h2 className="font-serif-display text-2xl font-medium text-[#1c1917] mb-3">
-              How to claim it
-            </h2>
-            <ol className="list-decimal pl-5 space-y-2 text-sm text-[#1c1917] leading-relaxed">
-              {item.how_to_claim.map((step) => (
-                <li key={step}>{step}</li>
-              ))}
-            </ol>
-          </section>
-
-          {hasBespokeWhenToAct && item.when_to_act && (
-            <section className="mt-8 bg-white border border-[#e4dccf] rounded-lg p-5">
-              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#57534e] mb-1.5">
-                <CalendarClock className="w-3.5 h-3.5 text-[#a83226]" />
-                <span>When to act & deadlines</span>
-              </div>
-              <p className="text-sm text-[#1c1917] leading-relaxed">
-                {item.when_to_act}
-              </p>
-            </section>
-          )}
-
-          <section className="mt-8 bg-white border border-[#e4dccf] rounded-lg p-5 space-y-3">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#57534e]">
-                <Scale className="w-3.5 h-3.5 text-[#a83226]" />
-                <span>Statutory Authority & Official Primary Sources</span>
-              </div>
-              <span className="inline-flex items-center gap-1 text-[11px] text-[#166534] font-medium tabular-nums">
-                <CheckCircle2 className="w-3.5 h-3.5" />
-                Verified {formatIndiaDate(item.last_verified ?? "2026-12-12")}
-              </span>
-            </div>
-            <p className="text-xs text-[#57534e]">
-              <strong>Income-tax Act, 2025:</strong> {item.act_2025_section}
-              {item.act_1961_section ? ` · Earlier 1961 Act: ${item.act_1961_section}` : ""}
-            </p>
-            <div className="divide-y divide-[#f3ede2]">
-              {(item.sources && item.sources.length > 0
-                ? item.sources
-                : [
-                    {
-                      title: `${item.act_2025_section} — Official Text`,
-                      url: item.official_source_url,
-                      authority: "Gazette of India" as const,
-                      doc_type: "Bare Act" as const,
-                    },
-                  ]
-              ).map((src) => (
-                <a
-                  key={src.url}
-                  href={src.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="py-2.5 flex items-center justify-between gap-3 group"
-                >
-                  <div>
-                    <p className="text-sm font-medium text-[#1c1917] group-hover:text-[#a83226] group-hover:underline">
-                      {src.title}
+          {/* Single Collapsed Guide & Warnings Drawer */}
+          <div className="mt-4">
+            <details className="bg-white border border-slate-200/80 rounded-2xl group shadow-xs">
+              <summary className="px-5 py-4 flex items-center justify-between gap-3 cursor-pointer list-none select-none hover:bg-slate-50/70 rounded-2xl">
+                <span className="text-sm font-bold text-slate-900">
+                  How to claim, proofs &amp; mistakes to avoid ({item.how_to_claim.length} steps)
+                </span>
+                <ChevronDown className="w-4 h-4 text-slate-400 shrink-0 transition-transform group-open:rotate-180" />
+              </summary>
+              <div className="px-5 pb-5 pt-2 border-t border-slate-100 space-y-4">
+                {item.who_qualifies.length > 3 && (
+                  <div className="space-y-1.5">
+                    <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                      More eligibility conditions
                     </p>
-                    <p className="text-[11px] text-[#57534e]">
-                      {src.authority} · {src.doc_type}
-                    </p>
+                    <ul className="list-disc pl-5 space-y-1 text-sm text-slate-700">
+                      {item.who_qualifies.slice(3).map((q) => (
+                        <li key={q}>{q}</li>
+                      ))}
+                    </ul>
                   </div>
-                  <ExternalLink className="w-4 h-4 text-[#a83226] shrink-0" />
-                </a>
-              ))}
-            </div>
-            {hasGenericVerificationNote && (
-              <p className="text-[11px] text-[#57534e] pt-1">
-                Filing check: Reconcile Form 130 / Form 16, AIS (Form 168), and supporting receipts before claiming.
-              </p>
-            )}
-          </section>
+                )}
 
-          {bespokeWarnings.length > 0 && (
-            <section className="mt-6 bg-[#fdf2f0] border border-[#f5c6c0] rounded-lg p-5">
-              <h2 className="text-sm font-semibold uppercase tracking-wider text-[#a83226] mb-2">
-                Watch out for
-              </h2>
-              <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#1c1917]">
-                {bespokeWarnings.map((w) => (
-                  <li key={w}>{w}</li>
-                ))}
-              </ul>
-            </section>
-          )}
+                <div className="space-y-1.5">
+                  <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
+                    How to claim &amp; keep proofs
+                  </p>
+                  <ol className="list-decimal pl-5 space-y-1.5 text-sm text-slate-700 leading-relaxed">
+                    {item.how_to_claim.map((step) => (
+                      <li key={step}>{step}</li>
+                    ))}
+                  </ol>
+                  {hasGenericVerificationNote && (
+                    <p className="text-xs text-slate-600 bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 mt-2">
+                      <strong>Proof tip:</strong> Match figures with Form 16 / 130, AIS (Form 168), and bank receipts before filing.
+                    </p>
+                  )}
+                </div>
 
-          {/* Progressive Statutory Reference Hub: Tools Strip + Collapsible Legal Dossier */}
+                {(hasBespokeWhenToAct || bespokeWarnings.length > 0) && (
+                  <div className="space-y-2 pt-2 border-t border-slate-100">
+                    <p className="text-xs font-bold uppercase tracking-wider text-rose-700">
+                      Deadlines &amp; mistakes to avoid
+                    </p>
+                    {hasBespokeWhenToAct && item.when_to_act && (
+                      <p className="text-sm text-slate-700 leading-relaxed">
+                        <strong>Timing:</strong> {item.when_to_act}
+                      </p>
+                    )}
+                    {bespokeWarnings.length > 0 && (
+                      <ul className="list-disc pl-5 space-y-1 text-sm text-rose-800">
+                        {bespokeWarnings.map((w) => (
+                          <li key={w}>{w}</li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                )}
+              </div>
+            </details>
+          </div>
+
+          {/* Progressive Statutory Reference Hub: Calculators + Collapsed Legal Citations */}
           <section
             aria-label="Tools and Legal Reference Dossier"
-            className="mt-8 space-y-3"
+            className="mt-6 space-y-3"
           >
             {/* Compact Interactive Calculators & Tools Strip */}
-            <div className="no-print bg-white border border-[#e4dccf] rounded-lg p-4 space-y-2.5">
+            <div className="no-print bg-white border border-slate-200/80 rounded-2xl p-4 space-y-2.5 shadow-xs">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#57534e]">
-                  <Wrench className="w-3.5 h-3.5 text-[#a83226]" />
-                  <span>Calculators &amp; Tools for This Provision</span>
+                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-500">
+                  <Wrench className="w-3.5 h-3.5 text-emerald-600" />
+                  <span>Calculators for this rule</span>
                 </div>
                 <Link
                   href="/updates"
-                  className="text-xs font-medium text-[#a83226] hover:underline whitespace-nowrap shrink-0"
+                  className="text-xs font-semibold text-emerald-700 hover:underline whitespace-nowrap shrink-0"
                 >
                   Live CBDT updates →
                 </Link>
@@ -420,14 +475,71 @@ export default async function BreakDetailPage({
                     key={t.href + t.label}
                     href={t.href}
                     title={t.description}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md border border-[#e4dccf] bg-[#faf7f2] hover:border-[#a83226] hover:bg-white text-xs font-medium text-[#1c1917] transition-colors"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-emerald-400 hover:bg-white text-xs font-semibold text-slate-800 transition-colors"
                   >
-                    <Calculator className="w-3.5 h-3.5 text-[#a83226] shrink-0" />
+                    <Calculator className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                     <span>{t.label}</span>
                   </Link>
                 ))}
               </div>
             </div>
+
+            {/* Accordion 0: Bare Act Citations & Official GoI Primary Sources (collapsed for clean reading) */}
+            <details className="bg-white border border-slate-200/80 rounded-2xl group shadow-xs">
+              <summary className="px-4 py-3.5 flex items-center justify-between gap-3 cursor-pointer list-none select-none hover:bg-[#faf7f2] rounded-lg">
+                <span className="inline-flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#1c1917]">
+                  <Scale className="w-3.5 h-3.5 text-[#a83226] shrink-0" />
+                  <span>
+                    Official Law &amp; Government Sources ({item.act_2025_section}
+                    {item.act_1961_section ? ` / ${item.act_1961_section}` : ""})
+                  </span>
+                </span>
+                <span className="inline-flex items-center gap-2 shrink-0">
+                  <span className="hidden sm:inline-flex items-center gap-1 text-[11px] text-[#166534] font-medium normal-case tabular-nums">
+                    <CheckCircle2 className="w-3.5 h-3.5" />
+                    Verified {formatIndiaDate(item.last_verified ?? "2026-12-12")}
+                  </span>
+                  <ChevronDown className="w-4 h-4 text-[#57534e] transition-transform group-open:rotate-180" />
+                </span>
+              </summary>
+              <div className="px-4 pb-4 pt-3 border-t border-[#f3ede2] space-y-2.5">
+                <p className="text-xs text-[#57534e]">
+                  <strong>Income-tax Act, 2025:</strong> {item.act_2025_section}
+                  {item.act_1961_section ? ` · Earlier 1961 Act: ${item.act_1961_section}` : ""}
+                </p>
+                <div className="divide-y divide-[#f3ede2]">
+                  {(item.sources && item.sources.length > 0
+                    ? item.sources
+                    : [
+                        {
+                          title: `${item.act_2025_section} — Official Text`,
+                          url: item.official_source_url,
+                          authority: "Gazette of India" as const,
+                          doc_type: "Bare Act" as const,
+                        },
+                      ]
+                  ).map((src) => (
+                    <a
+                      key={src.url}
+                      href={src.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="py-2.5 flex items-center justify-between gap-3 group"
+                    >
+                      <div>
+                        <p className="text-sm font-medium text-[#1c1917] group-hover:text-[#a83226] group-hover:underline">
+                          {src.title}
+                        </p>
+                        <p className="text-[11px] text-[#57534e]">
+                          {src.authority} · {src.doc_type}
+                        </p>
+                      </div>
+                      <ExternalLink className="w-4 h-4 text-[#a83226] shrink-0" />
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </details>
 
             {/* Accordion 1: FY 2026-27 Changes & CBDT Circulars */}
             <details className="bg-white border border-[#e4dccf] rounded-lg group">
@@ -517,9 +629,9 @@ export default async function BreakDetailPage({
           </section>
         </article>
 
-        {/* At a Glance Sidebar */}
+        {/* At a Glance Sidebar (Desktop executive box + AI & Mistake tools on all screens) */}
         <aside className="lg:col-span-4 space-y-4">
-          <div className="bg-white border border-[#e4dccf] rounded-lg p-5">
+          <div className="hidden lg:block bg-white border border-slate-200/80 rounded-2xl p-5 shadow-xs">
             <div className="flex items-center justify-between gap-2 mb-4">
               <h2 className="text-xs font-semibold uppercase tracking-wider text-[#57534e]">
                 At a glance

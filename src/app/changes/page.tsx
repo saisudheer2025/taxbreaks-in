@@ -158,104 +158,116 @@ export default async function ChangesPage() {
         </Link>
       </div>
 
-      <div className="bg-white border border-[#e3ddd3] rounded-lg overflow-x-auto print-scroll-reset">
-        <table className="w-full text-sm text-left">
-          <thead className="bg-[#f7f6f2] border-b border-[#e3ddd3] text-[11px] uppercase tracking-wider text-[#57534e]">
-            <tr>
-              <th className="px-4 py-3 font-semibold">Provision</th>
-              <th className="px-4 py-3 font-semibold">Earlier Rule</th>
-              <th className="px-4 py-3 font-semibold">Tax Year 2026–27</th>
-              <th className="px-4 py-3 font-semibold">Applies to & Source</th>
-            </tr>
-          </thead>
-          <tbody className="divide-y divide-[#e3ddd3]">
-            {CHANGES.map((c) => (
-              <tr key={c.item} className="align-top">
-                <td className="px-4 py-3.5 font-medium text-[#141413]">
-                  <Link
-                    href={`/breaks/${c.slug}`}
-                    className="hover:text-[#c23b22] hover:underline"
-                  >
-                    {c.item}
-                  </Link>
-                </td>
-                <td className="px-4 py-3.5 text-xs text-[#57534e] leading-relaxed">
-                  {c.before}
-                </td>
-                <td className="px-4 py-3.5 text-xs font-medium text-[#141413] leading-relaxed">
-                  {c.now}
-                </td>
-                <td className="px-4 py-3.5 text-xs text-[#57534e] space-y-1">
-                  <span className="block font-medium text-[#141413]">{c.audience}</span>
-                  <a
-                    href={c.sourceUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-[11px] text-[#c23b22] hover:underline"
-                  >
-                    {c.sourceLabel}
-                    <ExternalLink className="w-3 h-3" />
-                  </a>
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {CHANGES.map((c) => (
+          <article
+            key={c.item}
+            className="bg-white border border-slate-200/80 rounded-2xl p-5 flex flex-col justify-between gap-4 shadow-xs"
+          >
+            <div className="space-y-3">
+              <div className="flex items-start justify-between gap-2">
+                <Link
+                  href={`/breaks/${c.slug}`}
+                  className="text-base font-bold text-slate-900 hover:text-emerald-700 leading-snug"
+                >
+                  {c.item}
+                </Link>
+                <span className="shrink-0 text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 whitespace-nowrap">
+                  {c.audience}
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                <div className="rounded-xl bg-slate-50 border border-slate-200/70 p-3">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                    Earlier Rule
+                  </p>
+                  <p className="text-slate-600 mt-1 leading-relaxed">{c.before}</p>
+                </div>
+                <div className="rounded-xl bg-emerald-50/70 border border-emerald-200 p-3">
+                  <p className="text-[10px] font-bold uppercase tracking-wider text-emerald-700">
+                    FY 2026–27 Now
+                  </p>
+                  <p className="text-slate-900 font-semibold mt-1 leading-relaxed">
+                    {c.now}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div className="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
+              <Link
+                href={`/breaks/${c.slug}`}
+                className="font-semibold text-emerald-700 hover:underline"
+              >
+                Open tax guide →
+              </Link>
+              <a
+                href={c.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-slate-500 hover:text-slate-900"
+              >
+                {c.sourceLabel}
+                <ExternalLink className="w-3 h-3" />
+              </a>
+            </div>
+          </article>
+        ))}
       </div>
 
       {dynamicChanges.length > 0 && (
         <section className="space-y-3 pt-2">
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#166534]">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700">
             <RefreshCw className="w-3.5 h-3.5" />
             <span>Newly Synced Official Amendments &amp; Extensions</span>
           </div>
-          <div className="bg-white border border-[#e3ddd3] rounded-lg overflow-x-auto">
-            <table className="w-full text-sm text-left">
-              <thead className="bg-[#f7f6f2] border-b border-[#e3ddd3] text-[11px] uppercase tracking-wider text-[#57534e]">
-                <tr>
-                  <th className="px-4 py-3 font-semibold">Notice / Provision</th>
-                  <th className="px-4 py-3 font-semibold">Earlier</th>
-                  <th className="px-4 py-3 font-semibold">Latest Official Position</th>
-                  <th className="px-4 py-3 font-semibold">Date &amp; Source</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-[#e3ddd3]">
-                {dynamicChanges.map((dc) => (
-                  <tr key={`${dc.reference_no}-${dc.sourceUrl}`} className="align-top">
-                    <td className="px-4 py-3.5 font-medium text-[#141413]">
-                      {dc.slug ? (
-                        <Link
-                          href={`/breaks/${dc.slug}`}
-                          className="hover:text-[#c23b22] hover:underline"
-                        >
-                          {dc.item}
-                        </Link>
-                      ) : (
-                        dc.item
-                      )}
-                    </td>
-                    <td className="px-4 py-3.5 text-xs text-[#57534e]">{dc.before}</td>
-                    <td className="px-4 py-3.5 text-xs font-medium text-[#141413]">
-                      {dc.now}
-                    </td>
-                    <td className="px-4 py-3.5 text-xs text-[#57534e] space-y-1">
-                      <span className="block tabular-nums font-medium text-[#141413]">
-                        {formatIndiaDate(dc.published_date)}
-                      </span>
-                      <a
-                        href={dc.sourceUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-[11px] text-[#c23b22] hover:underline"
-                      >
-                        {dc.sourceLabel}
-                        <ExternalLink className="w-3 h-3" />
-                      </a>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {dynamicChanges.map((dc) => (
+              <article
+                key={`${dc.reference_no}-${dc.sourceUrl}`}
+                className="bg-white border border-slate-200 rounded-2xl p-5 space-y-3 shadow-xs"
+              >
+                <div className="flex items-start justify-between gap-2">
+                  {dc.slug ? (
+                    <Link
+                      href={`/breaks/${dc.slug}`}
+                      className="text-base font-bold text-slate-900 hover:text-emerald-700"
+                    >
+                      {dc.item}
+                    </Link>
+                  ) : (
+                    <h3 className="text-base font-bold text-slate-900">{dc.item}</h3>
+                  )}
+                  <span className="text-[11px] font-semibold text-slate-500 whitespace-nowrap tabular-nums">
+                    {formatIndiaDate(dc.published_date)}
+                  </span>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+                  <div className="rounded-xl bg-slate-50 border border-slate-200/70 p-3">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+                      Earlier
+                    </p>
+                    <p className="text-slate-600 mt-1">{dc.before}</p>
+                  </div>
+                  <div className="rounded-xl bg-emerald-50/70 border border-emerald-200 p-3">
+                    <p className="text-[10px] font-bold uppercase tracking-wider text-emerald-700">
+                      Latest Official Position
+                    </p>
+                    <p className="text-slate-900 font-semibold mt-1">{dc.now}</p>
+                  </div>
+                </div>
+                <a
+                  href={dc.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 hover:underline"
+                >
+                  {dc.sourceLabel}
+                  <ExternalLink className="w-3 h-3" />
+                </a>
+              </article>
+            ))}
           </div>
         </section>
       )}

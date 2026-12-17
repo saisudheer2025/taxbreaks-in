@@ -1,17 +1,24 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { AlertTriangle, Briefcase, ShieldCheck } from "lucide-react";
+import { AlertTriangle, ShieldCheck } from "lucide-react";
 import { computeLayoffExitPackage } from "@tax-engine/core";
 import { formatInr } from "@/lib/storage";
+import { SliderNumberInput } from "@/components/ui/SliderNumberInput";
+import { ToggleChipGroup } from "@/components/ui/ToggleChipGroup";
+import { WizardShell } from "@/components/ui/WizardShell";
 
 export function LayoffGratuityCalculator() {
+  const [step, setStep] = useState(1);
+  const [showAll, setShowAll] = useState(false);
+
   const [severance, setSeverance] = useState(600_000);
   const [gratuityRec, setGratuityRec] = useState(1_000_000);
   const [leaveRec, setLeaveRec] = useState(500_000);
   const [retrenchRec, setRetrenchRec] = useState(0);
   const [vrsRec, setVrsRec] = useState(0);
   const [epfWithdrawal, setEpfWithdrawal] = useState(450_000);
+  const [hasRetrenchOrVrs, setHasRetrenchOrVrs] = useState(false);
 
   const [monthlyBasicDa, setMonthlyBasicDa] = useState(100_000);
   const [yearsService, setYearsService] = useState(4);
@@ -55,228 +62,273 @@ export function LayoffGratuityCalculator() {
     ]
   );
 
+  const totalPackage = Math.max(
+    1,
+    result.totalExemptExitInr + result.totalTaxableExitInr
+  );
+  const exemptPct = Math.round((result.totalExemptExitInr / totalPackage) * 100);
+
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-      <div className="lg:col-span-6 space-y-4">
-        <div className="bg-white border border-[#e4dccf] rounded-lg p-5 space-y-4">
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#c23b22]">
-            <Briefcase className="w-4 h-4" />
-            <span>Exit Package Amounts Received</span>
-          </div>
+      <div className="lg:col-span-6">
+        <WizardShell
+          step={step}
+          totalSteps={2}
+          stepLabels={["Service & Context", "Exit Payouts"]}
+          onStepChange={setStep}
+          showAll={showAll}
+          onToggleShowAll={() => setShowAll((v) => !v)}
+          onBack={() => setStep(1)}
+          onNext={() => setStep(2)}
+          nextLabel="Next: Exit Payouts"
+        >
+          {(showAll || step === 1) && (
+            <div className="bg-white border border-slate-200 rounded-2xl p-5 space-y-4 shadow-xs">
+              <h2 className="text-base font-bold text-slate-900">
+                1. Your salary &amp; exit context
+              </h2>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-            <label htmlFor="exit-basic">
-              <span className="font-medium text-[#141413] block mb-1">Monthly Basic + DA (₹)</span>
-              <input
+              <SliderNumberInput
                 id="exit-basic"
-                type="number"
-                min={0}
-                step={1}
-                value={monthlyBasicDa || ""}
-                onChange={(e) => setMonthlyBasicDa(Number(e.target.value) || 0)}
-                className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
+                label="Monthly Basic + DA"
+                hint="Used to calculate your Gratuity & Leave Encashment limits."
+                value={monthlyBasicDa}
+                max={400_000}
+                step={5_000}
+                onChange={setMonthlyBasicDa}
               />
-            </label>
-            <label htmlFor="exit-years">
-              <span className="font-medium text-[#141413] block mb-1">Completed service years</span>
-              <input
-                id="exit-years"
-                type="number"
-                min={0}
-                value={yearsService || ""}
-                onChange={(e) => setYearsService(Math.max(0, Number(e.target.value) || 0))}
-                className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-              />
-            </label>
-            <label htmlFor="exit-sev">
-              <span className="font-medium text-[#141413] block mb-1">Severance / Ex-gratia (₹)</span>
-              <input
-                id="exit-sev"
-                type="number"
-                min={0}
-                step={1}
-                value={severance || ""}
-                onChange={(e) => setSeverance(Number(e.target.value) || 0)}
-                className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-              />
-            </label>
-            <label htmlFor="exit-grat">
-              <span className="font-medium text-[#141413] block mb-1">Gratuity received (₹)</span>
-              <input
-                id="exit-grat"
-                type="number"
-                min={0}
-                step={1}
-                value={gratuityRec || ""}
-                onChange={(e) => setGratuityRec(Number(e.target.value) || 0)}
-                className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-              />
-            </label>
-            <label htmlFor="exit-leave">
-              <span className="font-medium text-[#141413] block mb-1">Leave encashment (₹)</span>
-              <input
-                id="exit-leave"
-                type="number"
-                min={0}
-                step={1}
-                value={leaveRec || ""}
-                onChange={(e) => setLeaveRec(Number(e.target.value) || 0)}
-                className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-              />
-            </label>
-            <label htmlFor="exit-days">
-              <span className="font-medium text-[#141413] block mb-1">Unavailed earned leave (days)</span>
-              <input
-                id="exit-days"
-                type="number"
-                min={0}
-                value={leaveDays || ""}
-                onChange={(e) => setLeaveDays(Number(e.target.value) || 0)}
-                className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-              />
-            </label>
-            <label htmlFor="exit-epf">
-              <span className="font-medium text-[#141413] block mb-1">EPF balance withdrawn (₹)</span>
-              <input
-                id="exit-epf"
-                type="number"
-                min={0}
-                step={1}
-                value={epfWithdrawal || ""}
-                onChange={(e) => setEpfWithdrawal(Number(e.target.value) || 0)}
-                className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-              />
-            </label>
-            <label htmlFor="exit-retrench">
-              <span className="font-medium text-[#141413] block mb-1">ID Act Retrenchment / VRS (₹)</span>
-              <div className="flex gap-1.5">
-                <input
-                  id="exit-retrench"
-                  type="number"
-                  min={0}
-                  step={1}
-                  value={retrenchRec || ""}
-                  placeholder="Retr."
-                  onChange={(e) => setRetrenchRec(Number(e.target.value) || 0)}
-                  className="w-1/2 px-2 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-                />
-                <input
-                  id="exit-vrs"
-                  aria-label="VRS compensation"
-                  type="number"
-                  min={0}
-                  step={1}
-                  value={vrsRec || ""}
-                  placeholder="VRS"
-                  onChange={(e) => setVrsRec(Number(e.target.value) || 0)}
-                  className="w-1/2 px-2 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-                />
-              </div>
-            </label>
-          </div>
 
-          <div className="space-y-2 pt-2 border-t border-[#f3ede2] text-xs text-[#1c1917]">
-            <label className="flex items-center gap-2 cursor-pointer">
-              <input
-                type="checkbox"
-                checked={coveredPgAct}
-                onChange={(e) => setCoveredPgAct(e.target.checked)}
-                className="w-4 h-4 rounded accent-[#141413]"
+              <SliderNumberInput
+                id="exit-years"
+                label="Completed Years of Service"
+                unit="years"
+                value={yearsService}
+                max={35}
+                step={1}
+                onChange={(v) => {
+                  setYearsService(v);
+                  if (v >= 5) setEpf5Plus(true);
+                }}
               />
-              <span>Covered under Payment of Gratuity Act (15/26 formula)</span>
-            </label>
-            <label className="flex items-center gap-2 cursor-pointer">
-              <input
-                type="checkbox"
-                checked={isLayoffContraction}
-                onChange={(e) => setIsLayoffContraction(e.target.checked)}
-                className="w-4 h-4 rounded accent-[#141413]"
+
+              <ToggleChipGroup
+                question="Was this an involuntary layoff or team downsizing?"
+                hint="Involuntary layoffs protect <5-year EPF withdrawals from tax under Schedule XI."
+                value={isLayoffContraction ? "yes" : "no"}
+                onChange={(v) => setIsLayoffContraction(v === "yes")}
+                options={[
+                  { value: "yes", label: "Yes, layoff / downsizing" },
+                  { value: "no", label: "No, voluntary resignation" },
+                ]}
               />
-              <span>Involuntary layoff / business contraction (protects &lt;5-yr EPF u/Sch. XI)</span>
-            </label>
-            <label className="flex items-center gap-2 cursor-pointer">
-              <input
-                type="checkbox"
-                checked={epf5Plus}
-                onChange={(e) => setEpf5Plus(e.target.checked)}
-                className="w-4 h-4 rounded accent-[#141413]"
+
+              <ToggleChipGroup
+                question="Covered under Payment of Gratuity Act?"
+                hint="Applies to most companies with 10+ employees (15/26 formula)."
+                value={coveredPgAct ? "yes" : "no"}
+                onChange={(v) => setCoveredPgAct(v === "yes")}
+                options={[
+                  { value: "yes", label: "Yes (Most private jobs)" },
+                  { value: "no", label: "No / Unsure" },
+                ]}
               />
-              <span>Total continuous EPF service ≥ 5 years (incl. prior employers)</span>
-            </label>
-            <label className="flex items-center gap-2 cursor-pointer">
-              <input
-                type="checkbox"
-                checked={isWorkman}
-                onChange={(e) => setIsWorkman(e.target.checked)}
-                className="w-4 h-4 rounded accent-[#141413]"
+            </div>
+          )}
+
+          {(showAll || step === 2) && (
+            <div className="bg-white border border-slate-200 rounded-2xl p-5 space-y-4 shadow-xs">
+              <h2 className="text-base font-bold text-slate-900">
+                2. Amounts in your F&amp;F exit package
+              </h2>
+
+              <SliderNumberInput
+                id="exit-sev"
+                label="Severance / Ex-Gratia Pay"
+                hint="Taxed at slab rates; Sec 157 relief may help spread it."
+                value={severance}
+                max={3_000_000}
+                step={25_000}
+                onChange={setSeverance}
               />
-              <span>Industrial Disputes Act &ldquo;Workman&rdquo; status (for Sec 19 Sl. 10)</span>
-            </label>
-          </div>
-        </div>
+
+              <SliderNumberInput
+                id="exit-grat"
+                label="Gratuity Received"
+                value={gratuityRec}
+                max={2_500_000}
+                step={25_000}
+                onChange={setGratuityRec}
+              />
+
+              <SliderNumberInput
+                id="exit-leave"
+                label="Leave Encashment Received"
+                value={leaveRec}
+                max={2_500_000}
+                step={25_000}
+                onChange={setLeaveRec}
+              />
+
+              <SliderNumberInput
+                id="exit-days"
+                label="Unavailed Earned Leave Days"
+                unit="days"
+                value={leaveDays}
+                max={300}
+                step={5}
+                onChange={setLeaveDays}
+              />
+
+              <SliderNumberInput
+                id="exit-epf"
+                label="EPF Balance Withdrawn"
+                value={epfWithdrawal}
+                max={3_000_000}
+                step={25_000}
+                onChange={setEpfWithdrawal}
+              />
+
+              <ToggleChipGroup
+                question="Any VRS or Industrial Disputes Retrenchment pay?"
+                value={showAll || hasRetrenchOrVrs ? "yes" : "no"}
+                onChange={(v) => {
+                  if (v === "yes") {
+                    setHasRetrenchOrVrs(true);
+                  } else {
+                    setHasRetrenchOrVrs(false);
+                    setRetrenchRec(0);
+                    setVrsRec(0);
+                  }
+                }}
+                options={[
+                  { value: "no", label: "No" },
+                  { value: "yes", label: "Yes, add VRS / Retrenchment" },
+                ]}
+              />
+
+              {(showAll || hasRetrenchOrVrs) && (
+                <div className="space-y-3 rounded-xl border border-slate-200 bg-slate-50/70 p-3.5">
+                  <SliderNumberInput
+                    id="exit-retrench"
+                    label="Retrenchment Compensation"
+                    value={retrenchRec}
+                    max={1_000_000}
+                    step={25_000}
+                    onChange={setRetrenchRec}
+                  />
+                  <SliderNumberInput
+                    id="exit-vrs"
+                    label="VRS Compensation"
+                    value={vrsRec}
+                    max={1_000_000}
+                    step={25_000}
+                    onChange={setVrsRec}
+                  />
+                  <label className="flex items-center gap-2 text-xs text-slate-700 cursor-pointer">
+                    <input
+                      type="checkbox"
+                      checked={isWorkman}
+                      onChange={(e) => setIsWorkman(e.target.checked)}
+                      className="w-4 h-4 rounded accent-emerald-600"
+                    />
+                    <span>Industrial Disputes Act &ldquo;Workman&rdquo; status</span>
+                  </label>
+                </div>
+              )}
+
+              <label className="flex items-center gap-2 text-xs text-slate-700 cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked={epf5Plus}
+                  onChange={(e) => setEpf5Plus(e.target.checked)}
+                  className="w-4 h-4 rounded accent-emerald-600"
+                />
+                <span>Total continuous EPF service ≥ 5 years (incl. prior jobs)</span>
+              </label>
+            </div>
+          )}
+        </WizardShell>
       </div>
 
-      <div className="lg:col-span-6 space-y-4">
-        <div className="bg-[#141413] text-white rounded-lg p-5 space-y-2 tabular-nums">
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#fde68a]">
-            <ShieldCheck className="w-4 h-4 text-[#4ade80]" />
-            <span>Exit Package Split (Income-tax Act, 2025 Sec 18–19)</span>
+      <div className="lg:col-span-6 lg:sticky lg:top-20 space-y-4">
+        <div className="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 space-y-4 tabular-nums shadow-sm">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-400">
+            <ShieldCheck className="w-4 h-4" />
+            <span>Exit Package Split (Sec 18–19)</span>
           </div>
-          <div className="grid grid-cols-2 gap-4 pt-1">
+
+          <div className="grid grid-cols-2 gap-4">
             <div>
-              <p className="text-[11px] text-white/70">Tax-exempt portion</p>
-              <p className="font-serif-display text-2xl sm:text-3xl font-medium text-[#4ade80]">
+              <p className="text-xs text-slate-400">Tax-free portion</p>
+              <p className="text-2xl sm:text-3xl font-bold text-emerald-400 mt-0.5">
                 {formatInr(result.totalExemptExitInr)}
               </p>
             </div>
             <div>
-              <p className="text-[11px] text-white/70">Taxable exit income</p>
-              <p className="font-serif-display text-2xl sm:text-3xl font-medium text-[#fde68a]">
+              <p className="text-xs text-slate-400">Taxable exit income</p>
+              <p className="text-2xl sm:text-3xl font-bold text-amber-300 mt-0.5">
                 {formatInr(result.totalTaxableExitInr)}
               </p>
             </div>
           </div>
+
+          {/* Visual Tax-Free vs Taxable bar */}
+          <div className="space-y-1.5">
+            <div className="h-3 w-full rounded-full bg-slate-800 overflow-hidden flex">
+              <div
+                className="h-full bg-emerald-500 transition-all duration-300"
+                style={{ width: `${exemptPct}%` }}
+              />
+              <div
+                className="h-full bg-amber-400 transition-all duration-300"
+                style={{ width: `${100 - exemptPct}%` }}
+              />
+            </div>
+            <p className="text-[11px] text-slate-300">
+              {exemptPct}% of your exit payout is completely tax-exempt
+            </p>
+          </div>
         </div>
 
-        <div className="bg-white border border-[#e4dccf] rounded-lg overflow-hidden">
+        <div className="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-xs">
           <table className="w-full text-xs tabular-nums">
-            <thead className="bg-[#f3ede2]/70 border-b border-[#e4dccf] text-[#57534e]">
+            <thead className="bg-slate-50 border-b border-slate-200 text-slate-500">
               <tr>
                 <th className="px-4 py-2.5 text-left font-semibold">Component</th>
-                <th className="px-4 py-2.5 text-right font-semibold">Exempt</th>
+                <th className="px-4 py-2.5 text-right font-semibold">Tax-Free</th>
                 <th className="px-4 py-2.5 text-right font-semibold">Taxable</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#f3ede2]">
+            <tbody className="divide-y divide-slate-100">
               <tr>
-                <td className="px-4 py-2.5 font-medium">Gratuity (Sec 19 · ₹20L cap)</td>
-                <td className="px-4 py-2.5 text-right text-[#166534]">{formatInr(result.exemptGratuityInr)}</td>
-                <td className="px-4 py-2.5 text-right text-[#a83226]">{formatInr(result.taxableGratuityInr)}</td>
+                <td className="px-4 py-2.5 font-medium text-slate-800">Gratuity (₹20L cap)</td>
+                <td className="px-4 py-2.5 text-right text-emerald-700 font-semibold">{formatInr(result.exemptGratuityInr)}</td>
+                <td className="px-4 py-2.5 text-right text-slate-700">{formatInr(result.taxableGratuityInr)}</td>
               </tr>
               <tr>
-                <td className="px-4 py-2.5 font-medium">Leave Encashment (Sec 19 Sl. 14 · ₹25L)</td>
-                <td className="px-4 py-2.5 text-right text-[#166534]">{formatInr(result.exemptLeaveEncashmentInr)}</td>
-                <td className="px-4 py-2.5 text-right text-[#a83226]">{formatInr(result.taxableLeaveEncashmentInr)}</td>
+                <td className="px-4 py-2.5 font-medium text-slate-800">Leave Encashment (₹25L)</td>
+                <td className="px-4 py-2.5 text-right text-emerald-700 font-semibold">{formatInr(result.exemptLeaveEncashmentInr)}</td>
+                <td className="px-4 py-2.5 text-right text-slate-700">{formatInr(result.taxableLeaveEncashmentInr)}</td>
               </tr>
               <tr>
-                <td className="px-4 py-2.5 font-medium">Severance / Ex-Gratia (Sec 18)</td>
-                <td className="px-4 py-2.5 text-right">₹0</td>
-                <td className="px-4 py-2.5 text-right text-[#a83226]">{formatInr(result.taxableSeveranceInr)}</td>
+                <td className="px-4 py-2.5 font-medium text-slate-800">Severance / Ex-Gratia</td>
+                <td className="px-4 py-2.5 text-right text-slate-400">₹0</td>
+                <td className="px-4 py-2.5 text-right text-slate-700">{formatInr(result.taxableSeveranceInr)}</td>
               </tr>
               <tr>
-                <td className="px-4 py-2.5 font-medium">EPF Withdrawal (Schedule XI)</td>
-                <td className="px-4 py-2.5 text-right text-[#166534]">
+                <td className="px-4 py-2.5 font-medium text-slate-800">EPF Withdrawal</td>
+                <td className="px-4 py-2.5 text-right text-emerald-700 font-semibold">
                   {formatInr(Math.max(0, epfWithdrawal - result.epfTaxableBalanceInr))}
                 </td>
-                <td className="px-4 py-2.5 text-right text-[#a83226]">{formatInr(result.epfTaxableBalanceInr)}</td>
+                <td className="px-4 py-2.5 text-right text-slate-700">{formatInr(result.epfTaxableBalanceInr)}</td>
               </tr>
               {(retrenchRec > 0 || vrsRec > 0) && (
                 <tr>
-                  <td className="px-4 py-2.5 font-medium">Retrenchment / VRS (₹5L cap)</td>
-                  <td className="px-4 py-2.5 text-right text-[#166534]">
+                  <td className="px-4 py-2.5 font-medium text-slate-800">Retrenchment / VRS</td>
+                  <td className="px-4 py-2.5 text-right text-emerald-700 font-semibold">
                     {formatInr(result.exemptRetrenchmentInr + result.exemptVrsInr)}
                   </td>
-                  <td className="px-4 py-2.5 text-right text-[#a83226]">
+                  <td className="px-4 py-2.5 text-right text-slate-700">
                     {formatInr(result.taxableRetrenchmentInr + result.taxableVrsInr)}
                   </td>
                 </tr>
@@ -286,9 +338,9 @@ export function LayoffGratuityCalculator() {
         </div>
 
         {result.alerts.length > 0 && (
-          <div className="bg-[#fffbeb] border border-[#fde68a] rounded-lg p-4 space-y-1.5 text-xs text-[#78350f]">
-            <p className="font-semibold inline-flex items-center gap-1.5 text-[#92400e]">
-              <AlertTriangle className="w-3.5 h-3.5" />
+          <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 space-y-1.5 text-xs text-amber-900">
+            <p className="font-bold inline-flex items-center gap-1.5">
+              <AlertTriangle className="w-3.5 h-3.5 text-amber-600" />
               Statutory Filing Checks
             </p>
             <ul className="list-disc pl-4 space-y-1">

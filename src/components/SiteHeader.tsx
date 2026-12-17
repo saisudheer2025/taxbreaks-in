@@ -1,182 +1,250 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Bookmark, Menu, Scale, X } from "lucide-react";
+import { Bookmark, ChevronDown, Menu, X } from "lucide-react";
 import { useSavedSlugs } from "@/lib/storage";
 
-const NAV_ITEMS = [
-  { href: "/", label: "Tax breaks" },
-  { href: "/compare", label: "Old vs. New" },
-  { href: "/tools", label: "Tools" },
-  { href: "/crosswalk", label: "1961 ↔ 2025" },
-  { href: "/updates", label: "Updates" },
-  { href: "/calendar", label: "Deadlines" },
-  { href: "/skills", label: "AI Skills" },
-];
+const PRIMARY_NAV = [
+  { href: "/", label: "Home", exact: true },
+  { href: "/compare", label: "Compare", exact: false },
+  { href: "/directory", label: "Tax Savers", exact: false },
+  { href: "/tools", label: "Tools", exact: false },
+  { href: "/calendar", label: "Deadlines", exact: false },
+] as const;
+
+const MORE_NAV = [
+  {
+    href: "/updates",
+    label: "Live CBDT Updates",
+    note: "Daily official notifications & clashes",
+  },
+  {
+    href: "/changes",
+    label: "What Changed in 2026–27",
+    note: "New Income-tax Act, 2025 & Rules",
+  },
+  {
+    href: "/crosswalk",
+    label: "1961 ↔ 2025 Section Map",
+    note: "Old 80C / 87A section numbers decoded",
+  },
+  {
+    href: "/skills",
+    label: "AI Skills & Prompt Packs",
+    note: "Claude, ChatGPT & Gemini bundles",
+  },
+  {
+    href: "/sources",
+    label: "Official GoI Sources",
+    note: "CBDT, eGazette, RBI & Tax Portal links",
+  },
+  {
+    href: "/all",
+    label: "Full 412-Break A–Z Index",
+    note: "Complete statutory table for CAs",
+  },
+] as const;
 
 export function SiteHeader() {
   const pathname = usePathname();
   const savedSlugs = useSavedSlugs();
-  const savedCount = savedSlugs.length;
-  const [mobileOpen, setMobileOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
+  const moreRef = useRef<HTMLDivElement>(null);
 
-  function isActive(href: string) {
-    if (href === "/") {
-      return (
-        pathname === "/" ||
-        pathname.startsWith("/breaks") ||
-        pathname.startsWith("/topics") ||
-        pathname.startsWith("/for") ||
-        pathname.startsWith("/deadlines") ||
-        pathname.startsWith("/entities")
-      );
+  useEffect(() => {
+    if (!moreOpen) return;
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key === "Escape") setMoreOpen(false);
     }
-    if (href === "/crosswalk") {
-      return pathname.startsWith("/crosswalk") || pathname.startsWith("/comparator");
+    function onPointerDown(e: MouseEvent) {
+      if (moreRef.current && !moreRef.current.contains(e.target as Node)) {
+        setMoreOpen(false);
+      }
     }
-    if (href === "/skills") {
-      return pathname.startsWith("/skills") || pathname.startsWith("/agent");
-    }
+    document.addEventListener("keydown", onKeyDown);
+    document.addEventListener("mousedown", onPointerDown);
+    return () => {
+      document.removeEventListener("keydown", onKeyDown);
+      document.removeEventListener("mousedown", onPointerDown);
+    };
+  }, [moreOpen]);
+
+  function isActive(href: string, exact = false) {
+    if (exact) return pathname === href;
     return pathname === href || pathname.startsWith(`${href}/`);
   }
 
-  return (
-    <header className="no-print sticky top-0 z-40 border-b border-[#e3ddd3] bg-[#f7f6f2]/95 backdrop-blur-sm">
-      <div className="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
-        <Link
-          href="/"
-          onClick={() => setMobileOpen(false)}
-          className="flex items-center gap-2 text-[#141413] hover:opacity-80 shrink-0"
-        >
-          <span className="inline-flex items-center justify-center w-7 h-7 rounded bg-[#c23b22] text-white">
-            <Scale className="w-4 h-4" />
-          </span>
-          <span className="font-serif-display text-lg font-semibold tracking-tight">
-            TaxBreaks.in
-          </span>
-          <span className="hidden xl:inline-block text-[11px] font-medium px-1.5 py-0.5 rounded bg-[#efece4] text-[#57534e] border border-[#e3ddd3]">
-            FY 2026–27
-          </span>
-        </Link>
+  const isMoreActive = MORE_NAV.some((item) => isActive(item.href));
 
-        {/* Desktop Nav */}
-        <nav
-          aria-label="Primary navigation"
-          className="hidden lg:flex items-center gap-1 text-[13px]"
-        >
-          {NAV_ITEMS.map((item) => {
-            const active = isActive(item.href);
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={`px-2.5 py-1.5 rounded-md whitespace-nowrap transition-colors ${
-                  active
-                    ? "bg-[#141413] text-white font-medium"
-                    : "text-[#57534e] hover:text-[#141413] hover:bg-[#efece4]"
+  return (
+    <header className="no-print sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-md">
+      <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+        <div className="flex items-center gap-7 min-w-0">
+          <Link href="/" className="flex items-center gap-2.5 shrink-0">
+            <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-600 text-white font-bold text-sm shadow-xs">
+              ₹
+            </span>
+            <span className="text-lg font-bold text-slate-900 tracking-tight whitespace-nowrap">
+              TaxBreaks<span className="text-emerald-600">.in</span>
+            </span>
+            <span className="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 whitespace-nowrap">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+              FY 26–27
+            </span>
+          </Link>
+
+          <nav
+            aria-label="Primary navigation"
+            className="hidden lg:flex items-center gap-1 text-sm"
+          >
+            {PRIMARY_NAV.map((item) => {
+              const active = isActive(item.href, item.exact);
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  aria-current={active ? "page" : undefined}
+                  className={`px-3.5 py-2 rounded-lg font-medium transition-colors whitespace-nowrap ${
+                    active
+                      ? "bg-slate-900 text-white"
+                      : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+
+            <div className="relative" ref={moreRef}>
+              <button
+                type="button"
+                onClick={() => setMoreOpen((v) => !v)}
+                aria-expanded={moreOpen}
+                aria-haspopup="menu"
+                className={`inline-flex items-center gap-1 px-3.5 py-2 rounded-lg font-medium transition-colors whitespace-nowrap cursor-pointer ${
+                  isMoreActive || moreOpen
+                    ? "bg-slate-100 text-slate-900"
+                    : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
                 }`}
               >
-                {item.label}
-              </Link>
-            );
-          })}
+                <span>More</span>
+                <ChevronDown
+                  className={`w-3.5 h-3.5 transition-transform ${
+                    moreOpen ? "rotate-180" : ""
+                  }`}
+                />
+              </button>
 
+              {moreOpen && (
+                <div
+                  role="menu"
+                  className="absolute left-0 top-full mt-2 w-72 rounded-2xl border border-slate-200 bg-white shadow-xl p-2 z-50"
+                >
+                  {MORE_NAV.map((item) => {
+                    const active = isActive(item.href);
+                    return (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        role="menuitem"
+                        onClick={() => setMoreOpen(false)}
+                        className={`block rounded-xl px-3 py-2.5 transition-colors ${
+                          active
+                            ? "bg-emerald-50 text-emerald-700"
+                            : "hover:bg-slate-50 text-slate-900"
+                        }`}
+                      >
+                        <p className="text-xs font-semibold">{item.label}</p>
+                        <p className="text-[11px] text-slate-500 mt-0.5">
+                          {item.note}
+                        </p>
+                      </Link>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
+          </nav>
+        </div>
+
+        <div className="flex items-center gap-2 shrink-0">
           <Link
             href="/saved"
-            className={`ml-1 inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md whitespace-nowrap transition-colors border ${
-              pathname.startsWith("/saved")
-                ? "bg-[#c23b22] text-white border-[#c23b22] font-medium"
-                : "bg-white text-[#141413] border-[#e3ddd3] hover:bg-[#efece4]"
+            aria-label={`Saved tax-saver checklist (${savedSlugs.length} items)`}
+            className={`inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold rounded-xl border transition-colors whitespace-nowrap ${
+              isActive("/saved")
+                ? "bg-emerald-600 text-white border-emerald-600"
+                : "bg-white border-slate-200 text-slate-700 hover:border-slate-300 hover:bg-slate-50"
             }`}
           >
             <Bookmark className="w-3.5 h-3.5" />
             <span>Saved</span>
             <span
-              className={`text-xs px-1.5 rounded-full tabular-nums ${
-                pathname.startsWith("/saved")
+              className={`px-1.5 py-0.2 rounded-full text-[11px] font-bold tabular-nums ${
+                isActive("/saved")
                   ? "bg-white/20 text-white"
-                  : "bg-[#efece4] text-[#141413]"
+                  : "bg-slate-100 text-slate-900"
               }`}
             >
-              {savedCount}
+              {savedSlugs.length}
             </span>
-          </Link>
-        </nav>
-
-        {/* Mobile & Tablet Controls (Zero Horizontal Overflow at 768px) */}
-        <div className="flex lg:hidden items-center gap-2">
-          <Link
-            href="/saved"
-            onClick={() => setMobileOpen(false)}
-            className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md text-xs font-medium border ${
-              pathname.startsWith("/saved")
-                ? "bg-[#c23b22] text-white border-[#c23b22]"
-                : "bg-white text-[#141413] border-[#e3ddd3]"
-            }`}
-          >
-            <Bookmark className="w-3.5 h-3.5" />
-            <span className="tabular-nums">{savedCount}</span>
           </Link>
 
           <button
             type="button"
-            onClick={() => setMobileOpen((v) => !v)}
-            aria-expanded={mobileOpen}
-            aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
-            className="inline-flex items-center justify-center w-9 h-9 rounded-md border border-[#e3ddd3] bg-white text-[#141413]"
+            onClick={() => setMenuOpen((v) => !v)}
+            aria-expanded={menuOpen}
+            aria-label="Toggle navigation menu"
+            className="lg:hidden min-h-[40px] min-w-[40px] inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-900 hover:bg-slate-50 cursor-pointer"
           >
-            {mobileOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
+            {menuOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
           </button>
         </div>
       </div>
 
-      {/* Mobile & Tablet Navigation Drawer */}
-      {mobileOpen && (
-        <nav
-          aria-label="Mobile navigation"
-          className="lg:hidden w-full box-border border-t border-[#e3ddd3] bg-white px-4 py-3 space-y-1 shadow-lg"
-        >
-          {NAV_ITEMS.map((item) => {
-            const active = isActive(item.href);
-            return (
-              <Link
-                key={item.href}
-                href={item.href}
-                onClick={() => setMobileOpen(false)}
-                className={`block px-3 py-2.5 rounded-md text-sm ${
-                  active
-                    ? "bg-[#141413] text-white font-medium"
-                    : "text-[#141413] hover:bg-[#f7f6f2]"
-                }`}
-              >
-                {item.label}
-              </Link>
-            );
-          })}
-          <Link
-            href="/changes"
-            onClick={() => setMobileOpen(false)}
-            className="block px-3 py-2.5 rounded-md text-sm text-[#57534e] hover:bg-[#f7f6f2]"
-          >
-            What changed in 2026–27
-          </Link>
-          <Link
-            href="/agent"
-            onClick={() => setMobileOpen(false)}
-            className="block px-3 py-2.5 rounded-md text-sm text-[#57534e] hover:bg-[#f7f6f2]"
-          >
-            AI Prompt Studio
-          </Link>
-          <Link
-            href="/all"
-            onClick={() => setMobileOpen(false)}
-            className="block px-3 py-2.5 rounded-md text-sm text-[#57534e] hover:bg-[#f7f6f2]"
-          >
-            Full A–Z index
-          </Link>
-        </nav>
+      {menuOpen && (
+        <div className="lg:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-3 shadow-lg max-h-[75vh] overflow-y-auto">
+          <div className="grid grid-cols-1 gap-1">
+            {PRIMARY_NAV.map((item) => {
+              const active = isActive(item.href, item.exact);
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  onClick={() => setMenuOpen(false)}
+                  className={`px-3.5 py-2.5 rounded-xl text-sm font-semibold ${
+                    active
+                      ? "bg-emerald-50 text-emerald-700"
+                      : "text-slate-700 hover:bg-slate-50"
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+          </div>
+
+          <div className="pt-2 border-t border-slate-100">
+            <p className="px-3 pb-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+              Updates, Law &amp; AI Packs
+            </p>
+            <div className="grid grid-cols-1 gap-1">
+              {MORE_NAV.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  onClick={() => setMenuOpen(false)}
+                  className="px-3.5 py-2 rounded-xl text-sm text-slate-600 hover:bg-slate-50 hover:text-slate-900"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
       )}
     </header>
   );

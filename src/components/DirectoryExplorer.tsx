@@ -531,10 +531,10 @@ export function DirectoryExplorer({
   return (
     <div id="index" className="space-y-4">
       {/* Primary Search, Entity & Filter Control Bar */}
-      <div className="no-print bg-white border border-[#e3ddd3] rounded-lg p-4">
+      <div className="no-print bg-white border border-slate-200/80 rounded-2xl p-4 sm:p-5 shadow-xs">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-2.5 items-center">
           <div className="sm:col-span-2 lg:col-span-5 relative">
-            <Search className="w-4 h-4 text-[#57534e] absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               id="directory-search"
               name="q"
@@ -542,9 +542,9 @@ export function DirectoryExplorer({
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder='Search "80C", "retrenchment", "44ADA", "87A"...'
+              placeholder='Search in plain English: "home loan", "health insurance", "rent", "stocks", "80C"...'
               aria-label="Search tax breaks"
-              className="w-full pl-9 pr-10 py-2 text-sm rounded-md border border-[#e3ddd3] bg-[#f7f6f2] focus:bg-white focus:outline-none focus:border-[#141413]"
+              className="w-full pl-10 pr-10 py-2.5 text-sm rounded-xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:outline-none focus:border-emerald-500"
             />
             <kbd className="hidden sm:inline-block absolute right-2.5 top-1/2 -translate-y-1/2 text-[11px] px-1.5 py-0.5 rounded border border-[#e3ddd3] text-[#57534e] bg-white">
               /
@@ -606,6 +606,31 @@ export function DirectoryExplorer({
           </div>
         </div>
 
+        {/* Everyday 1-tap Life Event Pills (always visible without opening filter drawer) */}
+        <div className="mt-3 pt-3 border-t border-[#efece4] flex flex-wrap items-center gap-1.5">
+          <span className="text-[11px] font-semibold uppercase tracking-wide text-[#57534e] mr-1">
+            Life events:
+          </span>
+          {LIFE_EVENTS.map((ev) => {
+            const active = selectedPersonas.includes(ev.persona);
+            return (
+              <button
+                key={ev.label}
+                type="button"
+                onClick={() => togglePersona(ev.persona)}
+                aria-pressed={active}
+                className={`min-h-[32px] inline-flex items-center px-2.5 py-1 text-xs rounded-full border transition-colors cursor-pointer ${
+                  active
+                    ? "bg-[#141413] text-white border-[#141413]"
+                    : "bg-[#f7f6f2] text-[#57534e] border-[#e3ddd3] hover:text-[#141413] hover:border-[#c23b22]"
+                }`}
+              >
+                {ev.label}
+              </button>
+            );
+          })}
+        </div>
+
         {/* Collapsible Filter Drawer & ITR Wizard (keeps initial view calm and focused) */}
         {moreFiltersOpen && (
           <div className="mt-4 pt-4 border-t border-[#e3ddd3] space-y-4">
@@ -626,30 +651,6 @@ export function DirectoryExplorer({
             <EligibilityItrWizard onSelectDeadline={(d) => setDeadlineFilter(d)} />
 
             <div className="space-y-2">
-              <div className="flex flex-wrap items-center gap-1.5">
-                <span className="text-[11px] font-semibold uppercase tracking-wide text-[#57534e] mr-1">
-                  Life events:
-                </span>
-                {LIFE_EVENTS.map((ev) => {
-                  const active = selectedPersonas.includes(ev.persona);
-                  return (
-                    <button
-                      key={ev.label}
-                      type="button"
-                      onClick={() => togglePersona(ev.persona)}
-                      aria-pressed={active}
-                      className={`min-h-[32px] inline-flex items-center px-2.5 py-1 text-xs rounded-full border transition-colors cursor-pointer ${
-                        active
-                          ? "bg-[#141413] text-white border-[#141413]"
-                          : "bg-[#f7f6f2] text-[#57534e] border-[#e3ddd3] hover:text-[#141413] hover:border-[#c23b22]"
-                      }`}
-                    >
-                      {ev.label}
-                    </button>
-                  );
-                })}
-              </div>
-
               <div
                 aria-label="Filter by statutory deadline"
                 className="flex flex-wrap items-center gap-1.5"
@@ -891,132 +892,105 @@ export function DirectoryExplorer({
         </div>
       </div>
 
-      {/* Swiss 4-Column Directory Table */}
-      <div className="bg-white border border-[#e3ddd3] rounded-lg overflow-hidden">
+      {/* Modern 2-Column Fintech Card Grid */}
+      <div>
         {filtered.length === 0 ? (
-          <div className="p-10 text-center">
-            <p className="text-sm font-medium text-[#141413]">
+          <div className="bg-white border border-slate-200 rounded-2xl p-10 text-center shadow-xs">
+            <p className="text-sm font-semibold text-slate-900">
               No tax breaks match those exact filters.
             </p>
             <button
               type="button"
               onClick={resetAll}
-              className="mt-3 px-3 py-1.5 text-xs font-medium rounded-md bg-[#141413] text-white cursor-pointer"
+              className="mt-3 px-4 py-2 text-xs font-semibold rounded-xl bg-slate-900 text-white cursor-pointer hover:bg-slate-800"
             >
               Clear all filters
             </button>
           </div>
         ) : (
-          <table className="w-full text-left border-collapse">
-            <thead className="hidden sm:table-header-group bg-[#f7f6f2] border-b border-[#e3ddd3] text-[11px] uppercase tracking-wider text-[#57534e]">
-              <tr>
-                <th className="w-10 px-3 py-2.5 text-center font-semibold" title="Quantified on scale">
-                  •
-                </th>
-                <th className="px-4 py-2.5 font-semibold">Break & statutory authority</th>
-                <th className="w-52 px-4 py-2.5 text-right font-semibold">
-                  Up to, a year
-                </th>
-                <th className="no-print w-24 px-4 py-2.5 text-right font-semibold">
-                  Save
-                </th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-[#e3ddd3]">
-              {visibleRows.map((item) => {
-                const cap = item.cap_group_id
-                  ? capMap.get(item.cap_group_id)
-                  : undefined;
-                const rowSavings = getRowSavings(item);
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {visibleRows.map((item) => {
+              const cap = item.cap_group_id
+                ? capMap.get(item.cap_group_id)
+                : undefined;
+              const rowSavings = getRowSavings(item);
 
-                return (
-                  <tr
-                    key={item.slug}
-                    className="hover:bg-[#f7f6f2]/60 transition-colors flex flex-col sm:table-row px-4 py-4 sm:p-0"
-                  >
-                    {/* Column 1: Scale Dot */}
-                    <td className="hidden sm:table-cell px-3 py-4 text-center align-top pt-5">
-                      <span
-                        title={
-                          rowSavings !== null
-                            ? `Quantified up to ${formatInr(rowSavings)}`
-                            : "Formula or rate-based relief"
-                        }
-                        className={`inline-block w-2.5 h-2.5 rounded-full ${
-                          rowSavings !== null
-                            ? "bg-[#c23b22]"
-                            : "border border-[#b8b0a2] bg-transparent"
-                        }`}
-                      />
-                    </td>
-
-                    {/* Column 2: Clean Typographic Break Cell (Zero Pill Clutter) */}
-                    <td className="sm:px-4 sm:py-4 align-top">
-                      <Link
-                        href={`/breaks/${item.slug}`}
-                        className="font-serif-display text-lg font-medium text-[#141413] hover:text-[#c23b22] transition-colors leading-snug"
-                      >
-                        {item.title}
-                      </Link>
-                      <p className="text-sm text-[#57534e] mt-1 leading-relaxed">
-                        {item.summary}
-                      </p>
-                      <p className="text-[11px] text-[#78716c] mt-2 leading-normal">
-                        <span className="font-medium text-[#141413]">
+              return (
+                <article
+                  key={item.slug}
+                  className="bg-white border border-slate-200/80 rounded-2xl p-5 flex flex-col justify-between gap-3 hover:border-emerald-500/70 hover:shadow-sm transition-all"
+                >
+                  <div className="space-y-2">
+                    <div className="flex items-start justify-between gap-2">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span
+                          className={`inline-block px-2.5 py-0.5 rounded-full text-[11px] font-semibold whitespace-nowrap ${
+                            item.regime === "old"
+                              ? "bg-amber-50 text-amber-800 border border-amber-200"
+                              : item.regime === "new"
+                                ? "bg-emerald-50 text-emerald-800 border border-emerald-200"
+                                : "bg-slate-100 text-slate-700 border border-slate-200"
+                          }`}
+                        >
                           {REGIME_LABELS[item.regime]}
                         </span>
-                        {" · "}
-                        <span>{item.act_2025_section}</span>
-                        {item.act_1961_section && (
-                          <span> ({item.act_1961_section})</span>
-                        )}
-                        {" · "}
-                        <span>{item.entity_types.slice(0, 3).join(", ")}</span>
-                        {cap && (
-                          <span className="text-[#92400e] font-medium">
-                            {" · "}Shared cap: {cap.label}
-                          </span>
-                        )}
-                      </p>
-                    </td>
-
-                    {/* Column 3: Quantified Savings & Mobile Save Row */}
-                    <td className="sm:px-4 sm:py-4 sm:text-right align-top mt-3 sm:mt-0 flex items-center justify-between sm:table-cell">
-                      <div>
-                        {rowSavings !== null ? (
-                          <p className="text-base font-semibold text-[#141413] tabular-nums">
-                            {formatInr(rowSavings)}
-                          </p>
-                        ) : useProfileBracket &&
-                          item.regime === "old" &&
-                          profileComparison.recommendedRegime === "new" ? (
-                          <p className="text-[11px] font-medium text-[#92400e]">
-                            Old Regime only (₹0 in New)
-                          </p>
-                        ) : null}
-                        <p className="text-xs text-[#57534e] mt-0.5 tabular-nums">
-                          {item.amount_label}
-                        </p>
-                        {!useProfileBracket && item.regime === "old" && (
-                          <p className="text-[11px] font-medium text-[#92400e] mt-0.5">
-                            Old Regime only · ₹0 in New
-                          </p>
-                        )}
+                        <span className="text-[11px] font-medium text-slate-400">
+                          {item.act_2025_section}
+                        </span>
                       </div>
-                      <div className="sm:hidden no-print">
+
+                      <div className="no-print shrink-0">
                         <SaveBreakButton slug={item.slug} compact />
                       </div>
-                    </td>
+                    </div>
 
-                    {/* Column 4: Desktop Save */}
-                    <td className="hidden sm:table-cell no-print px-4 py-4 text-right align-top">
-                      <SaveBreakButton slug={item.slug} compact />
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
+                    <Link
+                      href={`/breaks/${item.slug}`}
+                      className="block text-base font-bold text-slate-900 hover:text-emerald-700 transition-colors leading-snug"
+                    >
+                      {item.title}
+                    </Link>
+
+                    <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed">
+                      {item.summary}
+                    </p>
+                  </div>
+
+                  <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-2 text-xs">
+                    <div>
+                      {rowSavings !== null ? (
+                        <p className="font-bold text-emerald-700 tabular-nums">
+                          Save up to {formatInr(rowSavings)}/yr
+                        </p>
+                      ) : (
+                        <p className="font-semibold text-slate-800 tabular-nums">
+                          {item.amount_label}
+                        </p>
+                      )}
+                      {rowSavings !== null && (
+                        <p className="text-[11px] text-slate-500 tabular-nums">
+                          {item.amount_label}
+                        </p>
+                      )}
+                    </div>
+
+                    {cap ? (
+                      <span className="text-[10px] font-semibold text-amber-800 bg-amber-50 border border-amber-200 rounded-full px-2 py-0.5 whitespace-nowrap">
+                        Shared cap
+                      </span>
+                    ) : (
+                      <Link
+                        href={`/breaks/${item.slug}`}
+                        className="text-xs font-semibold text-emerald-700 hover:underline whitespace-nowrap"
+                      >
+                        Details →
+                      </Link>
+                    )}
+                  </div>
+                </article>
+              );
+            })}
+          </div>
         )}
       </div>
 
@@ -1025,14 +999,14 @@ export function DirectoryExplorer({
           <button
             type="button"
             onClick={() => setVisibleLimit((n) => n + 24)}
-            className="px-5 py-2 text-sm font-medium rounded-md bg-[#141413] text-white hover:bg-[#2a2a28] cursor-pointer"
+            className="px-5 py-2.5 text-sm font-semibold rounded-xl bg-slate-900 text-white hover:bg-slate-800 cursor-pointer"
           >
             Show 24 more ({filtered.length - visibleLimit} remaining)
           </button>
           <button
             type="button"
             onClick={() => setVisibleLimit(filtered.length)}
-            className="px-5 py-2 text-sm font-medium rounded-md border border-[#e3ddd3] bg-white hover:bg-[#efece4] cursor-pointer"
+            className="px-5 py-2.5 text-sm font-semibold rounded-xl border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 cursor-pointer"
           >
             Show all {filtered.length} matching breaks
           </button>

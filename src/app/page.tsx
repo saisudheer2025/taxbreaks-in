@@ -5,24 +5,21 @@ import {
   BriefcaseBusiness,
   Calculator,
   CalendarClock,
-  TrendingDown,
-  Wrench,
+  Laptop,
+  Lock,
+  ShieldCheck,
+  TrendingUp,
 } from "lucide-react";
 import {
   getLiveCalendarDeadlines,
   loadAllBreaks,
-  loadCapGroups,
-  loadTaxMyths,
 } from "@/lib/content";
-import { formatIndiaDate } from "@/lib/format";
+import { formatIndiaDate, formatInr } from "@/lib/format";
 import { getSiteUrl, getTodayIstIso } from "@/lib/site-url";
-import {
-  DirectoryExplorer,
-  type DirectoryBreakSummary,
-} from "@/components/DirectoryExplorer";
 import { FAQS, FaqSection } from "@/components/FaqSection";
-import { MythBusterSection } from "@/components/MythBusterSection";
+import { HomeQuickStartStrip } from "@/components/HomeQuickStartStrip";
 import { PrintLetterhead } from "@/components/PrintLetterhead";
+import { RegimeBadge } from "@/components/RegimeBadge";
 
 export const revalidate = 900;
 
@@ -34,8 +31,6 @@ export const metadata: Metadata = {
 
 export default async function HomePage() {
   const breaks = loadAllBreaks();
-  const capGroups = loadCapGroups();
-  const myths = loadTaxMyths();
   const deadlines = await getLiveCalendarDeadlines();
 
   const siteUrl = getSiteUrl();
@@ -43,25 +38,10 @@ export default async function HomePage() {
   const nextDeadline =
     deadlines.find((d) => d.date >= todayIso) ?? deadlines[deadlines.length - 1];
 
-  const directoryBreaks: DirectoryBreakSummary[] = breaks.map((b) => ({
-    slug: b.slug,
-    title: b.title,
-    summary: b.summary,
-    regime: b.regime,
-    kind: b.kind,
-    done_by: b.done_by,
-    entity_types: b.entity_types,
-    topics: b.topics,
-    personas: b.personas,
-    act_2025_section: b.act_2025_section,
-    act_1961_section: b.act_1961_section,
-    deadline_code: b.deadline_code,
-    cap_group_id: b.cap_group_id,
-    max_claim_amount_inr: b.max_claim_amount_inr,
-    max_tax_savings_top_slab_inr: b.max_tax_savings_top_slab_inr,
-    amount_label: b.amount_label,
-    featured_rank: b.featured_rank,
-  }));
+  const topSixBreaks = [...breaks]
+    .filter((b) => b.featured_rank !== undefined)
+    .sort((a, b) => (a.featured_rank ?? 9999) - (b.featured_rank ?? 9999))
+    .slice(0, 6);
 
   const homeJsonLd = {
     "@context": "https://schema.org",
@@ -71,11 +51,11 @@ export default async function HomePage() {
         name: "TaxBreaks.in",
         url: siteUrl,
         description:
-          "Source-linked Indian income tax breaks directory and Old vs. New regime estimator for Tax Year 2026–27 (Income-tax Act, 2025 mapped to 1961 Act).",
+          "Plain-English Indian income tax calculators and source-linked tax savers for Tax Year 2026–27.",
         inLanguage: "en-IN",
         potentialAction: {
           "@type": "SearchAction",
-          target: `${siteUrl}/?q={search_term_string}`,
+          target: `${siteUrl}/directory?q={search_term_string}`,
           "query-input": "required name=search_term_string",
         },
       },
@@ -94,162 +74,206 @@ export default async function HomePage() {
   };
 
   return (
-    <div className="max-w-6xl mx-auto px-4 py-8 sm:py-12">
+    <div className="max-w-6xl mx-auto px-4 py-8 sm:py-12 space-y-12">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(homeJsonLd).replace(/</g, "\\u003c"),
         }}
       />
-      <PrintLetterhead subtitle="India Income Tax Breaks Directory (FY 2026–27)" />
+      <PrintLetterhead subtitle="India Income Tax Breaks & Calculators (FY 2026–27)" />
 
-      {/* Editorial Outcome Hero */}
-      <section className="no-print mb-8 pb-8 border-b border-[#e3ddd3]">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-          <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-wider text-[#c23b22] mb-2">
-              India · Tax Year 2026–27 (1 Apr 2026 – 31 Mar 2027)
-            </p>
-            <h1 className="font-serif-display text-3xl sm:text-5xl font-medium tracking-tight text-[#141413] leading-[1.08]">
-              Keep more of your income, without the tax-code guesswork.
-            </h1>
-            <p className="text-base sm:text-lg text-[#57534e] mt-3 leading-relaxed">
-              {breaks.length} source-linked tax breaks, 8 separate calculators, and deterministic Old vs. New regime math—mapped across the{" "}
-              <strong className="text-[#141413] font-medium">Income-tax Act, 2025</strong> and{" "}
-              <strong className="text-[#141413] font-medium">1961 Act</strong>.
-            </p>
+      {/* Hero: Left Value Prop + Right Interactive Salary Slider */}
+      <section className="no-print grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <div className="lg:col-span-5 space-y-5">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emerald-700">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+            <span>India · Tax Year 2026–27</span>
+          </span>
 
-            <div className="flex flex-wrap items-center gap-3 mt-5">
-              <Link
-                href="/compare"
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-[#141413] text-white text-sm font-medium hover:bg-[#2a2a28] transition-colors whitespace-nowrap"
-              >
-                <Calculator className="w-4 h-4 shrink-0" />
-                <span>Compare Old vs. New Regime</span>
-                <ArrowRight className="w-4 h-4 shrink-0" />
-              </Link>
-              <Link
-                href="/tools"
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-md border border-[#e3ddd3] bg-white text-sm font-medium text-[#141413] hover:bg-[#efece4] transition-colors whitespace-nowrap"
-              >
-                <Wrench className="w-4 h-4 text-[#c23b22] shrink-0" />
-                <span>All 8 dedicated tools</span>
-              </Link>
-              <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
-                <Link
-                  href="/crosswalk"
-                  className="text-[#57534e] hover:text-[#141413] underline underline-offset-4 whitespace-nowrap"
-                >
-                  1961 ↔ 2025 Crosswalk
-                </Link>
-                <Link
-                  href="/changes"
-                  className="text-[#57534e] hover:text-[#141413] underline underline-offset-4 whitespace-nowrap"
-                >
-                  What changed in 2026–27
-                </Link>
-              </div>
-            </div>
+          <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-slate-900 leading-[1.08]">
+            Keep more of your salary,{" "}
+            <span className="text-emerald-600">legally.</span>
+          </h1>
+
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
+            Slide your income to see whether the Old or New Tax Regime saves you more—explained in plain English with zero jargon.
+          </p>
+
+          <div className="flex flex-wrap items-center gap-3 text-xs text-slate-600">
+            <span className="inline-flex items-center gap-1.5">
+              <ShieldCheck className="w-4 h-4 text-emerald-600" />
+              <span>Synced daily with CBDT</span>
+            </span>
+            <span className="text-slate-300">•</span>
+            <span className="inline-flex items-center gap-1.5">
+              <Lock className="w-4 h-4 text-emerald-600" />
+              <span>100% private on your phone</span>
+            </span>
           </div>
 
-          {nextDeadline && (
+          <div className="flex flex-wrap items-center gap-3 pt-1">
             <Link
-              href={`/calendar#${nextDeadline.id}`}
-              className="lg:w-80 bg-white border border-[#e3ddd3] rounded-lg p-4 hover:border-[#c23b22] transition-colors shrink-0"
+              href="/directory"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-200 bg-white text-sm font-semibold text-slate-800 hover:border-slate-300 hover:bg-slate-50 transition-colors"
             >
-              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#c23b22] mb-1">
-                <CalendarClock className="w-3.5 h-3.5" />
-                <span>Next statutory date</span>
-              </div>
-              <p className="text-sm font-semibold text-[#141413] tabular-nums">
-                {formatIndiaDate(nextDeadline.date)} · {nextDeadline.title}
-              </p>
-              <p className="text-xs text-[#57534e] mt-1 leading-relaxed">
-                {nextDeadline.description}
-              </p>
+              <span>Browse {breaks.length} tax savers</span>
+              <ArrowRight className="w-4 h-4" />
             </Link>
-          )}
+            <Link
+              href="/tools"
+              className="text-sm font-semibold text-emerald-700 hover:underline underline-offset-4"
+            >
+              All 8 calculators →
+            </Link>
+          </div>
         </div>
 
-        {/* 4 Outcome Quick-Start Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-7">
+        <div className="lg:col-span-7">
+          <HomeQuickStartStrip />
+        </div>
+      </section>
+
+      {/* 4 Big Situation Cards */}
+      <section aria-label="Choose your situation" className="no-print space-y-4">
+        <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">
+          Pick what fits your year
+        </h2>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <Link
             href="/compare"
-            className="group bg-white border border-[#e3ddd3] rounded-lg p-4 hover:border-[#c23b22] transition-colors"
+            className="group bg-white border border-slate-200/80 rounded-2xl p-5 shadow-xs hover:shadow-md hover:border-emerald-300 transition-all"
           >
-            <div className="flex items-center justify-between text-xs font-semibold text-[#c23b22] mb-1.5">
-              <span>SALARIED &amp; INDIVIDUALS</span>
-              <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+            <div className="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-3">
+              <Calculator className="w-5 h-5" />
             </div>
-            <p className="text-sm font-semibold text-[#141413]">
-              Compare Old vs. New Regime
+            <p className="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">
+              Salaried &amp; Pension
             </p>
-            <p className="text-xs text-[#57534e] mt-1 leading-relaxed">
-              Check your exact tax, ₹12.75L Sec 156 (87A) rebate cliff, or import Prefill JSON.
+            <p className="text-xs text-slate-500 mt-1">
+              HRA, NPS &amp; Old vs. New check
             </p>
           </Link>
 
           <Link
-            href="/tools/layoff-gratuity"
-            className="group bg-white border border-[#e3ddd3] rounded-lg p-4 hover:border-[#c23b22] transition-colors"
+            href="/directory?who=Self-employed"
+            className="group bg-white border border-slate-200/80 rounded-2xl p-5 shadow-xs hover:shadow-md hover:border-sky-300 transition-all"
           >
-            <div className="flex items-center justify-between text-xs font-semibold text-[#c23b22] mb-1.5">
-              <span className="inline-flex items-center gap-1">
-                <BriefcaseBusiness className="w-3.5 h-3.5" />
-                LAID OFF OR SWITCHING
-              </span>
-              <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+            <div className="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center mb-3">
+              <Laptop className="w-5 h-5" />
             </div>
-            <p className="text-sm font-semibold text-[#141413]">
-              Severance &amp; Gratuity Package
+            <p className="text-base font-bold text-slate-900 group-hover:text-sky-700 transition-colors">
+              Freelancer / 44ADA
             </p>
-            <p className="text-xs text-[#57534e] mt-1 leading-relaxed">
-              Split taxable severance from ₹20L gratuity, ₹25L leave encashment, and EPF shield.
+            <p className="text-xs text-slate-500 mt-1">
+              Pay tax on just 50% of receipts
             </p>
           </Link>
 
           <Link
             href="/tools/capital-loss"
-            className="group bg-white border border-[#e3ddd3] rounded-lg p-4 hover:border-[#c23b22] transition-colors"
+            className="group bg-white border border-slate-200/80 rounded-2xl p-5 shadow-xs hover:shadow-md hover:border-violet-300 transition-all"
           >
-            <div className="flex items-center justify-between text-xs font-semibold text-[#c23b22] mb-1.5">
-              <span className="inline-flex items-center gap-1">
-                <TrendingDown className="w-3.5 h-3.5" />
-                STOCKS, MF &amp; CRYPTO
-              </span>
-              <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+            <div className="w-10 h-10 rounded-xl bg-violet-50 text-violet-600 flex items-center justify-center mb-3">
+              <TrendingUp className="w-5 h-5" />
             </div>
-            <p className="text-sm font-semibold text-[#141413]">
-              Capital Gains &amp; Loss Set-Off
+            <p className="text-base font-bold text-slate-900 group-hover:text-violet-700 transition-colors">
+              Stocks &amp; Mutual Funds
             </p>
-            <p className="text-xs text-[#57534e] mt-1 leading-relaxed">
-              Apply ₹1.25L equity LTCG exemption, STCL/LTCL rules, and 8-year carry-forward.
+            <p className="text-xs text-slate-500 mt-1">
+              ₹1.25L tax-free gains &amp; loss set-off
             </p>
           </Link>
 
           <Link
-            href="/tools"
-            className="group bg-white border border-[#e3ddd3] rounded-lg p-4 hover:border-[#c23b22] transition-colors"
+            href="/tools/layoff-gratuity"
+            className="group bg-white border border-slate-200/80 rounded-2xl p-5 shadow-xs hover:shadow-md hover:border-amber-300 transition-all"
           >
-            <div className="flex items-center justify-between text-xs font-semibold text-[#c23b22] mb-1.5">
-              <span className="inline-flex items-center gap-1">
-                <Wrench className="w-3.5 h-3.5" />
-                DEDICATED TOOLS HUB
-              </span>
-              <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
+            <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-3">
+              <BriefcaseBusiness className="w-5 h-5" />
             </div>
-            <p className="text-sm font-semibold text-[#141413]">
-              Advance Tax, NRI, TDS &amp; MSME
+            <p className="text-base font-bold text-slate-900 group-hover:text-amber-700 transition-colors">
+              Laid Off / Job Switch
             </p>
-            <p className="text-xs text-[#57534e] mt-1 leading-relaxed">
-              8 standalone tools: Sec 403 advance tax, Sec 6 residency, Rule 279 HRA, 43B(h).
+            <p className="text-xs text-slate-500 mt-1">
+              Gratuity, leave encashment &amp; PF
             </p>
           </Link>
         </div>
       </section>
 
-      <DirectoryExplorer breaks={directoryBreaks} capGroups={capGroups} />
-      <MythBusterSection myths={myths} />
+      {/* Top 6 Most Popular Tax Savers (Visual Grid — replaces 412-row homepage spreadsheet) */}
+      <section aria-label="Popular tax savers" className="no-print space-y-4">
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">
+              Most-used tax savers
+            </h2>
+            <p className="text-sm text-slate-500 mt-0.5">
+              Start with the 6 rules most Indians claim first.
+            </p>
+          </div>
+          <Link
+            href="/directory"
+            className="inline-flex items-center gap-1 text-sm font-semibold text-emerald-700 hover:underline underline-offset-4 whitespace-nowrap"
+          >
+            <span>Explore all {breaks.length} rules</span>
+            <ArrowRight className="w-4 h-4" />
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {topSixBreaks.map((item) => (
+            <Link
+              key={item.slug}
+              href={`/breaks/${item.slug}`}
+              className="group bg-white border border-slate-200/80 rounded-2xl p-5 shadow-xs hover:shadow-md hover:border-emerald-300 transition-all flex flex-col justify-between gap-4"
+            >
+              <div className="space-y-2.5">
+                <RegimeBadge regime={item.regime} />
+                <h3 className="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors leading-snug">
+                  {item.title}
+                </h3>
+              </div>
+
+              <div className="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                <span className="text-xs font-bold text-emerald-700 tabular-nums">
+                  {item.max_tax_savings_top_slab_inr !== null
+                    ? `Save up to ${formatInr(item.max_tax_savings_top_slab_inr)}/yr`
+                    : item.amount_label}
+                </span>
+                <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-emerald-600 group-hover:translate-x-0.5 transition-all shrink-0" />
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* Next Important Date Strip */}
+      {nextDeadline && (
+        <Link
+          href={`/calendar#${nextDeadline.id}`}
+          className="no-print block bg-white border border-slate-200/80 rounded-2xl px-5 py-4 shadow-xs hover:border-emerald-300 hover:shadow-md transition-all"
+        >
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="flex items-center gap-3">
+              <div className="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
+                <CalendarClock className="w-4 h-4" />
+              </div>
+              <p className="text-sm font-semibold text-slate-900">
+                <span className="text-amber-700">Next deadline · {formatIndiaDate(nextDeadline.date)}:</span>{" "}
+                {nextDeadline.title}
+              </p>
+            </div>
+            <span className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 shrink-0">
+              <span>Full calendar</span>
+              <ArrowRight className="w-4 h-4" />
+            </span>
+          </div>
+        </Link>
+      )}
+
       <FaqSection />
     </div>
   );

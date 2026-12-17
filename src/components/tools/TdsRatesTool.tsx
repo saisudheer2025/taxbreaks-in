@@ -4,6 +4,8 @@ import { useMemo, useState } from "react";
 import { Scale, Search } from "lucide-react";
 import { PUBLIC_TDS_RATES_2026 } from "@tax-engine/core";
 import { formatInr } from "@/lib/storage";
+import { SliderNumberInput } from "@/components/ui/SliderNumberInput";
+import { ToggleChipGroup } from "@/components/ui/ToggleChipGroup";
 
 const DEDUCTION_PRESETS = [
   { id: "194J_prof", label: "Professional Fee (194J · 10% · ₹50k/yr)", rate: 10, threshold: 50_000, period: "year" },
@@ -44,72 +46,64 @@ export function TdsRatesTool() {
 
   return (
     <div className="space-y-6">
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-        <div className="lg:col-span-7 bg-white border border-[#e4dccf] rounded-lg p-5 space-y-4">
-          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#c23b22]">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div className="lg:col-span-7 bg-white border border-slate-200 rounded-2xl p-5 space-y-4 shadow-xs">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700">
             <Scale className="w-4 h-4" />
-            <span>Quick Invoice / Rent TDS Deduction Estimator (Sec 393)</span>
+            <span>Quick Invoice / Rent TDS Estimator (Sec 393)</span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-            <label htmlFor="tds-preset" className="sm:col-span-2">
-              <span className="font-medium text-[#141413] block mb-1">
-                Nature of payment
-              </span>
-              <select
-                id="tds-preset"
-                value={presetId}
-                onChange={(e) => setPresetId(e.target.value)}
-                className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2]"
-              >
-                {DEDUCTION_PRESETS.map((p) => (
-                  <option key={p.id} value={p.id}>
-                    {p.label}
-                  </option>
-                ))}
-              </select>
-            </label>
+          <label htmlFor="tds-preset" className="block text-xs">
+            <span className="font-semibold text-slate-800 block mb-1.5">
+              Nature of payment
+            </span>
+            <select
+              id="tds-preset"
+              value={presetId}
+              onChange={(e) => setPresetId(e.target.value)}
+              className="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-slate-50 text-sm font-medium text-slate-900"
+            >
+              {DEDUCTION_PRESETS.map((p) => (
+                <option key={p.id} value={p.id}>
+                  {p.label}
+                </option>
+              ))}
+            </select>
+          </label>
 
-            <label htmlFor="tds-amt">
-              <span className="font-medium text-[#141413] block mb-1">
-                Payment / Rent / Property value (₹)
-              </span>
-              <input
-                id="tds-amt"
-                type="number"
-                min={0}
-                step={1}
-                value={paymentAmt || ""}
-                onChange={(e) => setPaymentAmt(Number(e.target.value) || 0)}
-                className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] tabular-nums"
-              />
-            </label>
+          <SliderNumberInput
+            id="tds-amt"
+            label="Payment / Rent / Property Value"
+            value={paymentAmt}
+            max={selected.id === "194IA" ? 15_000_000 : 1_000_000}
+            step={selected.id === "194IA" ? 100_000 : 5_000}
+            onChange={setPaymentAmt}
+          />
 
-            <label htmlFor="tds-nopan" className="flex items-center gap-2 sm:pt-5 cursor-pointer">
-              <input
-                id="tds-nopan"
-                type="checkbox"
-                checked={missingPan}
-                onChange={(e) => setMissingPan(e.target.checked)}
-                className="w-4 h-4 rounded accent-[#141413]"
-              />
-              <span>Recipient has no PAN (20% Sec 397 / 206AA)</span>
-            </label>
-          </div>
+          <ToggleChipGroup
+            question="Does the recipient have a valid PAN?"
+            hint="Missing PAN triggers higher 20% TDS under Sec 397 / 206AA."
+            value={missingPan ? "no_pan" : "has_pan"}
+            onChange={(v) => setMissingPan(v === "no_pan")}
+            options={[
+              { value: "has_pan", label: "Yes, PAN provided" },
+              { value: "no_pan", label: "No PAN (20% rate)" },
+            ]}
+          />
         </div>
 
-        <div className="lg:col-span-5 bg-[#141413] text-white rounded-lg p-5 space-y-2 tabular-nums">
-          <p className="text-xs font-semibold uppercase tracking-wider text-[#fde68a]">
+        <div className="lg:col-span-5 bg-slate-900 text-white rounded-2xl p-5 sm:p-6 space-y-2.5 tabular-nums shadow-sm">
+          <p className="text-xs font-bold uppercase tracking-wider text-emerald-400">
             TDS to Deduct ({effectiveRate}%)
           </p>
-          <p className="font-serif-display text-3xl font-medium">
+          <p className="text-3xl sm:text-4xl font-bold">
             {formatInr(tdsAmount)}
           </p>
-          <p className="text-xs text-white/80">
+          <p className="text-xs text-slate-300">
             Net vendor / landlord payout:{" "}
             <strong className="text-white">{formatInr(Math.max(0, paymentAmt - tdsAmount))}</strong>
           </p>
-          <p className="text-[11px] text-white/70 pt-1">
+          <p className="text-[11px] text-slate-400 pt-1">
             {crossesThreshold
               ? `Crosses the ${formatInr(selected.threshold)} ${selected.period} threshold.`
               : `Below/within the ${formatInr(selected.threshold)} ${selected.period} threshold (₹0 TDS unless aggregate limit crossed).`}
@@ -117,26 +111,26 @@ export function TdsRatesTool() {
         </div>
       </div>
 
-      <div className="bg-white border border-[#e4dccf] rounded-lg p-5 space-y-3">
+      <div className="bg-white border border-slate-200 rounded-2xl p-5 space-y-3 shadow-xs">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <h2 className="font-serif-display text-xl font-medium text-[#141413]">
+          <h2 className="text-lg font-bold text-slate-900">
             FY 2026–27 Section 393 Resident TDS Schedule
           </h2>
           <div className="relative w-full sm:w-64">
-            <Search className="w-3.5 h-3.5 text-[#57534e] absolute left-3 top-1/2 -translate-y-1/2" />
+            <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
             <input
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Filter 194J, rent, interest..."
-              className="w-full pl-8 pr-3 py-1.5 text-xs rounded-md border border-[#e4dccf] bg-[#faf7f2]"
+              className="w-full pl-8 pr-3 py-2 text-xs rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-emerald-500 outline-none"
             />
           </div>
         </div>
 
-        <div className="overflow-x-auto border border-[#efece4] rounded-md">
+        <div className="overflow-x-auto border border-slate-200 rounded-xl">
           <table className="w-full text-left text-xs">
-            <thead className="bg-[#f7f6f2] text-[#57534e] border-b border-[#efece4]">
+            <thead className="bg-slate-50 text-slate-500 border-b border-slate-200">
               <tr>
                 <th className="px-3 py-2.5 font-semibold">Payment Nature</th>
                 <th className="px-3 py-2.5 font-semibold whitespace-nowrap">2025 / 1961</th>
@@ -145,18 +139,18 @@ export function TdsRatesTool() {
                 <th className="px-3 py-2.5 font-semibold">Rule Note</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#efece4]">
+            <tbody className="divide-y divide-slate-100">
               {filteredRates.map((row) => (
                 <tr key={row.legacy1961}>
-                  <td className="px-3 py-2.5 font-medium text-[#141413]">{row.nature}</td>
-                  <td className="px-3 py-2.5 text-[#57534e] whitespace-nowrap">
+                  <td className="px-3 py-2.5 font-medium text-slate-900">{row.nature}</td>
+                  <td className="px-3 py-2.5 text-slate-500 whitespace-nowrap">
                     {row.sec2025} ({row.legacy1961})
                   </td>
-                  <td className="px-3 py-2.5 font-semibold text-[#c23b22] whitespace-nowrap">
+                  <td className="px-3 py-2.5 font-bold text-emerald-700 whitespace-nowrap">
                     {row.rateLabel}
                   </td>
-                  <td className="px-3 py-2.5 text-[#141413]">{row.thresholdInrLabel}</td>
-                  <td className="px-3 py-2.5 text-[#57534e]">{row.note}</td>
+                  <td className="px-3 py-2.5 text-slate-800">{row.thresholdInrLabel}</td>
+                  <td className="px-3 py-2.5 text-slate-500">{row.note}</td>
                 </tr>
               ))}
             </tbody>

@@ -65,7 +65,7 @@ export function ToolPageShell({
   };
 
   return (
-    <div className="max-w-5xl mx-auto px-4 py-8 sm:py-12 space-y-8">
+    <div className="max-w-5xl mx-auto px-4 py-6 sm:py-10 space-y-6">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -73,66 +73,73 @@ export function ToolPageShell({
         }}
       />
 
-      <div className="space-y-2">
-        <nav aria-label="Breadcrumb" className="text-xs text-[#57534e] flex items-center gap-1.5">
-          <Link href="/" className="underline underline-offset-4 hover:text-[#1c1917]">
+      <div className="space-y-1.5">
+        <nav aria-label="Breadcrumb" className="text-xs text-slate-500 flex items-center gap-1.5">
+          <Link href="/" className="hover:text-slate-900">
             Home
           </Link>
           <span>/</span>
-          <Link href="/tools" className="underline underline-offset-4 hover:text-[#1c1917]">
+          <Link href="/tools" className="hover:text-slate-900">
             Tools
           </Link>
           <span>/</span>
-          <span className="text-[#1c1917] font-medium truncate">{eyebrow}</span>
+          <span className="text-slate-900 font-medium truncate">{eyebrow}</span>
         </nav>
 
-        <p className="text-xs font-semibold uppercase tracking-wider text-[#c23b22] pt-1">
-          {eyebrow} · FY 2026–27
-        </p>
-        <h1 className="font-serif-display text-3xl sm:text-4xl font-medium text-[#141413]">
-          {title}
-        </h1>
-        <p className="text-sm sm:text-base text-[#57534e] max-w-3xl leading-relaxed">
-          {description}
-        </p>
+        <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div>
+            <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-700">
+              {eyebrow} · FY 2026–27
+            </p>
+            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 mt-0.5">
+              {title}
+            </h1>
+          </div>
 
-        <div className="flex flex-wrap items-center gap-4 pt-1 text-xs">
-          <a
-            href={sourceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 text-[#c23b22] font-medium hover:underline"
-          >
-            <span>Primary source: {statuteLabel}</span>
-            <ExternalLink className="w-3.5 h-3.5 shrink-0" />
-          </a>
           <Link
             href="/compare"
-            className="inline-flex items-center gap-1 text-[#141413] font-medium hover:underline"
+            className="no-print inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:border-emerald-500 hover:text-emerald-700 transition-colors whitespace-nowrap"
           >
-            <Calculator className="w-3.5 h-3.5 text-[#c23b22]" />
-            <span>Compare full Old vs. New tax</span>
+            <Calculator className="w-3.5 h-3.5 text-emerald-600" />
+            <span>Full Regime Check</span>
           </Link>
-          {skillSlug && (
-            <Link
-              href={`/skills?highlight=${skillSlug}`}
-              className="inline-flex items-center gap-1 text-[#57534e] hover:text-[#141413] underline"
-            >
-              <Sparkles className="w-3.5 h-3.5 text-[#c23b22]" />
-              <span>AI Skill (.zip)</span>
-            </Link>
-          )}
         </div>
+
+        <p className="text-sm text-slate-600 max-w-2xl leading-relaxed">
+          {description}
+        </p>
       </div>
 
       {children}
 
-      <section className="no-print pt-6 border-t border-[#e3ddd3] space-y-3">
+      {/* Compact Official Rule & AI pill bar */}
+      <div className="no-print flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-4 py-3 text-xs">
+        <a
+          href={sourceUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1.5 font-semibold text-emerald-700 hover:underline"
+        >
+          <span>Official rule: {statuteLabel}</span>
+          <ExternalLink className="w-3.5 h-3.5 shrink-0" />
+        </a>
+        {skillSlug && (
+          <Link
+            href={`/skills?highlight=${skillSlug}`}
+            className="inline-flex items-center gap-1.5 font-medium text-slate-600 hover:text-slate-900"
+          >
+            <Sparkles className="w-3.5 h-3.5 text-emerald-600" />
+            <span>Download AI Skill (.zip)</span>
+          </Link>
+        )}
+      </div>
+
+      <section className="no-print pt-6 border-t border-slate-200 space-y-3">
         <div className="flex items-center justify-between gap-2">
-          <h2 className="font-serif-display text-xl font-medium text-[#141413]">
-            Other focused FY 2026–27 calculators
+          <h2 className="text-base font-bold text-slate-900">
+            Other FY 2026–27 calculators
           </h2>
-          <Link href="/tools" className="text-xs font-medium text-[#c23b22] hover:underline whitespace-nowrap">
+          <Link href="/tools" className="text-xs font-semibold text-emerald-700 hover:underline whitespace-nowrap">
             All tools →
           </Link>
         </div>
@@ -141,17 +148,17 @@ export function ToolPageShell({
             <Link
               key={t.href}
               href={t.href}
-              className="bg-white border border-[#e3ddd3] rounded-lg p-3 hover:border-[#c23b22] transition-colors flex items-center justify-between gap-2"
+              className="bg-white border border-slate-200 rounded-xl p-3 hover:border-emerald-500 transition-colors flex items-center justify-between gap-2"
             >
               <div className="min-w-0">
-                <p className="text-[10px] font-semibold uppercase tracking-wider text-[#57534e]">
+                <p className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
                   {t.tag}
                 </p>
-                <p className="text-xs font-semibold text-[#141413] truncate">
+                <p className="text-xs font-semibold text-slate-900 truncate">
                   {t.label}
                 </p>
               </div>
-              <ArrowRight className="w-3.5 h-3.5 text-[#c23b22] shrink-0" />
+              <ArrowRight className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
             </Link>
           ))}
         </div>
