@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T16:57:23.541Z",
+  "updated_at": "2026-12-17T08:17:48.254Z",
   "updates": [
     {
       "id": "gov-478ee13136184757",
@@ -766,7 +766,7 @@
       "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
       "last_status": 200,
       "content_sha256": "5bd59a1caea70ab1",
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "finance-act-2026-gazette",
@@ -774,23 +774,23 @@
       "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf",
       "last_status": 200,
       "content_sha256": "e6a4136fbb3ccb65",
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "it-rules-2026-cbdt",
       "name": "Notified Income-tax Rules, 2026 (CBDT PDF)",
       "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf",
       "last_status": 200,
-      "content_sha256": "06d710bab61c3dd3",
-      "last_checked_at": "2026-12-16"
+      "content_sha256": "e5bb1a289eb97e09",
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "incometax-efiling-news",
       "name": "Income Tax e-Filing Latest News",
       "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
       "last_status": 200,
-      "content_sha256": "e6f435b9139ec575",
-      "last_checked_at": "2026-12-16"
+      "content_sha256": "e07b6d7db11c094d",
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "budget-explanatory-memo",
@@ -798,7 +798,7 @@
       "url": "https://www.indiabudget.gov.in/doc/memo.pdf",
       "last_status": 200,
       "content_sha256": "dec1794bc47d09ce",
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     }
   ],
   "break_alerts": {
@@ -1481,27 +1481,27 @@
       "name": "CBDT Official Notifications (Income Tax India)",
       "url": "https://www.incometaxindia.gov.in/notification-rss-feed/-/asset_publisher/bxhj/rss",
       "kind": "primary_rss",
-      "status": 200,
-      "items_fetched": 10,
-      "last_checked_at": "2026-12-16"
+      "status": 403,
+      "items_fetched": 0,
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "cbdt-circulars",
       "name": "CBDT Official Circulars (Income Tax India)",
       "url": "https://www.incometaxindia.gov.in/circular-rss-feed/-/asset_publisher/bxhj/rss",
       "kind": "primary_rss",
-      "status": 200,
-      "items_fetched": 10,
-      "last_checked_at": "2026-12-16"
+      "status": 403,
+      "items_fetched": 0,
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "cbdt-press-releases",
       "name": "CBDT Official Press Releases (Income Tax India)",
       "url": "https://www.incometaxindia.gov.in/press-release-rss-feed/-/asset_publisher/bxhj/rss",
       "kind": "primary_rss",
-      "status": 200,
-      "items_fetched": 10,
-      "last_checked_at": "2026-12-16"
+      "status": 403,
+      "items_fetched": 0,
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "pib-press-releases",
@@ -1510,7 +1510,7 @@
       "kind": "primary_rss",
       "status": 200,
       "items_fetched": 0,
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "rbi-notifications",
@@ -1519,7 +1519,7 @@
       "kind": "primary_rss",
       "status": 200,
       "items_fetched": 0,
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "rbi-press-releases",
@@ -1527,8 +1527,8 @@
       "url": "https://www.rbi.org.in/pressreleases_rss.xml",
       "kind": "primary_rss",
       "status": 200,
-      "items_fetched": 1,
-      "last_checked_at": "2026-12-16"
+      "items_fetched": 0,
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "google-news-in-tax",
@@ -1537,7 +1537,7 @@
       "kind": "secondary_rss",
       "status": 200,
       "items_fetched": 30,
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "taxguru-india",
@@ -1546,7 +1546,7 @@
       "kind": "secondary_rss",
       "status": 200,
       "items_fetched": 30,
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "it-act-2025-gazette",
@@ -1555,7 +1555,7 @@
       "kind": "primary_pdf",
       "status": "ERR",
       "items_fetched": 0,
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "finance-act-2026-gazette",
@@ -1564,7 +1564,7 @@
       "kind": "primary_pdf",
       "status": "ERR",
       "items_fetched": 0,
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "it-rules-2026-cbdt",
@@ -1573,7 +1573,7 @@
       "kind": "primary_pdf",
       "status": 200,
       "items_fetched": 1,
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "incometax-efiling-news",
@@ -1582,7 +1582,7 @@
       "kind": "primary_pdf",
       "status": 200,
       "items_fetched": 1,
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     },
     {
       "id": "budget-explanatory-memo",
@@ -1591,10 +1591,24 @@
       "kind": "primary_pdf",
       "status": 200,
       "items_fetched": 1,
-      "last_checked_at": "2026-12-16"
+      "last_checked_at": "2026-12-17"
     }
   ],
   "sync_runs": [
+    {
+      "run_id": "run-1797495468254",
+      "started_at": "2026-12-17T08:17:38.567Z",
+      "completed_at": "2026-12-17T08:17:48.254Z",
+      "region": "local",
+      "analysis_engine": "deterministic-pdf",
+      "sources_ok": 8,
+      "sources_total": 13,
+      "new_official_items": 0,
+      "pdfs_extracted": 0,
+      "auto_applied_deadlines": 0,
+      "active_clashes": 1,
+      "notes": []
+    },
     {
       "run_id": "run-1797440243541",
       "started_at": "2026-12-16T16:57:19.980Z",
