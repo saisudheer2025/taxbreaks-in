@@ -285,6 +285,42 @@ describe("@tax-engine/core — FY 2026-27 Golden Tests", () => {
     expect(be12L.newRegimeTaxInr).toBe(0);
     expect(be12L.requiredOldDeductionsInr).toBe(650_000);
 
+    // At ₹15,00,000 salary with NO hidden default deductions:
+    // New = ₹97,500; Old = ₹2,57,400; exact unrounded break-even = ₹5,43,750
+    const cmp15L = compareRegimes({
+      ...DEFAULT_TAXPAYER_PROFILE,
+      grossSalaryInr: 1_500_000,
+    });
+    expect(cmp15L.newRegime.totalTaxPayableInr).toBe(97_500);
+    expect(cmp15L.oldRegime.totalTaxPayableInr).toBe(257_400);
+    expect(DEFAULT_TAXPAYER_PROFILE.oldRegimeDeductions.sec80C_rawInr).toBe(0);
+    expect(DEFAULT_TAXPAYER_PROFILE.oldRegimeDeductions.sec80D_selfInr).toBe(0);
+
+    const be15L = findOldRegimeBreakeven(
+      makeProfile({ grossSalaryInr: 1_500_000 })
+    );
+    expect(be15L.requiredOldDeductionsInr).not.toBeNull();
+    // Exact unrounded equality is ₹5,43,750; integer-rounded slab tax hits ₹97,500 at ₹5,43,748 (vs ₹5,43,728 before Sec 516 fix)
+    expect(be15L.requiredOldDeductionsInr!).toBeGreaterThanOrEqual(543_748);
+    expect(be15L.requiredOldDeductionsInr!).toBeLessThanOrEqual(543_750);
+    expect(be15L.note).toMatch(/^You need at least/);
+
+    // At ₹12.75L (taxable ₹12L): New = ₹0; at ₹13L (taxable ₹12.25L): marginal relief ₹26,000
+    expect(
+      compareRegimes(makeProfile({ grossSalaryInr: 1_275_000 })).newRegime
+        .totalTaxPayableInr
+    ).toBe(0);
+    expect(
+      compareRegimes(makeProfile({ grossSalaryInr: 1_300_000 })).newRegime
+        .totalTaxPayableInr
+    ).toBe(26_000);
+
+    // At ₹24,00,000 salary (taxable ₹23.25L): New = ₹2,81,250 + 4% cess = ₹2,92,500
+    expect(
+      compareRegimes(makeProfile({ grossSalaryInr: 2_400_000 })).newRegime
+        .totalTaxPayableInr
+    ).toBe(292_500);
+
     // At ₹24,00,000 salary, Old needs meaningful deductions; verify breakeven point actually ties/beats New
     const be24L = findOldRegimeBreakeven(
       makeProfile({ grossSalaryInr: 2_400_000 })

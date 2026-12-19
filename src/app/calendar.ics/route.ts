@@ -1,12 +1,21 @@
 import { NextResponse } from "next/server";
-import { getLiveCalendarDeadlines } from "@/lib/content";
+import { getLiveAutomationState, getLiveCalendarDeadlines } from "@/lib/content";
 import { generateIcsCalendar } from "@/lib/ics";
 
 export const revalidate = 900;
 
 export async function GET() {
-  const deadlines = await getLiveCalendarDeadlines();
-  const ics = generateIcsCalendar(deadlines);
+  const [deadlines, liveState] = await Promise.all([
+    getLiveCalendarDeadlines(),
+    getLiveAutomationState(),
+  ]);
+  const stableStamp =
+    liveState.sync_runs[0]?.completed_at ?? liveState.updated_at;
+  const ics = generateIcsCalendar(
+    deadlines,
+    "TaxBreaks.in Statutory Tax Deadlines",
+    stableStamp
+  );
 
   return new NextResponse(ics, {
     status: 200,

@@ -31,8 +31,8 @@ export const DEFAULT_TAXPAYER_PROFILE: TaxpayerProfile = {
   stcgEquity111AInr: 0,
   ltcgEquity112AInr: 0,
   oldRegimeDeductions: {
-    sec80C_rawInr: 150_000,
-    sec80D_selfInr: 25_000,
+    sec80C_rawInr: 0,
+    sec80D_selfInr: 0,
     sec80D_parentsInr: 0,
     parentsSeniorCitizen: false,
     nps80CCD1BInr: 0,

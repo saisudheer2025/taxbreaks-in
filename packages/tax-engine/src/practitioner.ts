@@ -72,10 +72,15 @@ export function findOldRegimeBreakeven(
     );
     const beforeCess =
       rebate.taxAfterRebate + netCgTax + surcharge;
-    return roundToTenSec516(beforeCess + Math.round(beforeCess * 0.04));
+    return beforeCess + beforeCess * 0.04;
   }
 
-  const oldRegimeBaselineTaxInr = calcOldTaxWithOptionalDeductions(0);
+  function calcOldTaxRounded(optDed: number): number {
+    const unrounded = calcOldTaxWithOptionalDeductions(optDed);
+    return roundToTenSec516(Math.round(unrounded));
+  }
+
+  const oldRegimeBaselineTaxInr = calcOldTaxRounded(0);
 
   if (totalGrossNormal === 0) {
     return {
@@ -97,7 +102,7 @@ export function findOldRegimeBreakeven(
     };
   }
 
-  const minPossibleOldTax = calcOldTaxWithOptionalDeductions(maxOptionalBase);
+  const minPossibleOldTax = calcOldTaxRounded(maxOptionalBase);
   if (minPossibleOldTax > newRegimeTaxInr) {
     return {
       newRegimeTaxInr,
@@ -108,7 +113,8 @@ export function findOldRegimeBreakeven(
     };
   }
 
-  // Binary search smallest integer deduction in [0, maxOptionalBase] where oldTax <= newRegimeTaxInr
+  // Binary search smallest integer deduction where unrounded Old Regime tax <= New Regime tax
+  // (avoids Sec 516 ₹10 rounding skewing break-even downward by ~₹22).
   let low = 0;
   let high = maxOptionalBase;
   while (low < high) {
@@ -125,7 +131,7 @@ export function findOldRegimeBreakeven(
     oldRegimeBaselineTaxInr,
     requiredOldDeductionsInr: low,
     alwaysNewWins: false,
-    note: `Client needs at least ₹${low.toLocaleString("en-IN")} in HRA + Old Regime deductions (80C, 80D, NPS, 24(b), etc.) for Old Regime to beat New Regime.`,
+    note: `You need at least ₹${low.toLocaleString("en-IN")} in HRA + Old Regime deductions (80C, 80D, NPS, 24(b), etc.) for Old Regime to beat New Regime.`,
   };
 }
 

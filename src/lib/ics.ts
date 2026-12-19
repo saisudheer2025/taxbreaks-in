@@ -55,6 +55,16 @@ export function generateIcsCalendar(
       `DTEND;VALUE=DATE:${end}`,
       `SUMMARY:${escapeIcsText(item.title)}`,
       `DESCRIPTION:${escapeIcsText(item.description)}`,
+      "BEGIN:VALARM",
+      "TRIGGER:-P14D",
+      "ACTION:DISPLAY",
+      `DESCRIPTION:Upcoming in 14 days: ${escapeIcsText(item.title)}`,
+      "END:VALARM",
+      "BEGIN:VALARM",
+      "TRIGGER:-P3D",
+      "ACTION:DISPLAY",
+      `DESCRIPTION:Due in 3 days: ${escapeIcsText(item.title)}`,
+      "END:VALARM",
       "END:VEVENT"
     );
   }
