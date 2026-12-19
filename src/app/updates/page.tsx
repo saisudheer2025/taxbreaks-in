@@ -3,15 +3,16 @@ import { AlertTriangle, CheckCircle2, ExternalLink, RefreshCw } from "lucide-rea
 import { getLiveAutomationState, loadAllBreaks } from "@/lib/content";
 import { formatIndiaDate } from "@/lib/format";
 import { UpdatesExplorerClient } from "@/components/UpdatesExplorerClient";
+import { buildPageMetadata } from "@/lib/metadata";
 
 export const revalidate = 900;
 
-export const metadata = {
+export const metadata = buildPageMetadata({
   title: "Official CBDT Circulars, Notifications & Statutory Updates",
   description:
-    "Real-time statutory feed synchronized from Government of India sources (CBDT, PIB, RBI, e-Gazette) with PDF extraction and internet clash detection.",
-  alternates: { canonical: "/updates" },
-};
+    "Monitored statutory notices from Government of India sources (CBDT, PIB, RBI, e-Gazette) mapped to potentially impacted FY 2026–27 tax rules.",
+  path: "/updates",
+});
 
 export default async function UpdatesPage() {
   const liveState = await getLiveAutomationState();

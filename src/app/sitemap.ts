@@ -12,9 +12,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = getSiteUrl();
   const breaks = loadAllBreaks();
 
+  const latestModifiedIso = breaks
+    .map((b) => b.last_verified)
+    .filter((d): d is string => Boolean(d && /^\d{4}-\d{2}-\d{2}/.test(d)))
+    .sort()
+    .pop();
+  const defaultLastModified = latestModifiedIso
+    ? new Date(latestModifiedIso)
+    : new Date("2026-12-17T00:00:00Z");
+
   const staticRoutes = [
     "",
     "/compare",
+    "/directory",
     "/tools",
     "/tools/advance-tax",
     "/tools/capital-loss",
@@ -34,44 +44,46 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/all",
     "/how-we-list",
     "/sources",
+    "/privacy",
+    "/disclaimer",
   ].map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(),
+    lastModified: defaultLastModified,
     changeFrequency: "weekly" as const,
     priority: route === "" ? 1 : 0.8,
   }));
 
   const entityRoutes = getAllEntityEntries(breaks).map((e) => ({
     url: `${baseUrl}/entities/${e.slug}`,
-    lastModified: new Date(),
+    lastModified: defaultLastModified,
     changeFrequency: "weekly" as const,
     priority: 0.75,
   }));
 
   const topicRoutes = getAllTopicEntries(breaks).map((t) => ({
     url: `${baseUrl}/topics/${t.slug}`,
-    lastModified: new Date(),
+    lastModified: defaultLastModified,
     changeFrequency: "weekly" as const,
     priority: 0.75,
   }));
 
   const personaRoutes = getAllPersonaEntries(breaks).map((p) => ({
     url: `${baseUrl}/for/${p.slug}`,
-    lastModified: new Date(),
+    lastModified: defaultLastModified,
     changeFrequency: "weekly" as const,
     priority: 0.75,
   }));
 
   const deadlineRoutes = DEADLINE_DEFINITIONS.map((d) => ({
     url: `${baseUrl}/deadlines/${d.slug}`,
-    lastModified: new Date(),
+    lastModified: defaultLastModified,
     changeFrequency: "weekly" as const,
     priority: 0.75,
   }));
 
   const breakRoutes = breaks.map((b) => ({
     url: `${baseUrl}/breaks/${b.slug}`,
-    lastModified: new Date(),
+    lastModified: b.last_verified ? new Date(b.last_verified) : defaultLastModified,
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));

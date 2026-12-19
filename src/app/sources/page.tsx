@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { ExternalLink } from "lucide-react";
+import { buildPageMetadata } from "@/lib/metadata";
 
-export const metadata = {
+export const metadata = buildPageMetadata({
   title: "Sources, Scope & Plain-English Tax Glossary",
   description:
     "Primary Government of India sources, entity scope, regime label definitions, and plain-English Indian tax glossary for Tax Year 2026–27.",
-  alternates: { canonical: "/sources" },
-};
+  path: "/sources",
+});
 
 const OFFICIAL_SOURCES = [
   {

@@ -12,15 +12,16 @@ import { formatIndiaDate } from "@/lib/format";
 import { isReminderEmailConfigured } from "@/lib/env-status";
 import { getSiteUrl, getTodayIstIso } from "@/lib/site-url";
 import { ReminderSignupForm } from "@/components/ReminderSignupForm";
+import { buildPageMetadata } from "@/lib/metadata";
 
 export const revalidate = 900;
 
-export const metadata = {
+export const metadata = buildPageMetadata({
   title: "India Tax Calendar (FY 2026–27)",
   description:
-    "Chronological advance tax, investment cutoff, and ITR filing dates for Indian Tax Year 2026–27 with live subscribable .ics calendar.",
-  alternates: { canonical: "/calendar" },
-};
+    "Chronological advance tax, investment cutoff, and ITR filing dates for Indian Tax Year 2026–27 with subscribable .ics calendar and 14-day/3-day reminders.",
+  path: "/calendar",
+});
 
 export default async function CalendarPage() {
   const liveState = await getLiveAutomationState();

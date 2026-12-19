@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ShieldCheck } from "lucide-react";
 import { loadAllBreaks, loadCapGroups } from "@/lib/content";
+import { buildPageMetadata } from "@/lib/metadata";
 import {
   DirectoryExplorer,
   type DirectoryBreakSummary,
@@ -9,12 +10,12 @@ import {
 
 export const revalidate = 900;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "All 412 Indian Tax Savers Directory (FY 2026–27)",
   description:
     "Search and filter all 412 Indian income tax deductions, exemptions, and special rates mapped across Income-tax Act 2025 & 1961.",
-  alternates: { canonical: "/directory" },
-};
+  path: "/directory",
+});
 
 export default function DirectoryPage() {
   const breaks = loadAllBreaks();
