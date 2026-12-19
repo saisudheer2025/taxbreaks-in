@@ -7,7 +7,6 @@ import {
   CalendarClock,
   Laptop,
   Lock,
-  ShieldCheck,
   TrendingUp,
 } from "lucide-react";
 import {
@@ -116,11 +115,6 @@ export default async function HomePage() {
           </p>
 
           <div className="flex flex-wrap items-center gap-3 text-xs text-slate-600">
-            <span className="inline-flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-emerald-600" />
-              <span>Synced daily with CBDT</span>
-            </span>
-            <span className="text-slate-300">•</span>
             <span className="inline-flex items-center gap-1.5">
               <Lock className="w-4 h-4 text-emerald-600" />
               <span>100% private on your phone</span>

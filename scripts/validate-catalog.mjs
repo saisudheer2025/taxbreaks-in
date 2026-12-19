@@ -10,6 +10,18 @@ const warnings = [];
 const slugs = new Set();
 const titles = new Map();
 
+const STOP_WORDS = new Set([
+  "of", "an", "a", "the", "for", "and", "or", "in", "on", "to", "by", "from", "with", "under", "into", "at", "as",
+]);
+
+function significantWords(text) {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .split(" ")
+    .filter((w) => w.length >= 2 && !STOP_WORDS.has(w));
+}
+
 for (const b of breaks) {
   if (!b.slug || slugs.has(b.slug)) {
     errors.push(`Duplicate or missing slug: ${b.slug}`);
@@ -23,6 +35,18 @@ for (const b of breaks) {
     warnings.push(`Duplicate title: "${b.title}" (${titles.get(normTitle)} & ${b.slug})`);
   } else {
     titles.set(normTitle, b.slug);
+  }
+
+  // Catch crossed slug/title pairs (e.g. armed-forces slug vs khadi title)
+  if (b.slug && normTitle) {
+    const slugWords = significantWords(b.slug);
+    const titleWords = new Set(significantWords(normTitle));
+    const overlap = slugWords.filter((w) => titleWords.has(w));
+    if (slugWords.length >= 2 && overlap.length === 0) {
+      warnings.push(
+        `Possible slug/title mismatch: slug="${b.slug}" vs title="${b.title}"`
+      );
+    }
   }
 
   if (!b.summary || b.summary.trim().length < 10) {

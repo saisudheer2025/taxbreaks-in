@@ -67,8 +67,8 @@ export function ReminderSignupForm({
           </p>
         </div>
         <a
-          href="/tax-calendar-2026-27.ics"
-          download="tax-calendar-2026-27.ics"
+          href="/calendar.ics"
+          download="taxbreaks-calendar.ics"
           className="inline-flex items-center justify-center gap-2 px-4 py-2 text-xs sm:text-sm font-medium rounded-md bg-[#1c1917] text-white hover:bg-[#332e2a] shrink-0 whitespace-nowrap"
         >
           <CalendarPlus className="w-4 h-4" />

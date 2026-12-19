@@ -6,6 +6,11 @@ export interface DeadlineExtensionProposal {
   matchedPhrase: string;
 }
 
+export interface UnparsedExtensionAlert {
+  targetHint: string;
+  matchedPhrase: string;
+}
+
 const MONTHS: Record<string, string> = {
   january: "01",
   jan: "01",
@@ -118,6 +123,42 @@ export function detectDeadlineExtension(
 
   return {
     detectedDateIso,
+    targetHint,
+    matchedPhrase: title.slice(0, 140),
+  };
+}
+
+/**
+ * Flags official notices that announce a filing/audit deadline extension
+ * even when the new cutoff date only appears inside a linked PDF that failed
+ * to download (e.g., CBDT Circular No. 7/2026 behind HTTP 403).
+ */
+export function detectUnparsedDeadlineExtension(
+  title: string,
+  summary = ""
+): UnparsedExtensionAlert | null {
+  const combined = `${title} ${summary}`.trim();
+  if (!EXTENSION_TRIGGER_RE.test(combined) || !DEADLINE_SUBJECT_RE.test(combined)) {
+    return null;
+  }
+  if (parseIndianDateFromText(combined)) {
+    return null;
+  }
+
+  let targetHint = "Statutory filing / compliance deadline";
+  if (/\baudit|3cd|10b|10bb|10da\b/i.test(combined)) {
+    targetHint = "Tax Audit / Audit Report deadline";
+  } else if (/\badvance\s+tax\b/i.test(combined)) {
+    targetHint = "Advance Tax instalment";
+  } else if (/\bbelated|revised\b/i.test(combined)) {
+    targetHint = "Belated / Revised ITR deadline";
+  } else if (/\bitr|return\b/i.test(combined)) {
+    targetHint = "ITR filing deadline";
+  } else if (/\btds|tcs\b/i.test(combined)) {
+    targetHint = "TDS / TCS compliance deadline";
+  }
+
+  return {
     targetHint,
     matchedPhrase: title.slice(0, 140),
   };

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { loadCalendarDeadlines } from "./content";
 import {
   detectDeadlineExtension,
+  detectUnparsedDeadlineExtension,
   ensureNextFyCalendarDeadlines,
 } from "./calendar-sync";
 
@@ -44,5 +45,20 @@ describe("Calendar Rollover & Deadline Extension Detector", () => {
       "Corrigendum to Notification bearing G.S.R. 1011(E) dated 27.11.2026"
     );
     expect(unrelated).toBeNull();
+  });
+
+  it("flags extension notices whose new dates are hidden inside an unreadable PDF", () => {
+    const circ7 = detectUnparsedDeadlineExtension(
+      "Circular No. 7/2026 : Extension of timelines for filing of various reports of audit and Income Tax Returns (ITRs) for the Assessment Year 2026-27",
+      "Official circular published on primary Government of India source."
+    );
+    expect(circ7).not.toBeNull();
+    expect(circ7?.targetHint).toBe("Tax Audit / Audit Report deadline");
+
+    // Notices that already contain an explicit date are handled by detectDeadlineExtension
+    const withDate = detectUnparsedDeadlineExtension(
+      "CBDT extends due date for ITR filing to 15 September 2027"
+    );
+    expect(withDate).toBeNull();
   });
 });
