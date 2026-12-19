@@ -10,7 +10,7 @@ export function SiteFooter() {
               TaxBreaks<span className="text-emerald-600">.in</span>
             </p>
             <p className="text-slate-500 mt-2 leading-relaxed max-w-xs">
-              Plain-English Indian tax calculators and official government-synced tax savers for FY 2026–27. 100% private in your browser.
+              Plain-English Indian tax calculators and source-linked tax savers for FY 2026–27. Your calculator inputs stay inside your browser.
             </p>
           </div>
 
@@ -64,7 +64,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link href="/updates" className="hover:text-emerald-600">
-                  Live CBDT Official Updates
+                  Official Tax Updates
                 </Link>
               </li>
               <li>
@@ -75,6 +75,19 @@ export function SiteFooter() {
               <li>
                 <Link href="/sources" className="hover:text-emerald-600">
                   Official GoI Sources &amp; Open Data
+                </Link>
+              </li>
+              <li className="pt-1 flex flex-wrap gap-x-2 gap-y-1 text-[11px] text-slate-500">
+                <Link href="/how-we-list" className="hover:text-emerald-600 underline underline-offset-2">
+                  About &amp; Methodology
+                </Link>
+                <span>·</span>
+                <Link href="/privacy" className="hover:text-emerald-600 underline underline-offset-2">
+                  Privacy
+                </Link>
+                <span>·</span>
+                <Link href="/disclaimer" className="hover:text-emerald-600 underline underline-offset-2">
+                  Disclaimer
                 </Link>
               </li>
             </ul>

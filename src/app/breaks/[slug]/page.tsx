@@ -265,8 +265,11 @@ export default async function BreakDetailPage({
                 <p className="text-sm font-bold text-slate-900 mt-1">
                   {formatDeadlineSummary(item.deadline_code)}
                 </p>
-                <p className="text-[11px] text-slate-500 mt-0.5 capitalize">
-                  Handled by: {item.done_by.replace(/_/g, " ")}
+                <p className="text-[11px] text-slate-500 mt-0.5">
+                  Claimed by:{" "}
+                  {item.done_by === "you"
+                    ? "Taxpayer in ITR"
+                    : item.done_by.replace(/_/g, " ")}
                 </p>
               </div>
             </div>

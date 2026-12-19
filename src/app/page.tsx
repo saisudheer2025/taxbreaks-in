@@ -38,10 +38,25 @@ export default async function HomePage() {
   const nextDeadline =
     deadlines.find((d) => d.date >= todayIso) ?? deadlines[deadlines.length - 1];
 
-  const topSixBreaks = [...breaks]
-    .filter((b) => b.featured_rank !== undefined)
-    .sort((a, b) => (a.featured_rank ?? 9999) - (b.featured_rank ?? 9999))
-    .slice(0, 6);
+  const EVERYDAY_TOP_SLUGS = [
+    "standard-deduction-salaried",
+    "ppf-public-provident-fund",
+    "health-insurance-self-80d",
+    "house-rent-allowance-hra",
+    "employer-nps-80ccd2",
+    "home-loan-interest-24b",
+  ];
+  const bySlug = new Map(breaks.map((b) => [b.slug, b]));
+  const pickedEveryday = EVERYDAY_TOP_SLUGS.map((s) => bySlug.get(s)).filter(
+    (b): b is NonNullable<typeof b> => Boolean(b)
+  );
+  const topSixBreaks =
+    pickedEveryday.length >= 6
+      ? pickedEveryday.slice(0, 6)
+      : [...breaks]
+          .filter((b) => b.featured_rank !== undefined)
+          .sort((a, b) => (a.featured_rank ?? 9999) - (b.featured_rank ?? 9999))
+          .slice(0, 6);
 
   const homeJsonLd = {
     "@context": "https://schema.org",
