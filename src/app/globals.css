@@ -75,7 +75,7 @@ input[type="range"].fintech-slider::-moz-range-thumb {
 
 @page {
   size: A4 portrait;
-  margin: 14mm 12mm;
+  margin: 8mm 10mm;
 }
 
 @media print {
@@ -83,8 +83,8 @@ input[type="range"].fintech-slider::-moz-range-thumb {
   body {
     background: #ffffff !important;
     color: #000000 !important;
-    font-size: 10pt !important;
-    line-height: 1.45 !important;
+    font-size: 8.5pt !important;
+    line-height: 1.28 !important;
   }
 
   .no-print,
@@ -96,6 +96,42 @@ input[type="range"].fintech-slider::-moz-range-thumb {
 
   .print-only {
     display: block !important;
+    margin-bottom: 6px !important;
+    padding-bottom: 6px !important;
+  }
+
+  main > div {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  .space-y-8 > :not(:first-child),
+  .space-y-6 > :not(:first-child),
+  .space-y-5 > :not(:first-child),
+  .space-y-4 > :not(:first-child) {
+    margin-top: 6px !important;
+  }
+
+  .rounded-2xl,
+  .rounded-xl {
+    padding: 8px 10px !important;
+  }
+
+  th,
+  td {
+    padding: 3px 8px !important;
+    font-size: 8pt !important;
+    line-height: 1.25 !important;
+  }
+
+  h1 {
+    font-size: 14pt !important;
+    line-height: 1.15 !important;
+  }
+
+  h2 {
+    font-size: 11pt !important;
+    line-height: 1.2 !important;
   }
 
   .print-scroll-reset {
