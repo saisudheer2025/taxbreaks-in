@@ -87,7 +87,9 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     key.includes("voluntary-retirement") ||
     key.includes("gratuity") ||
     key.includes("leave-encashment") ||
-    key.includes("provident-fund") ||
+    (key.includes("provident-fund") &&
+      !key.includes("ppf") &&
+      !key.includes("public-provident-fund")) ||
     key.includes("severance") ||
     hasExactSection(key, "18") ||
     key.includes("section 19(1), table")

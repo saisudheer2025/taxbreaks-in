@@ -35,4 +35,12 @@ describe("resolveLegalDossierContext", () => {
     const auditCtx = resolveLegalDossierContext(audit!);
     expect(auditCtx.recommendedSkillSlug).not.toBe("taxcode-nri-rnor-dtaa");
   });
+
+  it("never maps PPF (Public Provident Fund) to Layoff/EPF severance tool or skill", () => {
+    const ppf = getBreakBySlug("ppf-public-provident-fund");
+    expect(ppf).toBeDefined();
+    const ctx = resolveLegalDossierContext(ppf!);
+    expect(ctx.recommendedSkillSlug).not.toBe("taxcode-layoff-severance");
+    expect(ctx.tools.some((t) => t.href === "/tools/layoff-gratuity")).toBe(false);
+  });
 });

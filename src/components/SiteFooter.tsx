@@ -45,7 +45,7 @@ export function SiteFooter() {
               AI Safety
             </Link>
             <Link href="/updates" className="hover:text-slate-900">
-              System Health
+              Official Updates
             </Link>
             <Link href="/disclaimer" className="hover:text-slate-900">
               Disclaimer
