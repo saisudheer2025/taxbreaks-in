@@ -133,13 +133,73 @@ export default async function HomePage() {
               href="/tools"
               className="text-sm font-semibold text-emerald-700 hover:underline underline-offset-4"
             >
-              All 8 calculators →
+              All 10 calculators →
             </Link>
           </div>
         </div>
 
         <div className="lg:col-span-7">
           <HomeQuickStartStrip />
+        </div>
+      </section>
+
+      {/* StanfordTax-inspired 4-item trust & KPI bento strip */}
+      <section
+        aria-label="Platform highlights"
+        className="no-print grid grid-cols-2 lg:grid-cols-4 gap-3 rounded-2xl border border-emerald-200/70 bg-emerald-50/50 p-4 sm:p-5"
+      >
+        {[
+          { kpi: "FY 2026–27", label: "Income-tax Act, 2025 ready" },
+          { kpi: String(breaks.length), label: "Source-linked tax savers" },
+          { kpi: "100%", label: "Browser-local privacy" },
+          { kpi: "₹0", label: "Free · No login needed" },
+        ].map((item) => (
+          <div
+            key={item.label}
+            className="rounded-xl bg-white/90 border border-slate-200/60 px-4 py-3 text-center sm:text-left"
+          >
+            <p className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900 tabular-nums">
+              {item.kpi}
+            </p>
+            <p className="text-xs text-slate-600 mt-0.5">{item.label}</p>
+          </div>
+        ))}
+      </section>
+
+      {/* Ignition-inspired horizontal 5-step process strip */}
+      <section aria-label="How it works" className="no-print space-y-3">
+        <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+          How TaxBreaks works
+        </p>
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">
+          {[
+            { step: "1", title: "Compare", desc: "Slide income & scenario" },
+            { step: "2", title: "Pick Regime", desc: "See exact Old vs New winner" },
+            { step: "3", title: "Claim Breaks", desc: "Filter eligible rules" },
+            { step: "4", title: "Save Proofs", desc: "Track cutoffs & MSME bills" },
+            { step: "5", title: "File ITR", desc: "Download clean summary" },
+          ].map((s, idx, arr) => (
+            <div
+              key={s.step}
+              className={`relative flex items-start gap-2.5 rounded-xl border border-slate-200/80 bg-white px-3.5 py-3 shadow-xs ${
+                idx === arr.length - 1 ? "col-span-2 sm:col-span-1" : ""
+              }`}
+            >
+              <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-xs font-bold text-emerald-800 tabular-nums">
+                {s.step}
+              </span>
+              <div className="min-w-0">
+                <p className="text-xs font-bold text-slate-900">{s.title}</p>
+                <p className="text-[11px] text-slate-500 leading-snug">{s.desc}</p>
+              </div>
+              {idx < arr.length - 1 && (
+                <ArrowRight
+                  aria-hidden="true"
+                  className="hidden lg:block absolute -right-3.5 top-1/2 -translate-y-1/2 z-10 w-3.5 h-3.5 text-slate-300"
+                />
+              )}
+            </div>
+          ))}
         </div>
       </section>
 

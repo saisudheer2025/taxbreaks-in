@@ -41,7 +41,7 @@ export function SiteFooter() {
               </li>
               <li>
                 <Link href="/tools" className="hover:text-emerald-600 font-medium">
-                  View all 8 tools →
+                  View all 10 tools →
                 </Link>
               </li>
             </ul>

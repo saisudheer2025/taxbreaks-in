@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { Fragment, useMemo, useState } from "react";
 import {
   AlertTriangle,
   CheckCircle2,
@@ -319,8 +319,11 @@ export function MsmeAuditorClient() {
 
       {/* Actions */}
       <div className="no-print flex flex-wrap items-center justify-between gap-3">
-        <p className="text-xs text-slate-500">
-          CSV columns: <code className="rounded bg-slate-100 px-1 py-0.5 text-[11px]">id,vendor,category,acceptance_date,written_agreement,credit_days,amount,payment_date</code>
+        <p className="text-xs text-slate-500 max-w-full">
+          CSV columns:{" "}
+          <code className="break-all rounded bg-slate-100 px-1 py-0.5 text-[11px]">
+            id,vendor,category,acceptance_date,written_agreement,credit_days,amount,payment_date
+          </code>
         </p>
         <div className="flex items-center gap-2">
           <button
@@ -361,89 +364,93 @@ export function MsmeAuditorClient() {
               {audit.items.map((item) => {
                 const isOpen = expandedId === item.input.id;
                 return (
-                  <tr
-                    key={item.input.id}
-                    className="align-top hover:bg-slate-50/70"
-                  >
-                    <td className="px-3 py-2.5">
-                      <button
-                        type="button"
-                        onClick={() => setExpandedId(isOpen ? null : item.input.id)}
-                        className="text-left"
-                      >
-                        <p className="font-semibold text-slate-900">
-                          {item.input.vendorName}
-                        </p>
-                        <p className="text-[11px] text-slate-500">
-                          {item.input.id} · Accepted {item.input.acceptanceDate}
-                        </p>
-                      </button>
-                      {isOpen && (
-                        <div className="mt-2 space-y-2 rounded-lg border border-slate-200 bg-slate-50 p-2.5 text-[11px] text-slate-700">
-                          <p>{item.note}</p>
+                  <Fragment key={item.input.id}>
+                    <tr className="align-top hover:bg-slate-50/70">
+                      <td className="px-3 py-2.5">
+                        <button
+                          type="button"
+                          onClick={() => setExpandedId(isOpen ? null : item.input.id)}
+                          className="text-left"
+                        >
+                          <p className="font-semibold text-slate-900">
+                            {item.input.vendorName}
+                          </p>
+                          <p className="text-[11px] text-slate-500">
+                            {item.input.id} · Accepted {item.input.acceptanceDate}
+                            <span className="ml-1.5 text-emerald-700 font-medium">
+                              {isOpen ? "Hide details" : "Details"}
+                            </span>
+                          </p>
+                        </button>
+                      </td>
+                      <td className="px-3 py-2.5 whitespace-nowrap text-slate-700">
+                        {CATEGORY_LABELS[item.input.category]}
+                      </td>
+                      <td className="px-3 py-2.5 whitespace-nowrap tabular-nums text-slate-700">
+                        {item.dueDate}
+                        <span className="block text-[11px] text-slate-400">
+                          {item.effectiveCreditDays}d {item.input.hasWrittenAgreement ? "agreed" : "no-agr."}
+                        </span>
+                      </td>
+                      <td className="px-3 py-2.5 text-right whitespace-nowrap font-medium tabular-nums text-slate-900">
+                        {formatInr(item.input.amountInr)}
+                      </td>
+                      <td className="px-3 py-2.5">
+                        <span
+                          className={`inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2 py-0.5 text-[11px] font-semibold ${statusBadgeClass(item.status)}`}
+                        >
+                          {item.status === "DISALLOWED" ? (
+                            <AlertTriangle className="h-3 w-3" />
+                          ) : (
+                            <CheckCircle2 className="h-3 w-3" />
+                          )}
+                          {item.statusLabel}
+                        </span>
+                      </td>
+                      <td className="px-3 py-2.5 text-right whitespace-nowrap font-semibold tabular-nums text-slate-900">
+                        {formatInr(item.section16InterestInr)}
+                      </td>
+                      <td className="no-print px-3 py-2.5 text-right">
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setRows((prev) => prev.filter((r) => r.id !== item.input.id))
+                          }
+                          aria-label={`Remove ${item.input.id}`}
+                          className="rounded p-1 text-slate-400 hover:bg-rose-50 hover:text-rose-600"
+                        >
+                          <Trash2 className="h-3.5 w-3.5" />
+                        </button>
+                      </td>
+                    </tr>
+                    {isOpen && (
+                      <tr className="bg-slate-50/90">
+                        <td colSpan={7} className="px-4 py-3 text-[11px] text-slate-700">
+                          <p className="font-medium text-slate-800">{item.note}</p>
                           {item.interestSlices.length > 0 && (
-                            <div className="space-y-1 border-t border-slate-200 pt-1.5">
+                            <div className="mt-2 space-y-1 border-t border-slate-200 pt-2">
                               <p className="font-semibold text-slate-800">
                                 Date-Split RBI Compounding Breakdown ({item.overdueDays} days):
                               </p>
                               {item.interestSlices.map((s) => (
                                 <div
                                   key={`${s.from}-${s.to}`}
-                                  className="flex flex-wrap justify-between gap-2 tabular-nums"
+                                  className="flex flex-wrap items-center justify-between gap-2 tabular-nums"
                                 >
                                   <span>
                                     {s.from} → {s.to} ({s.days}d @ {s.annualRatePct}% p.a. / RBI {s.bankRatePct}%)
                                   </span>
-                                  <span className="font-medium">
+                                  <span className="font-medium text-slate-900">
                                     Base {formatInr(s.principalBaseInr)} → {formatInr(s.interestInr)}
                                   </span>
                                 </div>
                               ))}
                             </div>
                           )}
-                        </div>
-                      )}
-                    </td>
-                    <td className="px-3 py-2.5 whitespace-nowrap text-slate-700">
-                      {CATEGORY_LABELS[item.input.category]}
-                    </td>
-                    <td className="px-3 py-2.5 whitespace-nowrap tabular-nums text-slate-700">
-                      {item.dueDate}
-                      <span className="block text-[11px] text-slate-400">
-                        {item.effectiveCreditDays}d {item.input.hasWrittenAgreement ? "agreed" : "no-agr."}
-                      </span>
-                    </td>
-                    <td className="px-3 py-2.5 text-right whitespace-nowrap font-medium tabular-nums text-slate-900">
-                      {formatInr(item.input.amountInr)}
-                    </td>
-                    <td className="px-3 py-2.5">
-                      <span
-                        className={`inline-flex items-center gap-1 whitespace-nowrap rounded-full border px-2 py-0.5 text-[11px] font-semibold ${statusBadgeClass(item.status)}`}
-                      >
-                        {item.status === "DISALLOWED" ? (
-                          <AlertTriangle className="h-3 w-3" />
-                        ) : (
-                          <CheckCircle2 className="h-3 w-3" />
-                        )}
-                        {item.statusLabel}
-                      </span>
-                    </td>
-                    <td className="px-3 py-2.5 text-right whitespace-nowrap font-semibold tabular-nums text-slate-900">
-                      {formatInr(item.section16InterestInr)}
-                    </td>
-                    <td className="no-print px-3 py-2.5 text-right">
-                      <button
-                        type="button"
-                        onClick={() =>
-                          setRows((prev) => prev.filter((r) => r.id !== item.input.id))
-                        }
-                        aria-label={`Remove ${item.input.id}`}
-                        className="rounded p-1 text-slate-400 hover:bg-rose-50 hover:text-rose-600"
-                      >
-                        <Trash2 className="h-3.5 w-3.5" />
-                      </button>
-                    </td>
-                  </tr>
+                        </td>
+                      </tr>
+                    )}
+                  </Fragment>
                 );
               })}
             </tbody>
@@ -454,7 +461,7 @@ export function MsmeAuditorClient() {
       {/* Add Invoice Form */}
       <form
         onSubmit={handleAddRow}
-        className="no-print grid grid-cols-1 gap-3 rounded-xl border border-slate-200 bg-slate-50 p-4 sm:grid-cols-2 lg:grid-cols-6"
+        className="no-print grid grid-cols-1 gap-3 rounded-xl border border-slate-200 bg-slate-50 p-4 sm:grid-cols-2 lg:grid-cols-5"
       >
         <input
           type="text"
@@ -469,10 +476,10 @@ export function MsmeAuditorClient() {
           onChange={(e) => setNewCategory(e.target.value as MsmeCategory)}
           className="rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs text-slate-900"
         >
-          <option value="micro">Micro (≤₹2.5Cr/₹10Cr)</option>
-          <option value="small">Small (≤₹25Cr/₹100Cr)</option>
-          <option value="medium">Medium (Excluded)</option>
-          <option value="trader">Trader (Excluded)</option>
+          <option value="micro">Micro (≤₹10Cr)</option>
+          <option value="small">Small (≤₹100Cr)</option>
+          <option value="medium">Medium (excl.)</option>
+          <option value="trader">Trader (excl.)</option>
           <option value="unregistered">Unregistered</option>
         </select>
         <input
@@ -491,45 +498,47 @@ export function MsmeAuditorClient() {
           placeholder="Amount (₹)"
           className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs text-slate-900"
         />
-        <button
-          type="submit"
-          className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-emerald-700 px-3 py-2 text-xs font-semibold text-white hover:bg-emerald-800"
-        >
-          <Plus className="h-3.5 w-3.5" />
-          <span>Add Bill</span>
-        </button>
-        <div className="flex flex-wrap items-center gap-4 text-xs text-slate-700 sm:col-span-2 lg:col-span-6">
-          <label className="inline-flex items-center gap-1.5">
-            <input
-              type="checkbox"
-              checked={newAgreement}
-              onChange={(e) => setNewAgreement(e.target.checked)}
-            />
-            <span>Written agreement (max 45d; otherwise 15d)</span>
-          </label>
-          {newAgreement && (
+        <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-slate-700 sm:col-span-2 lg:col-span-5">
+          <div className="flex flex-wrap items-center gap-4">
             <label className="inline-flex items-center gap-1.5">
-              <span>Agreed days:</span>
               <input
-                type="number"
-                min={1}
-                max={90}
-                step={1}
-                value={newCreditDays}
-                onChange={(e) => setNewCreditDays(Number(e.target.value))}
-                className="w-16 rounded border border-slate-300 bg-white px-2 py-1 text-xs"
+                type="checkbox"
+                checked={newAgreement}
+                onChange={(e) => setNewAgreement(e.target.checked)}
+              />
+              <span>Written agreement (max 45d; else 15d)</span>
+            </label>
+            {newAgreement && (
+              <label className="inline-flex items-center gap-1.5">
+                <span>Days:</span>
+                <input
+                  type="number"
+                  min={1}
+                  max={90}
+                  step={1}
+                  value={newCreditDays}
+                  onChange={(e) => setNewCreditDays(Number(e.target.value))}
+                  className="w-16 rounded border border-slate-300 bg-white px-2 py-1 text-xs"
+                />
+              </label>
+            )}
+            <label className="inline-flex items-center gap-1.5">
+              <span>Paid date:</span>
+              <input
+                type="date"
+                value={newPaymentDate}
+                onChange={(e) => setNewPaymentDate(e.target.value)}
+                className="rounded border border-slate-300 bg-white px-2 py-1 text-xs"
               />
             </label>
-          )}
-          <label className="inline-flex items-center gap-1.5">
-            <span>Paid date (optional):</span>
-            <input
-              type="date"
-              value={newPaymentDate}
-              onChange={(e) => setNewPaymentDate(e.target.value)}
-              className="rounded border border-slate-300 bg-white px-2 py-1 text-xs"
-            />
-          </label>
+          </div>
+          <button
+            type="submit"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 rounded-lg bg-emerald-700 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-800"
+          >
+            <Plus className="h-3.5 w-3.5" />
+            <span>Add Bill</span>
+          </button>
         </div>
       </form>
 
