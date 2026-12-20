@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { FeatureRequestForm } from "@/components/FeatureRequestForm";
 import { PrintLetterhead } from "@/components/PrintLetterhead";
 import { RegimeComparatorClient } from "@/components/RegimeComparatorClient";
@@ -40,7 +41,10 @@ export default function ComparePage() {
           Old vs. New Regime Calculator
         </h1>
         <p className="text-sm text-slate-500 mt-1">
-          3 quick steps—or drop your Form 16 PDF. 100% private on your device.
+          3 quick steps—or drop your Form 16 PDF. Zero AI, 100% private on your device.{" "}
+          <Link href="/privacy" className="font-medium text-emerald-700 hover:underline whitespace-nowrap">
+            Trust &amp; Privacy →
+          </Link>
         </p>
       </div>
 

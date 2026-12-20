@@ -1,74 +1,121 @@
 import Link from "next/link";
-import { ShieldCheck } from "lucide-react";
+import { CheckCircle2, Lock, ShieldCheck } from "lucide-react";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
-  title: "Privacy Policy (Zero Data Collection)",
+  title: "Privacy & Trust Sheet (Zero AI Training · Zero Data Collection)",
   description:
-    "Plain-English privacy policy for TaxBreaks.in: all tax calculator inputs, Form 16 imports, and saved checklists stay inside your browser.",
+    "Plain-English privacy and DPDP 2027 trust sheet for TaxBreaks.in: all tax calculators, Form 16 PDFs, and MSME CSVs stay strictly inside your browser with zero AI training.",
   path: "/privacy",
 });
+
+const TRUST_CHECKLIST = [
+  {
+    q: "Is my data used to train AI?",
+    a: "Never. All calculators use deterministic math rules in your browser — zero AI models touch your numbers or files.",
+  },
+  {
+    q: "Can anyone else see my Form 16 or Excel files?",
+    a: "No. Form 16 PDFs, CSVs, ITD JSONs, and MSME purchase registers never upload to any server or leave your phone/laptop.",
+  },
+  {
+    q: "Do you sell data or show ad trackers?",
+    a: "No. Zero ad pixels, zero third-party analytics scripts, and zero external font CDNs.",
+  },
+  {
+    q: "Do I need an account or password?",
+    a: "No. Zero logins, zero OTPs, and zero stored PAN, Aadhaar, or bank-portal passwords.",
+  },
+  {
+    q: "What browser security locks are active?",
+    a: "Self-hosted fonts plus strict Content Security Policy headers restrict calculator connections strictly to this site ('self') and block framing/embedding.",
+  },
+  {
+    q: "Where is data stored if I opt in to email reminders?",
+    a: "Only your email address (if you voluntarily subscribe on /calendar) or correction message is sent to our server. Hosting uses Vercel; optional email/storage providers are used only when configured.",
+  },
+  {
+    q: "How do I delete my saved items or email?",
+    a: "Clear calculator inputs or /saved items anytime from your browser settings. Every reminder email includes a 1-click unsubscribe link to stop and remove reminders immediately.",
+  },
+  {
+    q: "What is your breach-response commitment (DPDP / CERT-In)?",
+    a: "Calculator inputs cannot be breached from our servers because we never receive them. For optional reminder emails, incidents follow CERT-In (6-hour) and DPBI (72-hour) reporting readiness.",
+  },
+  {
+    q: "How are changes or grievances handled?",
+    a: "This page carries the latest review date whenever rules or providers change. Never enter PAN, Aadhaar, or bank numbers in any feedback or correction form.",
+  },
+];
 
 export default function PrivacyPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-10 sm:py-14 space-y-8">
-      <div className="space-y-2">
+      <div className="space-y-2.5">
         <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-700">
           <ShieldCheck className="w-4 h-4" />
-          <span>Privacy Policy</span>
+          <span>Privacy &amp; Trust Sheet</span>
         </span>
         <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
-          Your financial data never leaves your browser.
+          Your financial data never leaves your device.
         </h1>
-        <p className="text-sm text-slate-500">
-          Last reviewed: 19 Dec 2026
+        <p className="text-sm text-slate-600 leading-relaxed">
+          Built for Indian taxpayers, SMEs, and CAs ahead of India&apos;s DPDP Rules (May 13, 2027) — readable right here in 60 seconds, with no PDF download needed.
         </p>
+        <p className="text-xs text-slate-500">Last reviewed: 20 Dec 2026</p>
       </div>
 
-      <section className="bg-white border border-slate-200 rounded-2xl p-6 space-y-4 text-sm text-slate-700 leading-relaxed shadow-xs">
-        <div>
-          <h2 className="text-base font-bold text-slate-900 mb-1">
-            1. Calculators &amp; Form 16 / CSV / JSON imports
-          </h2>
-          <p>
-            Every calculation on <code>/compare</code> and <code>/tools/*</code> runs locally in JavaScript inside your browser. Uploaded Form 16 PDFs, CSVs, and ITD prefill JSON files are parsed strictly client-side (via <code>unpdf</code>) and are never uploaded to our servers or third parties.
-          </p>
-        </div>
+      {/* Quick 3-point promise */}
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+        {[
+          { label: "Zero AI Training", desc: "Pure math rules only" },
+          { label: "100% On-Device", desc: "No server file uploads" },
+          { label: "Zero Trackers", desc: "No ads, pixels, or logins" },
+        ].map((item) => (
+          <div
+            key={item.label}
+            className="rounded-xl border border-emerald-200 bg-emerald-50/70 px-4 py-3"
+          >
+            <p className="flex items-center gap-1.5 text-xs font-bold text-emerald-900">
+              <Lock className="w-3.5 h-3.5 text-emerald-700 shrink-0" />
+              <span>{item.label}</span>
+            </p>
+            <p className="mt-0.5 text-[11px] text-emerald-800">{item.desc}</p>
+          </div>
+        ))}
+      </div>
 
-        <div>
-          <h2 className="text-base font-bold text-slate-900 mb-1">
-            2. Local browser storage (`localStorage`)
-          </h2>
-          <p>
-            Your saved tax-saver checklist (<code>/saved</code>) and calculator inputs are stored solely in your device&apos;s browser <code>localStorage</code> so you can return later without creating an account. You can clear all saved items or reset the calculator at any time from those pages or via your browser&apos;s site-data settings.
-          </p>
-        </div>
-
-        <div>
-          <h2 className="text-base font-bold text-slate-900 mb-1">
-            3. Analytics, trackers &amp; fonts
-          </h2>
-          <p>
-            TaxBreaks.in uses <strong>zero</strong> third-party analytics scripts, advertising pixels, or external font CDNs. Fonts are self-hosted, and strict Content Security Policy headers restrict browser connections to <code>&apos;self&apos;</code>.
-          </p>
-        </div>
-
-        <div>
-          <h2 className="text-base font-bold text-slate-900 mb-1">
-            4. Optional email reminders &amp; reports
-          </h2>
-          <p>
-            Only if you explicitly opt in to deadline reminders on <code>/calendar</code> or submit a correction report is that specific email/message sent to our API route. Never enter PAN, Aadhaar, or bank account numbers in public feedback or report forms.
-          </p>
-        </div>
+      {/* 9-Item Plain-English Trust Checklist */}
+      <section
+        aria-label="9-item privacy and security checklist"
+        className="bg-white border border-slate-200 rounded-2xl divide-y divide-slate-100 shadow-xs overflow-hidden"
+      >
+        {TRUST_CHECKLIST.map((row) => (
+          <div key={row.q} className="flex items-start gap-3 p-4 sm:p-5">
+            <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+            <div className="space-y-1">
+              <h2 className="text-sm font-bold text-slate-900">{row.q}</h2>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                {row.a}
+              </p>
+            </div>
+          </div>
+        ))}
       </section>
 
-      <div className="flex flex-wrap gap-3 text-xs font-semibold">
+      <div className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-xs text-slate-600 leading-relaxed">
+        <strong>For CA / CMA firms reviewing vendor terms:</strong> This 9-point sheet covers zero training, use limits, viewer location, infrastructure providers, security controls, deletion rights, breach timelines, access controls, and notice of changes. To flag an issue or request removal of an optional correction report, use the correction form on any calculator page (do not include personal ID numbers).
+      </div>
+
+      <div className="flex flex-wrap gap-4 text-xs font-semibold">
         <Link href="/disclaimer" className="text-emerald-700 hover:underline">
           Read Disclaimer →
         </Link>
         <Link href="/how-we-list" className="text-slate-600 hover:text-slate-900 underline">
           How we verify tax rules
+        </Link>
+        <Link href="/calendar" className="text-slate-600 hover:text-slate-900 underline">
+          Manage reminders
         </Link>
       </div>
     </div>

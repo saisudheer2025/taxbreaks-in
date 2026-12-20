@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { Fragment, useMemo, useState } from "react";
 import {
   AlertTriangle,
@@ -191,7 +192,10 @@ export function MsmeAuditorClient() {
         <div className="flex items-center gap-2 font-medium">
           <Lock className="h-4 w-4 shrink-0 text-emerald-700" />
           <span>
-            100% browser-local math. Zero file upload, zero storage, zero AI training.
+            100% browser-local math. Zero file upload, zero storage, zero AI training.{" "}
+            <Link href="/privacy" className="font-semibold underline hover:text-emerald-700 whitespace-nowrap">
+              Trust &amp; Privacy →
+            </Link>
           </span>
         </div>
         <span className="whitespace-nowrap rounded-full border border-emerald-300 bg-white px-2.5 py-0.5 font-semibold text-emerald-800">
