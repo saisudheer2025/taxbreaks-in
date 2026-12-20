@@ -8,7 +8,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="antialiased">
-        <Shell>{children}</Shell>
+        <Shell
+          searchPlaceholder="Search clients, tasks, deadlines…"
+          newLabel="Client"
+          newHref="/clients/new"
+        >
+          {children}
+        </Shell>
       </body>
     </html>
   );

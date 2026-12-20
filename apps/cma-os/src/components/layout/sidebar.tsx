@@ -7,6 +7,7 @@ import {
   Users,
   Calendar,
   FileText,
+  DollarSign,
 } from "lucide-react";
 import { cn } from "@/components/ui/button";
 
@@ -21,6 +22,7 @@ const NAV_ITEMS: NavItem[] = [
   { href: "/clients", label: "Clients", icon: Users },
   { href: "/calendar", label: "Statutory Calendar", icon: Calendar },
   { href: "/tasks", label: "Tasks", icon: FileText },
+  { href: "/pricing", label: "Pricing Calculator", icon: DollarSign },
 ];
 
 export function Sidebar() {
@@ -69,9 +71,18 @@ export function Sidebar() {
 interface TopbarProps {
   title: string;
   description?: string;
+  searchPlaceholder?: string;
+  newLabel?: string;
+  newHref?: string;
 }
 
-export function Topbar({ title, description }: TopbarProps) {
+export function Topbar({
+  title,
+  description,
+  searchPlaceholder,
+  newLabel,
+  newHref,
+}: TopbarProps) {
   return (
     <header className="sticky top-0 z-40 flex h-16 items-center gap-4 border-b border-cma-border bg-cma-surface/80 backdrop-blur px-6 shadow-sm">
       <div className="flex items-center gap-2">
@@ -83,6 +94,22 @@ export function Topbar({ title, description }: TopbarProps) {
       {description && (
         <span className="flex-1 text-xs text-cma-muted">{description}</span>
       )}
+      <div className="flex items-center gap-3">
+        {searchPlaceholder && (
+          <div className="relative w-48 md:w-64">
+            <input
+              type="text"
+              placeholder={searchPlaceholder}
+              className="h-9 w-full rounded-lg border border-cma-border bg-cma-surface px-3 py-2 text-sm focus:outline-none focus:ring-1 focus:ring-cma-primary"
+            />
+          </div>
+        )}
+        {newLabel && newHref && (
+          <a href={newHref} className="px-4 py-2 rounded-lg bg-cma-ink text-cma-surface text-xs font-medium hover:bg-cma-ink-soft shadow-sm">
+            + {newLabel}
+          </a>
+        )}
+      </div>
     </header>
   );
 }
