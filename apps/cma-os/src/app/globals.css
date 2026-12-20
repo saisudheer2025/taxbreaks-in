@@ -1,12 +1,44 @@
 @import "tailwindcss";
 
 @theme {
-  --color-emerald-600: #059669;
-  --color-slate-900: #0f172a;
-  --color-slate-500: #64748b;
-  --color-amber-700: #a16207;
+  /* Color palette — CMA-OS */
+  --color-cma-ink: #0f172a;
+  --color-cma-ink-soft: #334155;
+  --color-cma-muted: #64748b;
+  --color-cma-surface: #ffffff;
+  --color-cma-surface-soft: #f8fafc;
+  --color-cma-bg: #faf7f2;
+  --color-cma-border: #e2e8f0;
+  --color-cma-border-soft: #f1f5f9;
+
+  --color-cma-primary: #059669;
+  --color-cma-primary-hover: #047857;
+  --color-cma-primary-light: #ecfdf5;
+
+  --color-cma-accent: #0ea5e9;
+  --color-cma-accent-light: #eff6ff;
+
+  --color-cma-warn: #d97706;
+  --color-cma-warn-light: #fffbeb;
+
+  --color-cma-danger: #dc2626;
+  --color-cma-danger-light: #fef2f2;
+
+  --color-cma-success: #15803d;
+  --color-cma-success-light: #f0fdf4;
+
+  /* Radius */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.06), 0 2px 4px -2px rgb(0 0 0 / 0.03);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.07), 0 4px 6px -4px rgb(0 0 0 / 0.04);
 }
 
 body {
-  @apply bg-[#faf7f2] text-[#1c1917] antialiased;
+  @apply bg-cma-bg text-cma-ink antialiased;
 }
