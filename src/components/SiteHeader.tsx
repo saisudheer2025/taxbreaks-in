@@ -31,6 +31,11 @@ const MORE_NAV = [
     note: "Old 80C / 87A section numbers decoded",
   },
   {
+    href: "/ai-safety",
+    label: "AI Safety & DPDP 2027",
+    note: "Claude, ChatGPT & vendor checklist",
+  },
+  {
     href: "/skills",
     label: "AI Skills & Prompt Packs",
     note: "Claude, ChatGPT & Gemini bundles",

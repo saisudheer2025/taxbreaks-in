@@ -108,7 +108,10 @@ export default function PrivacyPage() {
       </div>
 
       <div className="flex flex-wrap gap-4 text-xs font-semibold">
-        <Link href="/disclaimer" className="text-emerald-700 hover:underline">
+        <Link href="/ai-safety" className="text-emerald-700 hover:underline">
+          AI Safety &amp; DPDP 2027 Checklist →
+        </Link>
+        <Link href="/disclaimer" className="text-slate-600 hover:text-slate-900 underline">
           Read Disclaimer →
         </Link>
         <Link href="/how-we-list" className="text-slate-600 hover:text-slate-900 underline">
