@@ -70,3 +70,24 @@ export function formatIndiaDate(isoDate: string): string {
   if (!monthName || day < 1 || day > 31) return isoDate;
   return `${day} ${monthName} ${year}`;
 }
+
+/**
+ * Returns the statutory filing deadline summary for a break's deadline_code.
+ * Used on break detail pages to tell taxpayers when to claim.
+ */
+export function formatDeadlineSummary(code: string): string {
+  switch (code) {
+    case "mar_31":
+      return "Act before 31 Mar (End of Tax Year)";
+    case "jun_15":
+      return "From 15 Jun (Quarterly Advance Tax)";
+    case "jul_31":
+      return "Claim in ITR by 31 Jul";
+    case "aug_31":
+      return "Claim in ITR by 31 Aug (non-audit business)";
+    case "oct_31":
+      return "Claim by 31 Oct (Audit cases)";
+    default:
+      return "Available year-round / at filing";
+  }
+}

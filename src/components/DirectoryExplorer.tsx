@@ -501,8 +501,8 @@ export function DirectoryExplorer({
     () => window.location.origin,
     () => "https://taxbreaks.in"
   );
-  const dynamicPrompt = `Audit my Indian FY 2026–27 tax profile against these ${filtered.length} matching tax breaks (references below). Check Old vs. New Regime and shared caps like Section 123 / 80C (₹1,50,000). Note: I have redacted PAN, Aadhaar, and bank account numbers.\n\n${filtered
-    .slice(0, 15)
+  const promptBreaks = filtered.slice(0, 15);
+  const dynamicPrompt = `Audit my Indian FY 2026–27 tax profile against the top ${promptBreaks.length} of ${filtered.length} matching tax breaks (references below). Check Old vs. New Regime and shared caps like Section 123 / 80C (₹1,50,000). Note: I have redacted PAN, Aadhaar, and bank account numbers.\n\n${promptBreaks
     .map((b) => `- ${origin}/breaks/${b.slug}.md (${b.title})`)
     .join("\n")}`;
 

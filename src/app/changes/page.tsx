@@ -3,15 +3,16 @@ import { ExternalLink, RefreshCw } from "lucide-react";
 import { getLiveAutomationState } from "@/lib/content";
 import { formatIndiaDate } from "@/lib/format";
 import { PrintLetterhead } from "@/components/PrintLetterhead";
+import { buildPageMetadata } from "@/lib/metadata";
 
 export const revalidate = 900;
 
-export const metadata = {
+export const metadata = buildPageMetadata({
   title: "What Changed in FY 2026–27 (Income-tax Act, 2025, Finance Act & Rules 2026)",
   description:
     "Side-by-side comparison of major statutory tax changes taking effect in Indian Tax Year 2026–27 across individuals, MSMEs, LLPs, and companies—with primary Gazette & Rules links.",
-  alternates: { canonical: "/changes" },
-};
+  path: "/changes",
+});
 
 const EGAZETTE_2025 = "https://egazette.gov.in/WriteReadData/2025/265620.pdf";
 const EGAZETTE_FA26 = "https://egazette.gov.in/WriteReadData/2026/271439.pdf";

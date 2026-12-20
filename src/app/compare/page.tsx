@@ -2,14 +2,15 @@ import { FeatureRequestForm } from "@/components/FeatureRequestForm";
 import { PrintLetterhead } from "@/components/PrintLetterhead";
 import { RegimeComparatorClient } from "@/components/RegimeComparatorClient";
 import { getPublicGitHubRepo, isGitHubTriageConfigured } from "@/lib/env-status";
+import { buildPageMetadata } from "@/lib/metadata";
 import { getSiteUrl } from "@/lib/site-url";
 
-export const metadata = {
+export const metadata = buildPageMetadata({
   title: "Compare Old vs. New Tax Regime (FY 2026–27)",
   description:
     "Private Old vs. New Tax Regime calculator for FY 2026–27 covering salary, HRA, 44AD/44ADA presumptive income, equity capital gains, and Section 156 (87A) rebate.",
-  alternates: { canonical: "/compare" },
-};
+  path: "/compare",
+});
 
 export default function ComparePage() {
   const siteUrl = getSiteUrl();

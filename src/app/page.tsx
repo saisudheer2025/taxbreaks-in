@@ -7,7 +7,6 @@ import {
   CalendarClock,
   Laptop,
   Lock,
-  ShieldCheck,
   TrendingUp,
 } from "lucide-react";
 import {
@@ -38,10 +37,25 @@ export default async function HomePage() {
   const nextDeadline =
     deadlines.find((d) => d.date >= todayIso) ?? deadlines[deadlines.length - 1];
 
-  const topSixBreaks = [...breaks]
-    .filter((b) => b.featured_rank !== undefined)
-    .sort((a, b) => (a.featured_rank ?? 9999) - (b.featured_rank ?? 9999))
-    .slice(0, 6);
+  const EVERYDAY_TOP_SLUGS = [
+    "standard-deduction-salaried",
+    "ppf-public-provident-fund",
+    "health-insurance-self-80d",
+    "house-rent-allowance-hra",
+    "employer-nps-80ccd2",
+    "home-loan-interest-24b",
+  ];
+  const bySlug = new Map(breaks.map((b) => [b.slug, b]));
+  const pickedEveryday = EVERYDAY_TOP_SLUGS.map((s) => bySlug.get(s)).filter(
+    (b): b is NonNullable<typeof b> => Boolean(b)
+  );
+  const topSixBreaks =
+    pickedEveryday.length >= 6
+      ? pickedEveryday.slice(0, 6)
+      : [...breaks]
+          .filter((b) => b.featured_rank !== undefined)
+          .sort((a, b) => (a.featured_rank ?? 9999) - (b.featured_rank ?? 9999))
+          .slice(0, 6);
 
   const homeJsonLd = {
     "@context": "https://schema.org",
@@ -101,11 +115,6 @@ export default async function HomePage() {
           </p>
 
           <div className="flex flex-wrap items-center gap-3 text-xs text-slate-600">
-            <span className="inline-flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-emerald-600" />
-              <span>Synced daily with CBDT</span>
-            </span>
-            <span className="text-slate-300">•</span>
             <span className="inline-flex items-center gap-1.5">
               <Lock className="w-4 h-4 text-emerald-600" />
               <span>100% private on your phone</span>

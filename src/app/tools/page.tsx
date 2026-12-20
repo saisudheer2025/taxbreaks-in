@@ -13,12 +13,14 @@ import {
   TrendingDown,
 } from "lucide-react";
 
-export const metadata: Metadata = {
+import { buildPageMetadata } from "@/lib/metadata";
+
+export const metadata: Metadata = buildPageMetadata({
   title: "Free Indian Income Tax Calculators & Tools (FY 2026–27)",
   description:
     "Focused standalone FY 2026–27 Indian tax calculators: Old vs. New Regime, Advance Tax & 234B/C, Capital Loss Set-Off, Section 393 TDS Rates, Layoff & Gratuity Shield, Rent 80GG/HRA, NRI Residency & Business Entities.",
-  alternates: { canonical: "/tools" },
-};
+  path: "/tools",
+});
 
 const TOOL_GROUPS = [
   {

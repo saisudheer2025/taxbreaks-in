@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { formatIndiaDate, formatIndianWords, formatInr, formatWhatsAppShareUrl } from "./format";
+import { formatDeadlineSummary, formatIndiaDate, formatIndianWords, formatInr, formatWhatsAppShareUrl } from "./format";
 import { normalizeForm16PdfText } from "./client-pdf-import";
 
 describe("formatIndianWords", () => {
@@ -36,6 +36,34 @@ describe("formatIndianWords", () => {
   it("builds valid WhatsApp share URLs", () => {
     const url = formatWhatsAppShareUrl("New Regime saves ₹31,200");
     expect(url).toBe("https://wa.me/?text=New%20Regime%20saves%20%E2%82%B931%2C200");
+  });
+});
+
+describe("formatDeadlineSummary", () => {
+  it("returns clear deadline for mar_31", () => {
+    expect(formatDeadlineSummary("mar_31")).toBe("Act before 31 Mar (End of Tax Year)");
+  });
+
+  it("returns clear deadline for jun_15", () => {
+    expect(formatDeadlineSummary("jun_15")).toBe("From 15 Jun (Quarterly Advance Tax)");
+  });
+
+  it("returns clear deadline for jul_31", () => {
+    expect(formatDeadlineSummary("jul_31")).toBe("Claim in ITR by 31 Jul");
+  });
+
+  it("returns clear non-ambiguous deadline for aug_31", () => {
+    expect(formatDeadlineSummary("aug_31")).toBe("Claim in ITR by 31 Aug (non-audit business)");
+  });
+
+  it("returns clear deadline for oct_31", () => {
+    expect(formatDeadlineSummary("oct_31")).toBe("Claim by 31 Oct (Audit cases)");
+  });
+
+  it("returns generic text for unknown deadline codes", () => {
+    expect(formatDeadlineSummary("anytime")).toBe("Available year-round / at filing");
+    expect(formatDeadlineSummary("")).toBe("Available year-round / at filing");
+    expect(formatDeadlineSummary("unknown_code")).toBe("Available year-round / at filing");
   });
 });
 

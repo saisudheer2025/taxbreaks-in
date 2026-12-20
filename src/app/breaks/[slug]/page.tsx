@@ -20,7 +20,7 @@ import {
   loadAllBreaks,
   loadCapGroups,
 } from "@/lib/content";
-import { formatIndiaDate, formatInr } from "@/lib/format";
+import { formatDeadlineSummary, formatIndiaDate, formatInr } from "@/lib/format";
 import { getPublicGitHubRepo, isGitHubTriageConfigured } from "@/lib/env-status";
 import { resolveLegalDossierContext } from "@/lib/legal-context";
 import { getSiteUrl } from "@/lib/site-url";
@@ -34,21 +34,8 @@ import { SaveBreakButton } from "@/components/SaveBreakButton";
 
 export const revalidate = 900;
 
-function formatDeadlineSummary(code: string): string {
-  switch (code) {
-    case "mar_31":
-      return "Act before 31 Mar (End of Tax Year)";
-    case "jun_15":
-      return "From 15 Jun (Quarterly Advance Tax)";
-    case "jul_31":
-      return "Claim in ITR by 31 Jul";
-    case "aug_31":
-      return "Claim in ITR by 31 Jul / 31 Aug";
-    case "oct_31":
-      return "Claim by 31 Oct (Audit cases)";
-    default:
-      return "Available year-round / at filing";
-  }
+export async function generateStaticParams() {
+  return loadAllBreaks().map((b) => ({ slug: b.slug }));
 }
 
 function formatRegimeSummary(regime: string): string {
@@ -66,10 +53,6 @@ function formatRegimeSummary(regime: string): string {
   }
 }
 
-export async function generateStaticParams() {
-  return loadAllBreaks().map((b) => ({ slug: b.slug }));
-}
-
 export async function generateMetadata({
   params,
 }: {
@@ -83,7 +66,7 @@ export async function generateMetadata({
     description: item.summary,
     alternates: { canonical: `/breaks/${item.slug}` },
     openGraph: {
-      title: `${item.title} (${item.act_2025_section})`,
+      title: item.title,
       description: item.summary,
       url: `/breaks/${item.slug}`,
       type: "article",
@@ -265,8 +248,11 @@ export default async function BreakDetailPage({
                 <p className="text-sm font-bold text-slate-900 mt-1">
                   {formatDeadlineSummary(item.deadline_code)}
                 </p>
-                <p className="text-[11px] text-slate-500 mt-0.5 capitalize">
-                  Handled by: {item.done_by.replace(/_/g, " ")}
+                <p className="text-[11px] text-slate-500 mt-0.5">
+                  Claimed by:{" "}
+                  {item.done_by === "you"
+                    ? "Taxpayer in ITR"
+                    : item.done_by.replace(/_/g, " ")}
                 </p>
               </div>
             </div>
@@ -495,10 +481,17 @@ export default async function BreakDetailPage({
                   </span>
                 </span>
                 <span className="inline-flex items-center gap-2 shrink-0">
-                  <span className="hidden sm:inline-flex items-center gap-1 text-[11px] text-[#166534] font-medium normal-case tabular-nums">
-                    <CheckCircle2 className="w-3.5 h-3.5" />
-                    Verified {formatIndiaDate(item.last_verified ?? "2026-12-12")}
-                  </span>
+                  {item.last_verified ? (
+                    <span className="hidden sm:inline-flex items-center gap-1 text-[11px] text-[#166534] font-medium normal-case tabular-nums">
+                      <CheckCircle2 className="w-3.5 h-3.5" />
+                      Verified {formatIndiaDate(item.last_verified)}
+                    </span>
+                  ) : (
+                    <span className="hidden sm:inline-flex items-center gap-1 text-[11px] text-[#166534] font-medium normal-case tabular-nums">
+                      <CheckCircle2 className="w-3.5 h-3.5" />
+                      Verified
+                    </span>
+                  )}
                   <ChevronDown className="w-4 h-4 text-[#57534e] transition-transform group-open:rotate-180" />
                 </span>
               </summary>
@@ -542,90 +535,101 @@ export default async function BreakDetailPage({
             </details>
 
             {/* Accordion 1: FY 2026-27 Changes & CBDT Circulars */}
-            <details className="bg-white border border-[#e4dccf] rounded-lg group">
-              <summary className="px-4 py-3.5 flex items-center justify-between gap-3 cursor-pointer list-none select-none hover:bg-[#faf7f2] rounded-lg">
-                <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#1c1917]">
-                  <RefreshCw className="w-3.5 h-3.5 text-[#a83226] shrink-0" />
-                  <span>
-                    What changed in FY 2026–27 &amp; CBDT Circulars
-                    {linkedUpdates.length > 0 ? ` (${linkedUpdates.length} recent)` : ""}
+            {(
+              legalContext.fy2026Changes.length > 0 ||
+              legalContext.circularGuidance.length > 0 ||
+              linkedUpdates.length > 0
+            ) && (
+              <details className="bg-white border border-[#e4dccf] rounded-lg group">
+                <summary className="px-4 py-3.5 flex items-center justify-between gap-3 cursor-pointer list-none select-none hover:bg-[#faf7f2] rounded-lg">
+                  <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#1c1917]">
+                    <RefreshCw className="w-3.5 h-3.5 text-[#a83226] shrink-0" />
+                    <span>
+                      What changed in FY 2026–27 &amp; CBDT Circulars
+                      {linkedUpdates.length > 0 ? ` (${linkedUpdates.length} recent)` : ""}
+                    </span>
                   </span>
-                </span>
-                <ChevronDown className="w-4 h-4 text-[#57534e] shrink-0 transition-transform group-open:rotate-180" />
-              </summary>
-              <div className="px-4 pb-4 pt-2 border-t border-[#f3ede2] space-y-3 text-sm text-[#1c1917]">
-                <ul className="list-disc pl-5 space-y-1.5 leading-relaxed">
-                  {legalContext.fy2026Changes.map((chg) => (
-                    <li key={chg}>{chg}</li>
-                  ))}
-                  {legalContext.circularGuidance.map((cg) => (
-                    <li key={cg}>{cg}</li>
-                  ))}
-                </ul>
-                {linkedUpdates.length > 0 && (
-                  <div className="pt-2 border-t border-[#f3ede2] divide-y divide-[#f3ede2]">
-                    {linkedUpdates.map((u) => (
-                      <div key={u.id} className="py-2 text-xs space-y-1">
-                        <div>
-                          <span className="font-semibold text-[#1c1917] tabular-nums">
-                            {formatIndiaDate(u.published_date)}
-                          </span>{" "}
-                          ·{" "}
-                          <a
-                            href={u.pdf_url || u.source_url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="font-medium text-[#a83226] hover:underline"
-                          >
-                            {u.title}
-                          </a>
-                        </div>
-                        {u.verbatim_quote && (
-                          <p className="text-[11px] text-[#57534e] italic">
-                            &ldquo;{u.verbatim_quote}&rdquo;
-                          </p>
-                        )}
-                      </div>
+                  <ChevronDown className="w-4 h-4 text-[#57534e] shrink-0 transition-transform group-open:rotate-180" />
+                </summary>
+                <div className="px-4 pb-4 pt-2 border-t border-[#f3ede2] space-y-3 text-sm text-[#1c1917]">
+                  <ul className="list-disc pl-5 space-y-1.5 leading-relaxed">
+                    {legalContext.fy2026Changes.map((chg) => (
+                      <li key={chg}>{chg}</li>
                     ))}
-                  </div>
-                )}
-              </div>
-            </details>
+                    {legalContext.circularGuidance.map((cg) => (
+                      <li key={cg}>{cg}</li>
+                    ))}
+                  </ul>
+                  {linkedUpdates.length > 0 && (
+                    <div className="pt-2 border-t border-[#f3ede2] divide-y divide-[#f3ede2]">
+                      {linkedUpdates.map((u) => (
+                        <div key={u.id} className="py-2 text-xs space-y-1">
+                          <div>
+                            <span className="font-semibold text-[#1c1917] tabular-nums">
+                              {formatIndiaDate(u.published_date)}
+                            </span>{" "}
+                            ·{" "}
+                            <a
+                              href={u.pdf_url || u.source_url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="font-medium text-[#a83226] hover:underline"
+                            >
+                              {u.title}
+                            </a>
+                          </div>
+                          {u.verbatim_quote && (
+                            <p className="text-[11px] text-[#57534e] italic">
+                              &ldquo;{u.verbatim_quote}&rdquo;
+                            </p>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </details>
+            )}
 
             {/* Accordion 2: Allied Laws & Settled Judicial Principles */}
-            <details className="bg-white border border-[#e4dccf] rounded-lg group">
-              <summary className="px-4 py-3.5 flex items-center justify-between gap-3 cursor-pointer list-none select-none hover:bg-[#faf7f2] rounded-lg">
-                <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#1c1917]">
-                  <Gavel className="w-3.5 h-3.5 text-[#a83226] shrink-0" />
-                  <span>Allied Laws, Rules &amp; Settled Judicial Principles</span>
-                </span>
-                <ChevronDown className="w-4 h-4 text-[#57534e] shrink-0 transition-transform group-open:rotate-180" />
-              </summary>
-              <div className="px-4 pb-4 pt-2 border-t border-[#f3ede2] space-y-3 text-sm text-[#1c1917]">
-                <div>
-                  <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#57534e] mb-1">
-                    <Landmark className="w-3 h-3 text-[#a83226]" />
-                    Relevant Rules &amp; Allied Statutes
-                  </p>
-                  <ul className="list-disc pl-5 space-y-1.5 leading-relaxed">
-                    {legalContext.relatedLaws.map((law) => (
-                      <li key={law}>{law}</li>
-                    ))}
-                  </ul>
+            {(
+              legalContext.relatedLaws.length > 0 ||
+              legalContext.judicialPrinciples.length > 0
+            ) && (
+              <details className="bg-white border border-[#e4dccf] rounded-lg group">
+                <summary className="px-4 py-3.5 flex items-center justify-between gap-3 cursor-pointer list-none select-none hover:bg-[#faf7f2] rounded-lg">
+                  <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#1c1917]">
+                    <Gavel className="w-3.5 h-3.5 text-[#a83226] shrink-0" />
+                    <span>Allied Laws, Rules &amp; Settled Judicial Principles</span>
+                  </span>
+                  <ChevronDown className="w-4 h-4 text-[#57534e] shrink-0 transition-transform group-open:rotate-180" />
+                </summary>
+                <div className="px-4 pb-4 pt-2 border-t border-[#f3ede2] space-y-3 text-sm text-[#1c1917]">
+                  <div>
+                    <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#57534e] mb-1">
+                      <Landmark className="w-3 h-3 text-[#a83226]" />
+                      Relevant Rules &amp; Allied Statutes
+                    </p>
+                    <ul className="list-disc pl-5 space-y-1.5 leading-relaxed">
+                      {legalContext.relatedLaws.map((law) => (
+                        <li key={law}>{law}</li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="pt-2 border-t border-[#f3ede2]">
+                    <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#57534e] mb-1">
+                      <Gavel className="w-3 h-3 text-[#a83226]" />
+                      Settled Judicial Principles
+                    </p>
+                    <ul className="list-disc pl-5 space-y-1.5 leading-relaxed">
+                      {legalContext.judicialPrinciples.map((note) => (
+                        <li key={note}>{note}</li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
-                <div className="pt-2 border-t border-[#f3ede2]">
-                  <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#57534e] mb-1">
-                    <Gavel className="w-3 h-3 text-[#a83226]" />
-                    Settled Judicial Principles
-                  </p>
-                  <ul className="list-disc pl-5 space-y-1.5 leading-relaxed">
-                    {legalContext.judicialPrinciples.map((note) => (
-                      <li key={note}>{note}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            </details>
+              </details>
+            )}
           </section>
         </article>
 

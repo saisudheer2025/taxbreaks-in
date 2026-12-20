@@ -25,6 +25,10 @@ export function CompareResultsPanel({
 }) {
   const [tableOpen, setTableOpen] = useState(false);
 
+  const shareOrigin =
+    typeof window !== "undefined"
+      ? window.location.origin
+      : "https://taxbreaks.in";
   const shareSummary = [
     "My FY 2026–27 Indian Income Tax Check (TaxBreaks.in):",
     result.recommendedRegime === "tie"
@@ -33,7 +37,7 @@ export function CompareResultsPanel({
           result.recommendedRegime === "new" ? "New Regime" : "Old Regime"
         } wins — saves ${formatInr(result.annualSavingsInr)}/year.`,
     `New Regime tax: ${formatInr(result.newRegime.totalTaxPayableInr)} | Old Regime tax: ${formatInr(result.oldRegime.totalTaxPayableInr)}`,
-    "Check yours free & privately: https://taxbreaks.in/compare",
+    `Check yours free & privately: ${shareOrigin}/compare`,
   ].join("\n");
 
   const grossInr = Math.max(1, result.newRegime.grossIncomeInr);
