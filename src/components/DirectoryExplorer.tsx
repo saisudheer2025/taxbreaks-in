@@ -542,7 +542,7 @@ export function DirectoryExplorer({
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder='Search in plain English: "home loan", "health insurance", "rent", "stocks", "80C"...'
+              placeholder='Search "home loan", "rent", "80C", "stocks"...'
               aria-label="Search tax breaks"
               className="w-full pl-10 pr-10 py-2.5 text-sm rounded-xl border border-slate-200 bg-slate-50/70 focus:bg-white focus:outline-none focus:border-emerald-500"
             />

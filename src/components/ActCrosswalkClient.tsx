@@ -200,7 +200,7 @@ export function ActCrosswalkClient({ breaks }: { breaks: TaxBreak[] }) {
       </div>
 
       {/* Desktop Scoped Scroll Table with Balanced Column Widths (Always visible in Print) */}
-      <div className="hidden lg:block print:block bg-white border border-[#e3ddd3] rounded-lg max-h-[70vh] overflow-auto print-scroll-reset">
+      <div className="hidden lg:block print:block bg-white border border-[#e3ddd3] rounded-lg overflow-x-auto print-scroll-reset">
         <table className="w-full text-sm text-left table-fixed">
           <thead className="bg-[#f3ede2] border-b border-[#e4dccf] text-[11px] uppercase tracking-wider text-[#57534e] sticky top-0 z-10">
             <tr>

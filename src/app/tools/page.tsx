@@ -139,7 +139,7 @@ export default function ToolsDirectoryPage() {
                     <h3 className="text-base font-bold text-slate-900 group-hover:text-emerald-700 transition-colors">
                       {item.title}
                     </h3>
-                    <p className="text-xs text-slate-500 line-clamp-1">
+                    <p className="text-xs text-slate-500 line-clamp-2 leading-relaxed">
                       {item.desc}
                     </p>
                   </div>

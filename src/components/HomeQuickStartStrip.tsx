@@ -27,12 +27,12 @@ const QUICK_AMOUNTS = [
 ] as const;
 
 const SLAB_COLORS: Record<number, string> = {
-  0: "bg-emerald-200",
+  0: "bg-slate-300",
   5: "bg-emerald-400",
-  10: "bg-teal-500",
-  15: "bg-sky-500",
-  20: "bg-indigo-500",
-  25: "bg-violet-500",
+  10: "bg-sky-500",
+  15: "bg-indigo-500",
+  20: "bg-violet-500",
+  25: "bg-amber-500",
   30: "bg-rose-500",
 };
 
@@ -104,7 +104,7 @@ export function HomeQuickStartStrip() {
     <form
       onSubmit={goCompare}
       aria-label="Interactive salary tax estimator"
-      className="bg-white border border-slate-200/90 rounded-2xl p-4 sm:p-5 shadow-[0_12px_40px_rgba(15,23,42,0.07)] space-y-4"
+      className="bg-white border border-slate-200/90 rounded-2xl p-4 sm:p-5 shadow-[0_12px_40px_rgba(15,23,42,0.07)] space-y-3.5"
     >
       {/* StanfordTax-inspired interactive scenario pill switcher */}
       <div
@@ -156,13 +156,12 @@ export function HomeQuickStartStrip() {
           </span>
           <input
             id="home-quick-salary"
-            type="number"
+            type="text"
             inputMode="numeric"
-            min={0}
-            step={1}
-            value={salary || ""}
+            value={salary ? salary.toLocaleString("en-IN") : ""}
             onChange={(e) => {
-              const parsed = Number(e.target.value);
+              const cleaned = e.target.value.replace(/[^\d]/g, "");
+              const parsed = cleaned ? Number(cleaned) : 0;
               setSalary(Number.isFinite(parsed) && parsed >= 0 ? parsed : 0);
             }}
             className="w-full sm:w-40 pl-7 pr-3 py-2 text-sm font-bold text-slate-900 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-emerald-500 focus:outline-none tabular-nums"
@@ -309,7 +308,7 @@ export function HomeQuickStartStrip() {
         className="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 text-white text-sm font-semibold hover:bg-emerald-700 transition-colors shadow-xs cursor-pointer"
       >
         <Sparkles className="w-4 h-4" />
-        <span>Personalize with my rent, 80C &amp; Form 16</span>
+        <span>Personalize with rent, 80C &amp; Form 16</span>
         <ArrowRight className="w-4 h-4" />
       </button>
     </form>

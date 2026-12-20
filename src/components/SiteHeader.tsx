@@ -109,7 +109,7 @@ export function SiteHeader() {
                   aria-current={active ? "page" : undefined}
                   className={`px-3.5 py-2 rounded-lg font-medium transition-colors whitespace-nowrap ${
                     active
-                      ? "bg-slate-900 text-white"
+                      ? "bg-emerald-50 text-emerald-800 ring-1 ring-emerald-200/80"
                       : "text-slate-600 hover:text-slate-900 hover:bg-slate-100"
                   }`}
                 >

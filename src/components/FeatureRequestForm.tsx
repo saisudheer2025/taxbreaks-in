@@ -77,7 +77,7 @@ export function FeatureRequestForm({
             Suggest a missing FY 2026–27 tax provision, calculator, or Agent Skill.{" "}
             {githubRepo
               ? "Submissions open pre-filled in our public GitHub triage tracker."
-              : "Online submissions are disabled on this deployment because no issue-tracker backend is configured."}
+              : "Online submissions are paused right now — check back soon."}
           </p>
           {githubRepo && (
             <a

@@ -25,10 +25,7 @@ export function CompareResultsPanel({
 }) {
   const [tableOpen, setTableOpen] = useState(false);
 
-  const shareOrigin =
-    typeof window !== "undefined"
-      ? window.location.origin
-      : "https://taxbreaks.in";
+  const shareOrigin = "https://taxbreaks.in";
   const shareSummary = [
     "My FY 2026–27 Indian Income Tax Check (TaxBreaks.in):",
     result.recommendedRegime === "tie"
@@ -163,7 +160,7 @@ export function CompareResultsPanel({
             href={formatWhatsAppShareUrl(shareSummary)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-500 text-slate-950 hover:bg-emerald-400 transition-colors"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-emerald-600 text-white hover:bg-emerald-700 transition-colors"
           >
             <MessageCircle className="w-3.5 h-3.5" />
             <span>Share on WhatsApp</span>

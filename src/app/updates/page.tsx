@@ -21,6 +21,10 @@ export default async function UpdatesPage() {
   const watchlist = liveState.watchlist;
   const latestRun = liveState.sync_runs[0];
   const activeClashes = liveState.clashes.filter((c) => c.status === "active");
+  const breakTitleBySlug = new Map(breaks.map((b) => [b.slug, b.title]));
+  const extractedPdfsTotal = updates.filter(
+    (u) => u.analysis_engine && u.analysis_engine !== "title-only"
+  ).length;
   const lastSyncDate =
     latestRun?.completed_at.slice(0, 10) ??
     watchlist
@@ -104,7 +108,7 @@ export default async function UpdatesPage() {
               PDFs Extracted
             </p>
             <p className="font-semibold text-[#1c1917] mt-0.5 tabular-nums">
-              {latestRun.pdfs_extracted}
+              {Math.max(latestRun.pdfs_extracted, extractedPdfsTotal)}
             </p>
           </div>
           <div>
@@ -155,7 +159,7 @@ export default async function UpdatesPage() {
                         href={`/breaks/${slug}`}
                         className="text-[11px] px-2 py-0.5 rounded bg-white text-[#991b1b] border border-[#fecaca] hover:underline"
                       >
-                        {slug}
+                        {breakTitleBySlug.get(slug) ?? slug.replace(/-/g, " ")}
                       </Link>
                     ))}
                   </div>

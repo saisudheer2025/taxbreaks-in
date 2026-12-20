@@ -88,7 +88,7 @@ export default async function HomePage() {
   };
 
   return (
-    <div className="max-w-6xl mx-auto px-4 py-8 sm:py-12 space-y-12">
+    <div className="max-w-6xl mx-auto px-4 py-5 sm:py-8 space-y-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -102,7 +102,7 @@ export default async function HomePage() {
         <div className="lg:col-span-5 space-y-5">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emerald-700">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-            <span>India · Tax Year 2026–27</span>
+            <span>Old vs. New Regime · Instant Check</span>
           </span>
 
           <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-slate-900 leading-[1.08]">
@@ -115,10 +115,13 @@ export default async function HomePage() {
           </p>
 
           <div className="flex flex-wrap items-center gap-3 text-xs text-slate-600">
-            <span className="inline-flex items-center gap-1.5">
+            <Link
+              href="/privacy"
+              className="inline-flex items-center gap-1.5 hover:text-emerald-700 transition-colors"
+            >
               <Lock className="w-4 h-4 text-emerald-600" />
-              <span>100% private on your phone</span>
-            </span>
+              <span>100% private on your device · Zero AI →</span>
+            </Link>
           </div>
 
           <div className="flex flex-wrap items-center gap-3 pt-1">

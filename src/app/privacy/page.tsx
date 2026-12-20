@@ -31,12 +31,12 @@ const TRUST_CHECKLIST = [
     a: "Self-hosted fonts plus strict Content Security Policy headers restrict calculator connections strictly to this site ('self') and block framing/embedding.",
   },
   {
-    q: "Where is data stored if I opt in to email reminders?",
-    a: "Only your email address (if you voluntarily subscribe on /calendar) or correction message is sent to our server. Hosting uses Vercel; optional email/storage providers are used only when configured.",
+    q: "Where is data stored if email reminders are enabled?",
+    a: "Right now /calendar uses zero-email .ics downloads. When optional email reminders are enabled, only your email address (or voluntary feedback note) is sent to our server via Vercel and configured mail/storage providers.",
   },
   {
     q: "How do I delete my saved items or email?",
-    a: "Clear calculator inputs or /saved items anytime from your browser settings. Every reminder email includes a 1-click unsubscribe link to stop and remove reminders immediately.",
+    a: "Clear calculator inputs or /saved items anytime from your browser settings. Where email reminders are enabled, every email includes a 1-click unsubscribe link.",
   },
   {
     q: "What is your breach-response commitment (DPDP / CERT-In)?",

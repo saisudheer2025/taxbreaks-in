@@ -110,7 +110,7 @@
 - id: additional-employment-80jjaa
   slug: additional-employment-80jjaa
   title: 30% additional wage deduction for new MSME/company hires (80JJAA)
-  summary: Deduct an extra 30% of additional employee cost for 3 consecutive years when adding new regular staff (salary <= ₹25,000/month)—available even under 115BAA corporate tax.
+  summary: Deduct an extra 30% of additional employee cost for 3 consecutive years when adding new regular staff (salary ≤ ₹25,000/month)—available even under 115BAA corporate tax.
   status: active
   regime: special_rules
   kind: deduction
@@ -139,7 +139,7 @@
   deadline_code: oct_31
   who_qualifies:
   - Businesses subject to tax audit under Section 44AB (Companies, LLPs, MSMEs, Proprietorships) not formed by splitting/reconstruction.
-  - New regular employees paid <= ₹25,000/month via banking channels, participating in EPF, and employed >= 240 days (150 days for apparel, footwear, leather).
+  - New regular employees paid ≤ ₹25,000/month via banking channels, participating in EPF, and employed >= 240 days (150 days for apparel, footwear, leather).
   how_to_claim:
   - Have a Chartered Accountant certify Form 10DA electronically before the tax audit report due date.
   - Claim 30% of eligible additional wages in Year 1, Year 2, and Year 3 in Schedule VI-A (allowed alongside 22% Sec 200/115BAA).
@@ -165,7 +165,7 @@
     url: https://egazette.gov.in/WriteReadData/2025/265620.pdf#page=227
     authority: Gazette of India
     doc_type: Bare Act
-  plain_english: Companies, LLPs, and audited MSMEs adding regular employees paid <= ₹25,000/month deduct an extra 30% of that new payroll every year for 3 years—even under 22% 115BAA.
+  plain_english: Companies, LLPs, and audited MSMEs adding regular employees paid ≤ ₹25,000/month deduct an extra 30% of that new payroll every year for 3 years—even under 22% 115BAA.
   when_to_act: Complete statutory CA audit forms by 30 September 2027 and file ITR by 31 October 2027.
   last_verified: '2026-12-12'
   featured_rank: 8
