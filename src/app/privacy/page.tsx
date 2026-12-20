@@ -114,11 +114,8 @@ export default function PrivacyPage() {
         <Link href="/disclaimer" className="text-slate-600 hover:text-slate-900 underline">
           Read Disclaimer →
         </Link>
-        <Link href="/how-we-list" className="text-slate-600 hover:text-slate-900 underline">
-          How we verify tax rules
-        </Link>
-        <Link href="/calendar" className="text-slate-600 hover:text-slate-900 underline">
-          Manage reminders
+        <Link href="/updates" className="text-slate-600 hover:text-slate-900 underline">
+          Updates &amp; System Health
         </Link>
       </div>
     </div>
