@@ -239,11 +239,11 @@ export function SavedListClient({
               )}
             </button>
             <Link
-              href="/agent?mode=saved"
+              href="/skills"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-md bg-[#141413] text-white hover:bg-[#2a2a28]"
             >
               <Sparkles className="w-3.5 h-3.5 text-[#fde68a]" />
-              <span>Ask AI</span>
+              <span>AI Skills</span>
             </Link>
             <button
               type="button"

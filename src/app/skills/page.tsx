@@ -57,10 +57,10 @@ export default function SkillsPage() {
           AI Skills (.zip &amp; CLI)
         </Link>
         <Link
-          href="/agent"
+          href="/ai-safety"
           className="px-3.5 py-2 rounded-md text-xs sm:text-sm font-medium border border-[#e3ddd3] bg-white text-[#57534e] hover:text-[#141413]"
         >
-          BYOD Prompt Studio
+          AI Safety &amp; DPDP 2027
         </Link>
       </div>
 

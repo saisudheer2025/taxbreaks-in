@@ -627,9 +627,9 @@ export function SkillsLibraryClient({
       <div className="text-xs text-[#57534e] flex flex-wrap items-center gap-3 pt-2 border-t border-[#e4dccf]">
         <Terminal className="w-4 h-4 text-[#c23b22]" />
         <span>
-          Prefer customizable BYOD prompts with your own profile figures embedded?{" "}
-          <Link href="/agent" className="underline font-medium text-[#141413]">
-            Open AI Tax Prompt Studio (/agent)
+          Before pasting client data into any AI tool, review our{" "}
+          <Link href="/ai-safety" className="underline font-medium text-[#141413]">
+            AI Safety &amp; DPDP 2027 Checklist
           </Link>
         </span>
       </div>
