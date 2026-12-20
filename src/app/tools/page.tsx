@@ -74,6 +74,13 @@ const TOOL_GROUPS = [
         icon: Scale,
       },
       {
+        href: "/tools/msme",
+        title: "MSME Sec 37(2)(g) / 43B(h) & 18.75% Interest Auditor",
+        desc: "Browser-local CSV auditor for March 31 disallowance risk, Trader/Medium exclusion & multi-rate RBI compounding.",
+        badge: "New · Bulk",
+        icon: Building2,
+      },
+      {
         href: "/tools/business",
         title: "MSME 43B(h), LLP 40(b) & Domestic Company 115BAA",
         desc: "Check 15/45-day MSME vendor cutoffs, updated ₹6L LLP partner salary slabs & 22% company option.",
@@ -106,7 +113,7 @@ export default function ToolsDirectoryPage() {
           Tax Calculators
         </h1>
         <p className="text-sm text-slate-500">
-          8 quick, private tools for FY 2026–27—pick what you need.
+          10 quick, private tools for FY 2026–27—pick what you need.
         </p>
       </div>
 

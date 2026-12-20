@@ -33,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/tools/rent-80gg",
     "/tools/residency",
     "/tools/business",
+    "/tools/msme",
     "/tools/donations-80g",
     "/crosswalk",
     "/changes",

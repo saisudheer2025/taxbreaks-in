@@ -16,6 +16,7 @@ const OTHER_TOOLS: RelatedToolLink[] = [
   { href: "/tools/tds-rates", label: "TDS Rates (Sec 393)", tag: "Matrix" },
   { href: "/tools/rent-80gg", label: "Rent u/s 134 (80GG) & HRA", tag: "Renters" },
   { href: "/tools/residency", label: "NRI / RNOR Residency (Sec 6)", tag: "Abroad" },
+  { href: "/tools/msme", label: "MSME 37(2)(g) / 43B(h) Auditor", tag: "Bulk" },
   { href: "/tools/business", label: "MSME 43B(h), LLP & 115BAA", tag: "Business" },
   { href: "/tools/donations-80g", label: "Donations u/s 133 (80G)", tag: "Giving" },
 ];
