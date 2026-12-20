@@ -146,6 +146,66 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* Needs Attention Right Now: New Tool + Next Deadline (front & center on Home) */}
+      <section aria-label="Needs attention right now" className="no-print grid grid-cols-1 md:grid-cols-2 gap-3">
+        <Link
+          href="/tools/msme"
+          className="group flex items-start justify-between gap-3 rounded-2xl border border-emerald-200 bg-emerald-50/60 px-5 py-4 hover:border-emerald-400 hover:shadow-sm transition-all"
+        >
+          <div className="space-y-1 min-w-0">
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-600 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white whitespace-nowrap">
+              New · Action Tool
+            </span>
+            <p className="text-sm font-bold text-slate-900 group-hover:text-emerald-800">
+              MSME Mar 31 Disallowance &amp; 18.75% Interest Auditor
+            </p>
+            <p className="text-xs text-slate-600 leading-snug">
+              RBI hiked Bank Rate to 6.25% on Dec 4, 2026. Check your vendor bills privately in your browser.
+            </p>
+          </div>
+          <ArrowRight className="w-4 h-4 text-emerald-700 shrink-0 mt-1 group-hover:translate-x-0.5 transition-transform" />
+        </Link>
+
+        {nextDeadline ? (
+          <Link
+            href={`/calendar#${nextDeadline.id}`}
+            className="group flex items-start justify-between gap-3 rounded-2xl border border-amber-200 bg-amber-50/60 px-5 py-4 hover:border-amber-400 hover:shadow-sm transition-all"
+          >
+            <div className="space-y-1 min-w-0">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-600 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white whitespace-nowrap">
+                <CalendarClock className="w-3 h-3" />
+                Next Deadline · {formatIndiaDate(nextDeadline.date)}
+              </span>
+              <p className="text-sm font-bold text-slate-900 group-hover:text-amber-900">
+                {nextDeadline.title}
+              </p>
+              <p className="text-xs text-slate-600 leading-snug">
+                View all FY 2026–27 cutoffs &amp; download .ics calendar reminders.
+              </p>
+            </div>
+            <ArrowRight className="w-4 h-4 text-amber-700 shrink-0 mt-1 group-hover:translate-x-0.5 transition-transform" />
+          </Link>
+        ) : (
+          <Link
+            href="/ai-safety"
+            className="group flex items-start justify-between gap-3 rounded-2xl border border-slate-200 bg-white px-5 py-4 hover:border-emerald-300 hover:shadow-sm transition-all"
+          >
+            <div className="space-y-1 min-w-0">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-slate-800 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white whitespace-nowrap">
+                DPDP May 2027
+              </span>
+              <p className="text-sm font-bold text-slate-900">
+                AI Safety &amp; Settings Checklist for Indian Firms
+              </p>
+              <p className="text-xs text-slate-600 leading-snug">
+                Lock down Claude Team &amp; ChatGPT Business before uploading client data.
+              </p>
+            </div>
+            <ArrowRight className="w-4 h-4 text-slate-500 shrink-0 mt-1" />
+          </Link>
+        )}
+      </section>
+
       {/* StanfordTax-inspired 4-item trust & KPI bento strip */}
       <section
         aria-label="Platform highlights"
@@ -321,30 +381,6 @@ export default async function HomePage() {
           ))}
         </div>
       </section>
-
-      {/* Next Important Date Strip */}
-      {nextDeadline && (
-        <Link
-          href={`/calendar#${nextDeadline.id}`}
-          className="no-print block bg-white border border-slate-200/80 rounded-2xl px-5 py-4 shadow-xs hover:border-emerald-300 hover:shadow-md transition-all"
-        >
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
-                <CalendarClock className="w-4 h-4" />
-              </div>
-              <p className="text-sm font-semibold text-slate-900">
-                <span className="text-amber-700">Next deadline · {formatIndiaDate(nextDeadline.date)}:</span>{" "}
-                {nextDeadline.title}
-              </p>
-            </div>
-            <span className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 shrink-0">
-              <span>Full calendar</span>
-              <ArrowRight className="w-4 h-4" />
-            </span>
-          </div>
-        </Link>
-      )}
 
       <FaqSection />
     </div>
