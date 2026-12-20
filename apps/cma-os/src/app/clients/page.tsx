@@ -120,7 +120,12 @@ export default function ClientsPage() {
                     <td className="px-4 py-4 text-right tabular-nums text-cma-ink-soft">{c.cra3_due_date ? formatIndiaDate(c.cra3_due_date) : "—"}</td>
                     <td className="px-4 py-4 text-right tabular-nums text-cma-ink-soft">{c.cra4_due_date ? formatIndiaDate(c.cra4_due_date) : "—"}</td>
                     <td className="px-4 py-4">
-                      <Link href={`/clients/${c.id}`} className="text-sm font-medium text-cma-primary hover:underline">Open</Link>
+                      <Link
+                        href={`/clients/${c.id}/portal`}
+                        className="text-sm font-medium text-cma-primary hover:underline"
+                      >
+                        Client Portal
+                      </Link>
                     </td>
                   </tr>
                 ))}
