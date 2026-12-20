@@ -45,7 +45,7 @@ Archived old planning docs live in `docs/archive/`. Local merged branch `fix/ful
 
 - **Zero AI training & deterministic-first:** All tax, interest, and compliance math runs in pure tested TypeScript (`packages/tax-engine/`). No client CSV or PII ever leaves the browser on `/tools/msme`.
 - **If adding paid backend later:** Use a **separate** Supabase project in `ap-south-1` Mumbai (never share PII tables with public `TaxBreaks.in`), mandatory MFA, strict `tenant_id` RLS, append-only `≥ 1-year` audit logs (DPDP Rule 6(1)(e)), and opt-in ZDR AI (AWS Bedrock `ap-south-1` / Vertex AI `asia-south1`) with pre-flight PII masking.
-- **Pending UI Check:** Live visual/screenshot benchmarking of US category Leaders (`Double`, `StanfordTax`, `Ignition`, `Holistiplan`) has **not** been performed yet — only workflow pattern analysis from `App Recommendations v2.0`.
+- **UI Benchmark (Live Visual Pass Done 2026-12-20):** Live visual inspection completed for `Double`, `StanfordTax`, `Ignition`, and `Holistiplan` vs. `TaxBreaks.in` — see [docs/UI_BENCHMARK_US_LEADERS.md](docs/UI_BENCHMARK_US_LEADERS.md) for palette, typography, layouts, and the Top 5 queued UI upgrades.
 
 ---
 
