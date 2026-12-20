@@ -3,7 +3,14 @@
 import { useState } from "react";
 import { CheckCircle2, ExternalLink, Lightbulb } from "lucide-react";
 
-type RequestKind = "calculator" | "agent_skill" | "tax_break" | "other";
+export type RequestKind =
+  | "feedback"
+  | "calculator"
+  | "automation_support"
+  | "agent_skill"
+  | "tax_break"
+  | "grievance"
+  | "other";
 
 export function FeatureRequestForm({
   defaultKind = "calculator",
@@ -58,35 +65,35 @@ export function FeatureRequestForm({
   return (
     <section
       id="request-feature"
-      className="no-print bg-white border border-[#e4dccf] rounded-lg p-5 sm:p-6"
+      className="no-print bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 shadow-xs"
     >
-      <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#a83226] mb-1">
+      <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1">
         <Lightbulb className="w-3.5 h-3.5" />
-        <span>Request a Tool, Skill, or Feature</span>
+        <span>Feedback, Tool Requests &amp; Support</span>
       </div>
-      <h2 className="font-serif-display text-xl sm:text-2xl font-medium text-[#1c1917]">
-        Missing a calculator, AI skill, or tax rule?
+      <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">
+        Need a calculator, bug fix, or automation help?
       </h2>
-      <p className="text-xs sm:text-sm text-[#57534e] mt-1">
-        Tell us what calculation, statutory workflow, or Agent Skill would save you time—submissions create a public triage item, so never include PAN, Aadhaar, or personal emails.
+      <p className="text-xs sm:text-sm text-slate-600 mt-1">
+        Share feedback, request a new FY 2026–27 tool, report a wrong rule, or ask for automation support. Never include PAN, Aadhaar, bank account numbers, or passwords.
       </p>
 
       {!triageConfigured ? (
-        <div className="mt-4 bg-[#faf7f2] border border-[#e4dccf] rounded-md p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-[#57534e]">
+        <div className="mt-4 bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-slate-600">
           <p className="leading-relaxed">
-            Suggest a missing FY 2026–27 tax provision, calculator, or Agent Skill.{" "}
+            Use one simple form for feedback, tool requests, bug reports, or automation support.{" "}
             {githubRepo
-              ? "Submissions open pre-filled in our public GitHub triage tracker."
-              : "Online submissions are paused right now — check back soon."}
+              ? "Click below to send your request via our public GitHub tracker (no private tax data)."
+              : "Online submissions are paused right now — please check back soon."}
           </p>
           {githubRepo && (
             <a
               href={`https://github.com/${githubRepo}/issues/new?labels=community-request&title=${encodeURIComponent(
-                `[${defaultKind}] Feature or calculator request`,
+                `[${defaultKind}] Feedback / request`,
               )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 inline-flex items-center gap-1.5 px-3 py-2 rounded-md bg-[#1c1917] text-white font-medium hover:bg-[#332e2a]"
+              className="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-900 text-white font-semibold hover:bg-slate-800"
             >
               <span>Open request on GitHub</span>
               <ExternalLink className="w-3.5 h-3.5" />
@@ -119,10 +126,13 @@ export function FeatureRequestForm({
                 onChange={(e) => setKind(e.target.value as RequestKind)}
                 className="w-full px-3 py-2 rounded-md border border-[#e4dccf] bg-[#faf7f2] focus:bg-white focus:outline-none focus:border-[#1c1917]"
               >
-                <option value="calculator">Calculator / Tool</option>
+                <option value="feedback">Feedback / Suggestion</option>
+                <option value="calculator">Calculator / Tool Request</option>
+                <option value="automation_support">Automation / Workflow Support</option>
+                <option value="tax_break">Bug / Wrong Rule</option>
                 <option value="agent_skill">AI Agent Skill (SKILL.md)</option>
-                <option value="tax_break">Tax Break / Statutory Rule</option>
-                <option value="other">Other Feature</option>
+                <option value="grievance">Grievance / Data Removal</option>
+                <option value="other">Other</option>
               </select>
             </label>
 

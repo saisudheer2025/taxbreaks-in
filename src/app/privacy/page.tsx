@@ -104,18 +104,25 @@ export default function PrivacyPage() {
       </section>
 
       <div className="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-xs text-slate-600 leading-relaxed">
-        <strong>For CA / CMA firms reviewing vendor terms:</strong> This 9-point sheet covers zero training, use limits, viewer location, infrastructure providers, security controls, deletion rights, breach timelines, access controls, and notice of changes. To flag an issue or request removal of an optional correction report, use the correction form on any calculator page (do not include personal ID numbers).
+        <strong>For CA / CMA firms reviewing vendor terms:</strong> This 9-point sheet covers zero training, use limits, viewer location, infrastructure providers, security controls, deletion rights, breach timelines, access controls, and notice of changes. To flag an issue, request a tool, or ask for removal of an optional report, use our{" "}
+        <Link href="/support#grievance" className="font-semibold text-emerald-700 hover:underline">
+          Feedback &amp; Grievance page
+        </Link>{" "}
+        (do not include personal ID numbers).
       </div>
 
       <div className="flex flex-wrap gap-4 text-xs font-semibold">
         <Link href="/ai-safety" className="text-emerald-700 hover:underline">
           AI Safety &amp; DPDP 2027 Checklist →
         </Link>
+        <Link href="/terms" className="text-slate-600 hover:text-slate-900 underline">
+          Terms of Use
+        </Link>
         <Link href="/disclaimer" className="text-slate-600 hover:text-slate-900 underline">
-          Read Disclaimer →
+          Disclaimer
         </Link>
         <Link href="/updates" className="text-slate-600 hover:text-slate-900 underline">
-          Updates &amp; System Health
+          Official Updates
         </Link>
       </div>
     </div>

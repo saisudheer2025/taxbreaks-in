@@ -43,4 +43,89 @@ describe("resolveLegalDossierContext", () => {
     expect(ctx.recommendedSkillSlug).not.toBe("taxcode-layoff-severance");
     expect(ctx.tools.some((t) => t.href === "/tools/layoff-gratuity")).toBe(false);
   });
+
+  it("maps 80GG rent-without-HRA to rent tool, never 80G donations", () => {
+    const gg = getBreakBySlug("rent-without-hra");
+    expect(gg).toBeDefined();
+    const ctx = resolveLegalDossierContext(gg!);
+    expect(ctx.recommendedSkillSlug).toBe("taxcode-house-property-80gg");
+    expect(ctx.tools.some((t) => t.href === "/tools/rent-80gg")).toBe(true);
+    expect(ctx.tools.some((t) => t.href === "/tools/donations-80g")).toBe(false);
+  });
+
+  it("does not collide 1961 Act section numbers with 2025 Act checks", () => {
+    const lowerTds = getBreakBySlug("apply-for-a-lower-or-nil-tax-withholding-certificate");
+    expect(lowerTds).toBeDefined();
+    expect(resolveLegalDossierContext(lowerTds!).recommendedSkillSlug).not.toBe(
+      "taxcode-capital-gains-rollovers"
+    );
+
+    const specLoss = getBreakBySlug("carry-forward-speculation-losses");
+    expect(specLoss).toBeDefined();
+    expect(resolveLegalDossierContext(specLoss!).recommendedSkillSlug).not.toBe(
+      "taxcode-capital-gains-rollovers"
+    );
+
+    const ownBizProp = getBreakBySlug("property-you-occupy-for-your-own-business");
+    expect(ownBizProp).toBeDefined();
+    expect(resolveLegalDossierContext(ownBizProp!).recommendedSkillSlug).not.toBe(
+      "taxcode-house-property-80gg"
+    );
+  });
+
+  it("keeps Form 15G/15H, professional tax, trade unions, and non-business breaks accurately routed", () => {
+    const form15g = getBreakBySlug("nil-withholding-declaration-for-an-eligible-non-senior");
+    expect(form15g).toBeDefined();
+    expect(resolveLegalDossierContext(form15g!).recommendedSkillSlug).not.toBe(
+      "taxcode-nri-rnor-dtaa"
+    );
+
+    const form15h = getBreakBySlug("nil-withholding-declaration-for-an-eligible-resident-senior");
+    expect(form15h).toBeDefined();
+    expect(resolveLegalDossierContext(form15h!).recommendedSkillSlug).not.toBe(
+      "taxcode-nri-rnor-dtaa"
+    );
+
+    const profTax = getBreakBySlug("professional-tax");
+    expect(profTax).toBeDefined();
+    expect(resolveLegalDossierContext(profTax!).recommendedSkillSlug).not.toBe(
+      "taxcode-layoff-severance"
+    );
+
+    const tradeUnion = getBreakBySlug("house-property-or-other-source-income-of-registered-trade-unions");
+    expect(tradeUnion).toBeDefined();
+    expect(resolveLegalDossierContext(tradeUnion!).recommendedSkillSlug).not.toBe(
+      "taxcode-house-property-80gg"
+    );
+
+    const noBiz = getBreakBySlug("choose-the-old-regime-with-no-business-income");
+    expect(noBiz).toBeDefined();
+    expect(resolveLegalDossierContext(noBiz!).recommendedSkillSlug).not.toBe(
+      "taxcode-freelancer-opc-startup"
+    );
+
+    const seniorNoBiz = getBreakBySlug("resident-seniors-without-business-income-and-advance-tax");
+    expect(seniorNoBiz).toBeDefined();
+    expect(resolveLegalDossierContext(seniorNoBiz!).recommendedSkillSlug).toBe(
+      "taxcode-advance-tax-interest"
+    );
+
+    const mixedCar = getBreakBySlug("company-car-with-mixed-business-and-private-use");
+    expect(mixedCar).toBeDefined();
+    expect(resolveLegalDossierContext(mixedCar!).recommendedSkillSlug).not.toBe(
+      "taxcode-freelancer-opc-startup"
+    );
+
+    const outsideNps = getBreakBySlug("notified-pension-fund-contribution-outside-personal-nps");
+    expect(outsideNps).toBeDefined();
+    expect(resolveLegalDossierContext(outsideNps!).recommendedSkillSlug).toBe(
+      "taxcode-deductions-pools"
+    );
+
+    const nriWaiver = getBreakBySlug("nri-return-waiver-for-fully-withheld-investment-income");
+    expect(nriWaiver).toBeDefined();
+    expect(resolveLegalDossierContext(nriWaiver!).recommendedSkillSlug).toBe(
+      "taxcode-nri-rnor-dtaa"
+    );
+  });
 });

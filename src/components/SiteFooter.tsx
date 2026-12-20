@@ -34,10 +34,10 @@ export function SiteFooter() {
           </nav>
         </div>
 
-        {/* 4 Quiet Trust & Health Links */}
+        {/* Quiet Trust, Legal & Health Links */}
         <div className="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3 text-[11px] text-slate-500">
           <span>Independent tax reference for India.</span>
-          <nav aria-label="Trust and system health" className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
+          <nav aria-label="Trust, legal, and support" className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
             <Link href="/privacy" className="hover:text-slate-900">
               Privacy &amp; Trust
             </Link>
@@ -47,8 +47,14 @@ export function SiteFooter() {
             <Link href="/updates" className="hover:text-slate-900">
               Official Updates
             </Link>
+            <Link href="/terms" className="hover:text-slate-900">
+              Terms
+            </Link>
             <Link href="/disclaimer" className="hover:text-slate-900">
               Disclaimer
+            </Link>
+            <Link href="/support" className="hover:text-slate-900">
+              Feedback &amp; Support
             </Link>
           </nav>
         </div>

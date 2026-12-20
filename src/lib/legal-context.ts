@@ -21,9 +21,14 @@ function normalizeSectionKey(item: TaxBreak): string {
   return `${item.slug} ${item.act_2025_section} ${item.act_1961_section ?? ""} ${item.topics.join(" ")}`.toLowerCase();
 }
 
-function hasExactSection(key: string, sec: string): boolean {
+function hasExactSection(secText: string, sec: string): boolean {
   const escaped = sec.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  return new RegExp(`\\bsection(?:s)?\\s+${escaped}(?:\\s*\\(|[^0-9a-z]|$)`, "i").test(key);
+  return new RegExp(`\\bsection(?:s)?\\s+${escaped}(?:\\s*\\(|[^0-9a-z]|$)`, "i").test(secText);
+}
+
+function hasWord(text: string, word: string): boolean {
+  const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp(`\\b${escaped}\\b`, "i").test(text);
 }
 
 /**
@@ -32,6 +37,7 @@ function hasExactSection(key: string, sec: string): boolean {
  */
 export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext {
   const key = normalizeSectionKey(item);
+  const sec2025 = item.act_2025_section.toLowerCase();
 
   // Deduplicate plain_english if it just repeats summary word-for-word
   const summaryTrim = item.summary.trim();
@@ -82,17 +88,19 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     recommendedSkillSlug = "taxcode-salary-hra-nps";
     recommendedSkillTitle = "Salary, Rule 279 HRA & Employer NPS Skill";
   } else if (
-    key.includes("retrenchment") ||
-    key.includes("vrs") ||
-    key.includes("voluntary-retirement") ||
-    key.includes("gratuity") ||
-    key.includes("leave-encashment") ||
-    (key.includes("provident-fund") &&
-      !key.includes("ppf") &&
-      !key.includes("public-provident-fund")) ||
-    key.includes("severance") ||
-    hasExactSection(key, "18") ||
-    key.includes("section 19(1), table")
+    (key.includes("retrenchment") ||
+      hasWord(key, "vrs") ||
+      (key.includes("voluntary-retirement") &&
+        !key.includes("amortise-qualifying-voluntary-retirement-payments")) ||
+      (key.includes("gratuity") && !key.includes("approved-gratuity-fund")) ||
+      key.includes("leave-encashment") ||
+      (key.includes("provident-fund") &&
+        !hasWord(key, "ppf") &&
+        !key.includes("public-provident-fund")) ||
+      key.includes("severance") ||
+      hasExactSection(sec2025, "18") ||
+      (sec2025.includes("section 19(1), table") && !key.includes("professional-tax"))) &&
+    !key.includes("professional-tax")
   ) {
     fy2026Changes.push(
       "Consolidated salary deductions (standard deduction, gratuity, retrenchment, VRS, leave encashment) now sit cleanly in Section 19(1) Table (Income-tax Act, 2025), while layoff termination payouts remain taxable under Section 18(1)(a) unless exempt.",
@@ -119,7 +127,11 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     });
     recommendedSkillSlug = "taxcode-layoff-severance";
     recommendedSkillTitle = "Layoff, Severance, Gratuity & EPF Exit Skill";
-  } else if (key.includes("section 124") || key.includes("80ccd") || key.includes("nps")) {
+  } else if (
+    hasExactSection(sec2025, "124") ||
+    key.includes("80ccd") ||
+    (hasWord(key, "nps") && !key.includes("outside-personal-nps"))
+  ) {
     fy2026Changes.push(
       "Employer NPS under Section 124(1)-(2) allows 14% of (Basic + DA) for ALL employers in New Regime (Section 202), whereas Old Regime retains 14% for Central/State Govt and 10% for private employers.",
       "Own Tier-I NPS deduction (Section 124(3) / 80CCD(1B) ₹50,000) applies strictly in Old Regime."
@@ -143,14 +155,22 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     recommendedSkillSlug = "taxcode-salary-hra-nps";
     recommendedSkillTitle = "Salary, Rule 279 HRA & Employer NPS Skill";
   } else if (
-    key.includes("section 123") ||
-    key.includes("80c") ||
-    key.includes("section 126") ||
-    key.includes("80d") ||
-    key.includes("section 153") ||
+    hasExactSection(sec2025, "123") ||
+    hasWord(key, "80c") ||
+    hasExactSection(sec2025, "126") ||
+    hasWord(key, "80d") ||
+    hasExactSection(sec2025, "153") ||
     key.includes("80tt") ||
-    key.includes("80e") ||
-    key.includes("80g")
+    hasWord(key, "80e") ||
+    hasWord(key, "80g") ||
+    key.includes("80gga") ||
+    key.includes("80ggb") ||
+    key.includes("80ggc") ||
+    hasExactSection(sec2025, "133") ||
+    hasExactSection(sec2025, "135") ||
+    hasExactSection(sec2025, "136") ||
+    hasExactSection(sec2025, "137") ||
+    key.includes("outside-personal-nps")
   ) {
     fy2026Changes.push(
       "All Chapter VI-A / Chapter VIII investment, health, and bank interest pools are mapped under Chapter VIII (Sections 123, 124, 125, 126, 133, 134, 153) — Old Regime only except employer NPS (124(1)-(2)) and Govt Agniveer (125(2)).",
@@ -168,7 +188,7 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     circularGuidance.push(
       "Check shared-cap overlap warnings in the Saved List tool before buying additional Sec 123 policies if EPF employee share already fills ₹1,50,000."
     );
-    if (key.includes("80g") || hasExactSection(key, "133")) {
+    if (hasWord(key, "80g") || hasExactSection(sec2025, "133")) {
       tools.push({
         label: "80G Donation Deduction Calculator",
         href: "/tools/donations-80g",
@@ -183,12 +203,12 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     recommendedSkillSlug = "taxcode-deductions-pools";
     recommendedSkillTitle = "Deductions Pools & Anti-Double-Counting Skill";
   } else if (
-    hasExactSection(key, "21") ||
-    hasExactSection(key, "22") ||
+    hasExactSection(sec2025, "21") ||
+    hasExactSection(sec2025, "22") ||
     key.includes("24(b)") ||
-    key.includes("house-property") ||
-    hasExactSection(key, "134") ||
-    key.includes("80gg")
+    (key.includes("house-property") && !key.includes("trade-unions")) ||
+    hasExactSection(sec2025, "134") ||
+    hasWord(key, "80gg")
   ) {
     fy2026Changes.push(
       "Finance Act, 2026 Section 38 amended Section 22(2) so both current-year interest (s.22(1)(b)) and 5-instalment pre-construction interest (s.22(1)(c)) share the single ₹2,00,000 self-occupied cap.",
@@ -206,7 +226,7 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     circularGuidance.push(
       "Collect annual lender Interest & Principal Certificate before 31 March; complete construction within 5 years from borrowing year-end to preserve the ₹2,00,000 cap instead of dropping to ₹30,000."
     );
-    const is80gg = hasExactSection(key, "134") || key.includes("80gg");
+    const is80gg = hasExactSection(sec2025, "134") || hasWord(key, "80gg");
     tools.push({
       label: is80gg ? "Calculate Sec 134 (80GG) Non-HRA Rent" : "Estimate Home Loan Interest Impact",
       href: is80gg ? "/tools/rent-80gg" : "/compare#cmp-24b",
@@ -217,22 +237,22 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     recommendedSkillSlug = "taxcode-house-property-80gg";
     recommendedSkillTitle = "House Property (Sec 22) & Non-HRA Rent (80GG) Skill";
   } else if (
-    hasExactSection(key, "196") ||
-    hasExactSection(key, "197") ||
-    hasExactSection(key, "198") ||
-    hasExactSection(key, "69") ||
-    key.includes("section 70(1)(x)") ||
-    hasExactSection(key, "73") ||
-    hasExactSection(key, "82") ||
-    hasExactSection(key, "85") ||
-    hasExactSection(key, "86") ||
+    hasExactSection(sec2025, "196") ||
+    hasExactSection(sec2025, "197") ||
+    hasExactSection(sec2025, "198") ||
+    hasExactSection(sec2025, "69") ||
+    sec2025.includes("section 70(1)(x)") ||
+    hasExactSection(sec2025, "73") ||
+    hasExactSection(sec2025, "82") ||
+    hasExactSection(sec2025, "85") ||
+    hasExactSection(sec2025, "86") ||
     key.includes("111a") ||
     key.includes("112a") ||
     key.includes("capital-gain") ||
-    key.includes("ltcg") ||
-    key.includes("stcg") ||
+    hasWord(key, "ltcg") ||
+    hasWord(key, "stcg") ||
     key.includes("buyback") ||
-    key.includes("sgb")
+    hasWord(key, "sgb")
   ) {
     fy2026Changes.push(
       "Finance Act, 2026 Section 42 substituted Section 69: Company share buybacks revert to Capital Gains, with an extra surtax for promoters (>10% holders: +10% STCG / +17.5% LTCG for non-corporate promoters).",
@@ -259,14 +279,20 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     recommendedSkillSlug = "taxcode-capital-gains-rollovers";
     recommendedSkillTitle = "Capital Gains (Sec 196–198) & Rollovers Skill";
   } else if (
-    hasExactSection(key, "6") ||
+    hasExactSection(sec2025, "6") ||
+    hasWord(key, "nri") ||
+    hasWord(key, "nris") ||
     key.includes("non-resident") ||
-    key.includes("rnor") ||
+    hasWord(key, "rnor") ||
     key.includes("foreign") ||
-    key.includes("dtaa") ||
-    hasExactSection(key, "159") ||
-    hasExactSection(key, "160") ||
-    hasExactSection(key, "393")
+    hasWord(key, "dtaa") ||
+    hasExactSection(sec2025, "159") ||
+    hasExactSection(sec2025, "160") ||
+    (hasExactSection(sec2025, "393") &&
+      !key.includes("form 15g") &&
+      !key.includes("form 15h") &&
+      !key.includes("393(6)(a)") &&
+      !key.includes("393(1)"))
   ) {
     fy2026Changes.push(
       "Income-tax Rules, 2026 Rules 75 & 76 replace Form 10F/67 with Form 41 (non-resident treaty particulars, amended 4 Dec 2026 via Notification 161/2026) and Form 44 (resident Foreign Tax Credit within 12 months of year-end).",
@@ -292,21 +318,27 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     recommendedSkillSlug = "taxcode-nri-rnor-dtaa";
     recommendedSkillTitle = "NRI, RNOR Residency (Sec 6) & Form 44 FTC Skill";
   } else if (
-    hasExactSection(key, "58") ||
-    key.includes("44ad") ||
-    key.includes("44ada") ||
-    hasExactSection(key, "35") ||
-    key.includes("40(b)") ||
-    hasExactSection(key, "37") ||
-    key.includes("43b(h)") ||
-    hasExactSection(key, "140") ||
-    key.includes("80-iac") ||
-    hasExactSection(key, "200") ||
-    key.includes("115baa") ||
-    key.includes("startup") ||
-    key.includes("msme") ||
-    key.includes("llp") ||
-    key.includes("business")
+    (hasExactSection(sec2025, "58") ||
+      key.includes("44ad") ||
+      key.includes("44ada") ||
+      hasExactSection(sec2025, "35") ||
+      key.includes("40(b)") ||
+      hasExactSection(sec2025, "37") ||
+      key.includes("43b(h)") ||
+      hasExactSection(sec2025, "140") ||
+      key.includes("80-iac") ||
+      hasExactSection(sec2025, "200") ||
+      key.includes("115baa") ||
+      key.includes("startup") ||
+      hasWord(key, "msme") ||
+      hasWord(key, "llp") ||
+      key.includes("approved-gratuity-fund") ||
+      key.includes("amortise-qualifying-voluntary-retirement-payments") ||
+      hasWord(key, "business")) &&
+    !key.includes("no-business-income") &&
+    !key.includes("without-business-income") &&
+    !key.includes("non-business-income") &&
+    !key.includes("mixed-business-and-private-use")
   ) {
     fy2026Changes.push(
       "Finance Act, 2026 Section 46 raised DPIIT Eligible Start-up (Sec 140 / 80-IAC) turnover cap from ₹100 Cr to ₹300 Cr for entities incorporated before 1 Apr 2030.",
@@ -336,15 +368,15 @@ export function resolveLegalDossierContext(item: TaxBreak): LegalDossierContext 
     recommendedSkillTitle = "Freelancer, MSME, OPC, Pvt Ltd & DPIIT Startup Skill";
   } else if (
     key.includes("advance-tax") ||
-    hasExactSection(key, "403") ||
-    hasExactSection(key, "404") ||
-    hasExactSection(key, "408") ||
-    hasExactSection(key, "423") ||
-    hasExactSection(key, "424") ||
-    hasExactSection(key, "425") ||
-    hasExactSection(key, "428") ||
-    hasExactSection(key, "263") ||
-    key.includes("return") ||
+    hasExactSection(sec2025, "403") ||
+    hasExactSection(sec2025, "404") ||
+    hasExactSection(sec2025, "408") ||
+    hasExactSection(sec2025, "423") ||
+    hasExactSection(sec2025, "424") ||
+    hasExactSection(sec2025, "425") ||
+    hasExactSection(sec2025, "428") ||
+    hasExactSection(sec2025, "263") ||
+    hasWord(key, "return") ||
     key.includes("itr-")
   ) {
     fy2026Changes.push(

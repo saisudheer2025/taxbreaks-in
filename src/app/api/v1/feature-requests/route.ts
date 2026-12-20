@@ -5,7 +5,15 @@ import { containsSensitiveIdPattern } from "@/lib/site-url";
 import { stripCrlf } from "@/lib/tokens";
 
 const FeatureRequestSchema = z.object({
-  kind: z.enum(["calculator", "agent_skill", "tax_break", "other"]),
+  kind: z.enum([
+    "feedback",
+    "calculator",
+    "automation_support",
+    "agent_skill",
+    "tax_break",
+    "grievance",
+    "other",
+  ]),
   title: z.string().min(5).max(120),
   details: z.string().min(15).max(1500),
   useCase: z.string().max(500).optional().or(z.literal("")),
@@ -13,10 +21,13 @@ const FeatureRequestSchema = z.object({
 });
 
 const KIND_LABELS: Record<z.infer<typeof FeatureRequestSchema>["kind"], string> = {
-  calculator: "Calculator / Tool",
+  feedback: "Feedback / Suggestion",
+  calculator: "Calculator / Tool Request",
+  automation_support: "Automation Support",
   agent_skill: "AI Agent Skill",
-  tax_break: "Tax Break / Statutory Rule",
-  other: "Feature / Improvement",
+  tax_break: "Bug / Wrong Rule",
+  grievance: "Grievance / Data Removal",
+  other: "Other",
 };
 
 function getClientIp(request: Request): string {
