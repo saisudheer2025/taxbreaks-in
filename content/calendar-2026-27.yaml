@@ -31,9 +31,6 @@
     - Landlord
 - id: tax-audit-ay2627
   date: '2026-10-21'
-  previous_date: '2026-09-30'
-  extended_by_ref: 'CBDT Circular No. 7/2026'
-  extended_by_url: 'https://www.incometaxindia.gov.in/w/circular-no.-7/2026-extension-of-timelines-for-filing-of-various-reports-of-audit-and-income-tax-returns-itrs-for-the-assessment-year-2026-27?redirect=%2Fcircular-rss-feed%2F-%2Fasset_publisher%2Fbxhj%2Frss'
   title: Tax Audit Report deadline (prior year FY 2025-26 / AY 2026-27)
   description: >-
     Extended from 30 Sep 2026 to 21 Oct 2026 by CBDT Circular No. 7/2026 (dated 28 Sep
@@ -41,18 +38,24 @@
   personas:
     - Self-employed
     - Startup founder
+  previous_date: '2026-09-30'
+  extended_by_ref: CBDT Circular No. 7/2026
+  extended_by_url: >-
+    https://www.incometaxindia.gov.in/w/circular-no.-7/2026-extension-of-timelines-for-filing-of-various-reports-of-audit-and-income-tax-returns-itrs-for-the-assessment-year-2026-27?redirect=%2Fcircular-rss-feed%2F-%2Fasset_publisher%2Fbxhj%2Frss
 - id: itr-ay2627-audit
   date: '2026-11-21'
-  previous_date: '2026-10-31'
-  extended_by_ref: 'CBDT Circular No. 7/2026'
-  extended_by_url: 'https://www.incometaxindia.gov.in/w/circular-no.-7/2026-extension-of-timelines-for-filing-of-various-reports-of-audit-and-income-tax-returns-itrs-for-the-assessment-year-2026-27?redirect=%2Fcircular-rss-feed%2F-%2Fasset_publisher%2Fbxhj%2Frss'
   title: Companies & tax audit ITR deadline (prior year FY 2025-26 / AY 2026-27)
   description: >-
     Extended from 31 Oct 2026 to 21 Nov 2026 by CBDT Circular No. 7/2026 for corporate
-    and audited assessees (excluding Transfer Pricing Sec 92E; 234A/B/C interest not waived).
+    and audited assessees (excluding Transfer Pricing Sec 92E; 234A/B/C interest not
+    waived).
   personas:
     - Self-employed
     - Startup founder
+  previous_date: '2026-10-31'
+  extended_by_ref: CBDT Circular No. 7/2026
+  extended_by_url: >-
+    https://www.incometaxindia.gov.in/w/circular-no.-7/2026-extension-of-timelines-for-filing-of-various-reports-of-audit-and-income-tax-returns-itrs-for-the-assessment-year-2026-27?redirect=%2Fcircular-rss-feed%2F-%2Fasset_publisher%2Fbxhj%2Frss
 - id: adv-tax-q3
   date: '2026-12-15'
   title: Third advance tax instalment (75% cumulative)
@@ -68,8 +71,8 @@
   title: Belated & Revised ITR deadline (prior year FY 2025–26 / AY 2026–27)
   description: >-
     Final statutory cutoff u/s 139(4)/139(5) (1961 Act) to file a belated or revised FY
-    2025–26 return; ₹1,000 late fee if income ≤ ₹5L else ₹5,000 u/s 234F plus
-    applicable 234A/B/C interest.
+    2025–26 return; ₹1,000 late fee if income ≤ ₹5L else ₹5,000 u/s 234F plus applicable
+    234A/B/C interest.
   personas:
     - Salaried
     - Self-employed
