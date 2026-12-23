@@ -5,7 +5,7 @@
     "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
     "last_status": 200,
     "content_sha256": "5bd59a1caea70ab1",
-    "last_checked_at": "2026-12-22"
+    "last_checked_at": "2026-12-23"
   },
   {
     "id": "finance-act-2026-gazette",
@@ -13,30 +13,30 @@
     "url": "https://egazette.gov.in/WriteReadData/2026/271439.pdf",
     "last_status": 200,
     "content_sha256": "e6a4136fbb3ccb65",
-    "last_checked_at": "2026-12-22"
+    "last_checked_at": "2026-12-23"
   },
   {
     "id": "it-rules-2026-cbdt",
     "name": "Notified Income-tax Rules, 2026 (CBDT PDF)",
     "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf",
     "last_status": 200,
-    "content_sha256": "5745f729798c8b90",
-    "last_checked_at": "2026-12-22"
+    "content_sha256": "e8483cd0240dc00f",
+    "last_checked_at": "2026-12-23"
   },
   {
     "id": "incometax-efiling-news",
     "name": "Income Tax e-Filing Latest News",
     "url": "https://www.incometax.gov.in/iec/foportal/latest-news",
     "last_status": 200,
-    "content_sha256": "2c64074859ef01e5",
-    "last_checked_at": "2026-12-22"
+    "content_sha256": "8cb51ba219a90490",
+    "last_checked_at": "2026-12-23"
   },
   {
     "id": "budget-explanatory-memo",
     "name": "Union Budget Explanatory Memorandum (PDF)",
     "url": "https://www.indiabudget.gov.in/doc/memo.pdf",
     "last_status": 200,
-    "content_sha256": "129180792c553fd1",
-    "last_checked_at": "2026-12-22"
+    "content_sha256": "a5dfef25398bb035",
+    "last_checked_at": "2026-12-23"
   }
 ]
